@@ -1,0 +1,35 @@
+{
+  "class_counts": {
+    "quarantine": {
+      "0": 3025,
+      "1": 159
+    },
+    "test": {
+      "0": 9892,
+      "1": 7472
+    },
+    "train": {
+      "0": 19785,
+      "1": 14943
+    },
+    "validation": {
+      "0": 3298,
+      "1": 2491
+    }
+  },
+  "group_overlap": {
+    "exact": 0,
+    "header_free": 0,
+    "normalized": 0,
+    "source": 0,
+    "url_payload": 0
+  },
+  "manifest_sha256": "cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1",
+  "sample_overlap": 0,
+  "split_sizes": {
+    "quarantine": 3184,
+    "test": 17364,
+    "train": 34728,
+    "validation": 5789
+  }
+}

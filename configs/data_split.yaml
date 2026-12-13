@@ -1,0 +1,6 @@
+seed: 42
+ratios:
+  train: 0.60
+  validation: 0.10
+  test: 0.30
+conflict_policy: quarantine_entire_mixed_label_protected_group

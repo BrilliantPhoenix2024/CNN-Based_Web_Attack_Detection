@@ -1,0 +1,195 @@
+{
+  "component_rows_by_source_label": {
+    "anom": 119585,
+    "norm": 104000
+  },
+  "corpus": {
+    "class_counts": {
+      "Anomalous": 25065,
+      "Normal": 36000
+    },
+    "class_percent": {
+      "Anomalous": 41.046425939572586,
+      "Normal": 58.953574060427414
+    },
+    "total": 61065
+  },
+  "development": {
+    "class_counts": {
+      "Anomalous": 17434,
+      "Normal": 23083
+    },
+    "class_percent": {
+      "Anomalous": 43.028852086778386,
+      "Normal": 56.971147913221614
+    },
+    "distinct_parameter_tokens": 31029,
+    "lengths": {
+      "parameter_count": {
+        "max": 13,
+        "mean": 3.017720956635486,
+        "median": 1.0,
+        "min": 0,
+        "p01": 0.0,
+        "p95": 13.0,
+        "p99": 13.0,
+        "population_sd": 4.505821022897511,
+        "q1": 0.0,
+        "q3": 5.0
+      },
+      "payload_length": {
+        "max": 835,
+        "mean": 29.68529259323247,
+        "median": 0.0,
+        "min": 0,
+        "p01": 0.0,
+        "p95": 250.0,
+        "p99": 285.0,
+        "population_sd": 73.91439650272788,
+        "q1": 0.0,
+        "q3": 0.0
+      },
+      "query_parameter_count": {
+        "max": 13,
+        "mean": 1.5094158007749834,
+        "median": 0.0,
+        "min": 0,
+        "p01": 0.0,
+        "p95": 13.0,
+        "p99": 13.0,
+        "population_sd": 3.5021022174624634,
+        "q1": 0.0,
+        "q3": 1.0
+      },
+      "request_length": {
+        "max": 1421,
+        "mean": 591.7980353925512,
+        "median": 532.0,
+        "min": 487,
+        "p01": 496.0,
+        "p95": 837.0,
+        "p99": 880.0,
+        "population_sd": 110.4503962618327,
+        "q1": 513.0,
+        "q3": 638.0
+      },
+      "url_length": {
+        "max": 886,
+        "mean": 79.8248142754893,
+        "median": 50.0,
+        "min": 22,
+        "p01": 31.0,
+        "p95": 300.0,
+        "p99": 337.0,
+        "population_sd": 74.11186620698317,
+        "q1": 48.0,
+        "q3": 70.0
+      }
+    },
+    "methods": {
+      "GET": 30551,
+      "POST": 9824,
+      "PUT": 142
+    },
+    "methods_by_class": {
+      "Anomalous": {
+        "GET": 10779,
+        "POST": 6513,
+        "PUT": 142
+      },
+      "Normal": {
+        "GET": 19772,
+        "POST": 3311
+      }
+    },
+    "parameter_name_distinct": 41,
+    "parameter_name_rank_frequencies": [
+      14231,
+      11454,
+      8740,
+      8694,
+      5930,
+      5922,
+      5921,
+      5920,
+      5918,
+      5914,
+      5912,
+      5912,
+      5904,
+      5492,
+      4022,
+      2838,
+      2834,
+      2808,
+      1761,
+      1013,
+      902,
+      888,
+      831,
+      471,
+      359,
+      278,
+      192,
+      192,
+      101,
+      97
+    ],
+    "parameter_token_rank_frequencies": [
+      5817,
+      5808,
+      2729,
+      2713,
+      2676,
+      2548,
+      1335,
+      1277,
+      1216,
+      1000,
+      997,
+      994,
+      902,
+      888,
+      878,
+      866,
+      859,
+      840,
+      836,
+      823,
+      814,
+      763,
+      490,
+      480,
+      289,
+      264,
+      255,
+      230,
+      222,
+      215
+    ],
+    "parameter_token_shape_frequencies": {
+      "encoded": 28537,
+      "pair": 122269
+    },
+    "structure_counts": {
+      "absolute_target": 40517,
+      "empty_parameter_name": 0,
+      "empty_payload": 30551,
+      "nonempty_payload": 9966,
+      "plus_sign": 14824,
+      "query_present": 11281,
+      "unexpected_method": 0,
+      "unparsed_percent": 0,
+      "valid_percent_escape": 13691
+    },
+    "total": 40517
+  },
+  "source_component_histogram": {
+    "1": 37184,
+    "13": 9555,
+    "3": 4722,
+    "5": 9604
+  },
+  "source_groups": 61065,
+  "split_manifest_sha256": "cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1"
+}

@@ -1,0 +1,56 @@
+{
+  "exact": {
+    "conflicting_class_counts": {},
+    "conflicting_groups": 0,
+    "conflicting_requests": 0,
+    "groups": 61065,
+    "largest_group": 1,
+    "repeated_groups": 0,
+    "requests_beyond_first": 0
+  },
+  "header_free": {
+    "conflicting_class_counts": {},
+    "conflicting_groups": 0,
+    "conflicting_requests": 0,
+    "groups": 25606,
+    "largest_group": 1000,
+    "repeated_groups": 1902,
+    "requests_beyond_first": 35459
+  },
+  "normalized": {
+    "conflicting_class_counts": {
+      "0": 3025,
+      "1": 159
+    },
+    "conflicting_groups": 27,
+    "conflicting_requests": 3184,
+    "groups": 25579,
+    "largest_group": 1046,
+    "repeated_groups": 1919,
+    "requests_beyond_first": 35486
+  },
+  "protected": {
+    "conflicting_class_counts": {
+      "0": 3025,
+      "1": 159
+    },
+    "conflicting_groups": 27,
+    "conflicting_requests": 3184,
+    "groups": 25579,
+    "largest_group": 1046,
+    "repeated_groups": 1919,
+    "requests_beyond_first": 35486
+  },
+  "url_payload": {
+    "conflicting_class_counts": {
+      "0": 3025,
+      "1": 159
+    },
+    "conflicting_groups": 27,
+    "conflicting_requests": 3184,
+    "groups": 25579,
+    "largest_group": 1046,
+    "repeated_groups": 1919,
+    "requests_beyond_first": 35486
+  }
+}

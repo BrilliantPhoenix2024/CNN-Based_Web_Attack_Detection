@@ -25,3 +25,13 @@ dist/
 /artifacts/data/*
 !/artifacts/data/dataset_manifest.json
 !/artifacts/data/validation_report.json
+!/artifacts/data/split_manifest.json
+!/artifacts/data/split_integrity_report.json
+!/artifacts/eda/
+/artifacts/eda/*
+!/artifacts/eda/dataset_statistics.json
+!/artifacts/eda/equivalence_report.json
+!/artifacts/eda/figures/
+/artifacts/eda/figures/*
+!/artifacts/eda/figures/*.png
+!/artifacts/eda/figures/*.pdf
