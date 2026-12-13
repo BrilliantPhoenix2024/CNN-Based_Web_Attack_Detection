@@ -1,0 +1,11 @@
+version: 1
+shape: [200, 170, 1]
+mapping: row_major
+matrix_dtype: uint8
+ranking: descending_term_frequency_then_lexical
+min_term_frequency: 1
+max_known_tokens: 33999
+oov_policy: reserved_presence_at_zero
+batch_size: 64
+approved_split_sha256: cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1
+approved_preprocessing_checksums_sha256: fea43d1651590d47a40a7f4fc10c3e9091eab3c885a7e2145d6d20ff0276b237

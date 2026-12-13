@@ -1,0 +1,88 @@
+{
+  "candidate": "D",
+  "development_partitions": [
+    "train",
+    "validation"
+  ],
+  "development_sha256": "500e4e80eb923580cc1d40b3d505f6ae68bf35398343d3c264efef4d31aa313c",
+  "experiment_sha256": "ba4e21d940945b709c850597331c57e35e6d6b6c63c3e7a7d61307a253f38689",
+  "fit_partitions": [],
+  "original_baseline_sha256": "2ebf84de512bc0fb1e5968abeaf7985ea329c9151e0ce94bee4356e84f62116c",
+  "scores_in_priority_order": {
+    "A": [
+      374,
+      299,
+      150,
+      -0.8969305919806653,
+      1215758,
+      0,
+      "A"
+    ],
+    "B": [
+      374,
+      299,
+      150,
+      -0.8969305919806653,
+      1194782,
+      1,
+      "B"
+    ],
+    "C1024": [
+      1,
+      1,
+      0,
+      -0.8952424765492194,
+      1351052,
+      2,
+      "C1024"
+    ],
+    "C16": [
+      65,
+      378,
+      190,
+      -0.8969056896567542,
+      1303496,
+      2,
+      "C16"
+    ],
+    "C256": [
+      2,
+      5,
+      0,
+      -0.8965164270145652,
+      1348034,
+      2,
+      "C256"
+    ],
+    "C64": [
+      9,
+      72,
+      21,
+      -0.8968204974960058,
+      1336922,
+      2,
+      "C64"
+    ],
+    "D": [
+      0,
+      0,
+      0,
+      0,
+      1351754,
+      3,
+      "D"
+    ]
+  },
+  "selected_encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+  "selected_vocabulary_sha256": null,
+  "selection_order": [
+    "development_ambiguity_floor",
+    "distinct_token_set_mergers",
+    "train_validation_collision_groups",
+    "descending_development_occurrence_coverage",
+    "sparse_array_bytes",
+    "paper_similarity_rank",
+    "candidate_id"
+  ],
+  "split_sha256": "cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1"
+}

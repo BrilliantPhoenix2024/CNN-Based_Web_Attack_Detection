@@ -1,3 +1,16 @@
 /artifacts/data/split_manifest.json text eol=lf
 /artifacts/preprocessing/*.json text eol=lf
 /artifacts/preprocessing/checksums.sha256 text eol=lf
+/artifacts/features/*.json text eol=lf
+/artifacts/features/checksums.sha256 text eol=lf
+/artifacts/features/original_baseline/*.json text eol=lf
+/artifacts/features/remediation/*.json text eol=lf
+/artifacts/features/remediation/*.csv text eol=lf
+/artifacts/features/remediation/checksums.sha256 text eol=lf
+/configs/oov_experiments.yaml -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/scripts/compare_oov_strategies.py text eol=lf
+/src/features/collision_analysis.py text eol=lf
+/src/features/matrix_encoder.py text eol=lf
+/src/features/oov_encoder.py text eol=lf
+/src/features/oov_protocol.py text eol=lf
+/src/features/vocabulary.py text eol=lf

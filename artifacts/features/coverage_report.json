@@ -1,0 +1,222 @@
+{
+  "quarantine": {
+    "active_features": {
+      "max": 21,
+      "mean": 8.18718592964824,
+      "median": 8.0,
+      "min": 8,
+      "p01": 8.0,
+      "p95": 8.0,
+      "p99": 21.0,
+      "population_sd": 1.5290771745177454,
+      "q1": 8.0,
+      "q3": 8.0
+    },
+    "coverage_rate": 0.9358116404715128,
+    "covered_occurrences": 30485,
+    "empty_encoded_matrices": 0,
+    "excluded_training_occurrences": 0,
+    "mean_matrix_sparsity": 0.9997592004138339,
+    "oov_occurrences": 2091,
+    "oov_rate": 0.06418835952848723,
+    "requests": 3184,
+    "requests_with_oov": 2089,
+    "token_length_by_class": {
+      "0": {
+        "max": 26,
+        "mean": 10.12694214876033,
+        "median": 10.0,
+        "min": 10,
+        "p01": 10.0,
+        "p95": 10.0,
+        "p99": 10.0,
+        "population_sd": 1.4045091745683338,
+        "q1": 10.0,
+        "q3": 10.0
+      },
+      "1": {
+        "max": 26,
+        "mean": 12.213836477987421,
+        "median": 10.0,
+        "min": 10,
+        "p01": 10.0,
+        "p95": 26.0,
+        "p99": 26.0,
+        "population_sd": 5.451172373901791,
+        "q1": 10.0,
+        "q3": 10.0
+      }
+    },
+    "token_occurrences": 32576,
+    "unique_covered_tokens": 89,
+    "unique_oov_tokens": 4,
+    "unique_tokens": 93,
+    "unseen_in_training_occurrences": 2091,
+    "without_known_features": 0
+  },
+  "test": {
+    "active_features": {
+      "max": 46,
+      "mean": 15.10274130384704,
+      "median": 14.0,
+      "min": 2,
+      "p01": 4.0,
+      "p95": 36.0,
+      "p99": 44.0,
+      "population_sd": 10.440142979681177,
+      "q1": 5.0,
+      "q3": 22.0
+    },
+    "coverage_rate": 0.8217885476184046,
+    "covered_occurrences": 334689,
+    "empty_encoded_matrices": 0,
+    "excluded_training_occurrences": 14903,
+    "mean_matrix_sparsity": 0.9995558017263574,
+    "oov_occurrences": 72580,
+    "oov_rate": 0.17821145238159547,
+    "requests": 17364,
+    "requests_with_oov": 14901,
+    "token_length_by_class": {
+      "0": {
+        "max": 59,
+        "mean": 17.90901738778811,
+        "median": 7.0,
+        "min": 7,
+        "p01": 7.0,
+        "p95": 59.0,
+        "p99": 59.0,
+        "population_sd": 17.16583240710959,
+        "q1": 7.0,
+        "q3": 26.0
+      },
+      "1": {
+        "max": 59,
+        "mean": 30.796707708779444,
+        "median": 26.0,
+        "min": 3,
+        "p01": 3.0,
+        "p95": 59.0,
+        "p99": 59.0,
+        "population_sd": 19.406036304445827,
+        "q1": 18.0,
+        "q3": 58.0
+      }
+    },
+    "token_occurrences": 407269,
+    "unique_covered_tokens": 14766,
+    "unique_oov_tokens": 51511,
+    "unique_tokens": 66277,
+    "unseen_in_training_occurrences": 57677,
+    "without_known_features": 0
+  },
+  "train": {
+    "active_features": {
+      "max": 46,
+      "mean": 11.366390232665285,
+      "median": 6.0,
+      "min": 1,
+      "p01": 3.0,
+      "p95": 41.0,
+      "p99": 45.0,
+      "population_sd": 10.833050760955429,
+      "q1": 5.0,
+      "q3": 15.0
+    },
+    "coverage_rate": 0.939687936484599,
+    "covered_occurrences": 511303,
+    "empty_encoded_matrices": 0,
+    "excluded_training_occurrences": 32817,
+    "mean_matrix_sparsity": 0.9996656944049216,
+    "oov_occurrences": 32817,
+    "oov_rate": 0.06031206351540101,
+    "requests": 34728,
+    "requests_with_oov": 5779,
+    "token_length_by_class": {
+      "0": {
+        "max": 59,
+        "mean": 12.615971695729087,
+        "median": 7.0,
+        "min": 5,
+        "p01": 5.0,
+        "p95": 58.0,
+        "p99": 59.0,
+        "population_sd": 13.277059956896405,
+        "q1": 7.0,
+        "q3": 9.0
+      },
+      "1": {
+        "max": 59,
+        "mean": 19.709094559325436,
+        "median": 11.0,
+        "min": 1,
+        "p01": 1.0,
+        "p95": 59.0,
+        "p99": 59.0,
+        "population_sd": 17.9118919133791,
+        "q1": 9.0,
+        "q3": 26.0
+      }
+    },
+    "token_occurrences": 544120,
+    "unique_covered_tokens": 33999,
+    "unique_oov_tokens": 32817,
+    "unique_tokens": 66816,
+    "unseen_in_training_occurrences": 0,
+    "without_known_features": 0
+  },
+  "validation": {
+    "active_features": {
+      "max": 46,
+      "mean": 22.820694420452583,
+      "median": 21.0,
+      "min": 3,
+      "p01": 6.0,
+      "p95": 38.0,
+      "p99": 44.0,
+      "population_sd": 7.409660686013228,
+      "q1": 18.0,
+      "q3": 27.0
+    },
+    "coverage_rate": 0.7906296690593573,
+    "covered_occurrences": 173038,
+    "empty_encoded_matrices": 0,
+    "excluded_training_occurrences": 8455,
+    "mean_matrix_sparsity": 0.9993288031052808,
+    "oov_occurrences": 45823,
+    "oov_rate": 0.2093703309406427,
+    "requests": 5789,
+    "requests_with_oov": 4709,
+    "token_length_by_class": {
+      "0": {
+        "max": 59,
+        "mean": 38.38781079442086,
+        "median": 27.0,
+        "min": 18,
+        "p01": 18.0,
+        "p95": 59.0,
+        "p99": 59.0,
+        "population_sd": 17.40892431611237,
+        "q1": 26.0,
+        "q3": 58.0
+      },
+      "1": {
+        "max": 59,
+        "mean": 37.036531513448416,
+        "median": 27.0,
+        "min": 3,
+        "p01": 7.0,
+        "p95": 59.0,
+        "p99": 59.0,
+        "population_sd": 18.135885627780205,
+        "q1": 26.0,
+        "q3": 58.0
+      }
+    },
+    "token_occurrences": 218861,
+    "unique_covered_tokens": 8727,
+    "unique_oov_tokens": 41022,
+    "unique_tokens": 49749,
+    "unseen_in_training_occurrences": 37368,
+    "without_known_features": 0
+  }
+}

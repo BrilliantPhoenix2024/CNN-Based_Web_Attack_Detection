@@ -1,0 +1,67 @@
+{
+  "full_dense_positions": 2076210000,
+  "partitions": {
+    "quarantine": {
+      "active_positions": 26068,
+      "measured_batch_rows": 64,
+      "measured_float32_batch_bytes": 8704000,
+      "measured_uint8_batch_bytes": 2176000,
+      "metadata_disk_bytes": 955200,
+      "metadata_file": "quarantine_metadata.jsonl",
+      "metadata_sha256": "e14f3b06533c673155196fb934b1605bf2341bb5f1cd437ed4fdfc664131bb11",
+      "requests": 3184,
+      "sparse_array_bytes": 64876,
+      "sparse_disk_bytes": 6183,
+      "sparse_file": "quarantine_sparse.npz",
+      "sparse_sha256": "1ef8d379dc74eab423a0cbea392ac3979eb558f5f093967267826ec388307b42"
+    },
+    "test": {
+      "active_positions": 262244,
+      "measured_batch_rows": 64,
+      "measured_float32_batch_bytes": 8704000,
+      "measured_uint8_batch_bytes": 2176000,
+      "metadata_disk_bytes": 5202804,
+      "metadata_file": "test_metadata.jsonl",
+      "metadata_sha256": "416ee16bfcd195cd2bd3e41bf242bde5e8476be2c7d1e4da8d239d71794c0364",
+      "requests": 17364,
+      "sparse_array_bytes": 593948,
+      "sparse_disk_bytes": 110431,
+      "sparse_file": "test_sparse.npz",
+      "sparse_sha256": "cece3d52a11275efd6592ce61cef18a350ac4c878e55e998e37d0c1003597d56"
+    },
+    "train": {
+      "active_positions": 394732,
+      "measured_batch_rows": 64,
+      "measured_float32_batch_bytes": 8704000,
+      "measured_uint8_batch_bytes": 2176000,
+      "metadata_disk_bytes": 10399331,
+      "metadata_file": "train_metadata.jsonl",
+      "metadata_sha256": "742ec65a7371637a932539a527300a738e77f57d063663682ad94e34c84908a1",
+      "requests": 34728,
+      "sparse_array_bytes": 928380,
+      "sparse_disk_bytes": 208747,
+      "sparse_file": "train_sparse.npz",
+      "sparse_sha256": "0369fbc531518e3356a798f9fa6baa4fe914b1f42d46f5f12d7440faebc485fc"
+    },
+    "validation": {
+      "active_positions": 132109,
+      "measured_batch_rows": 64,
+      "measured_float32_batch_bytes": 8704000,
+      "measured_uint8_batch_bytes": 2176000,
+      "metadata_disk_bytes": 1736438,
+      "metadata_file": "validation_metadata.jsonl",
+      "metadata_sha256": "dca30982a048dd4dc71406476ffd3a9ca77452b14c9737b787e7af8f964a651a",
+      "requests": 5789,
+      "sparse_array_bytes": 287378,
+      "sparse_disk_bytes": 52971,
+      "sparse_file": "validation_sparse.npz",
+      "sparse_sha256": "5586cfc669ad70bceaf0a4bf63da9a8311a7081e4e96905e98fa50435753e427"
+    }
+  },
+  "shape": [
+    200,
+    170,
+    1
+  ],
+  "sparse_storage": "npz CSR-style indptr uint32 and indices uint16, implicit ones"
+}

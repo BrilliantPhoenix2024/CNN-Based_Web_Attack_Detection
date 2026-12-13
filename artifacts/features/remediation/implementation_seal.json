@@ -1,0 +1,8 @@
+{
+  "scripts/compare_oov_strategies.py": "749f693b7ba3942b4adbf2de4145b3a8e704589819cc5ca92b82ddbb1da0dbab",
+  "src/features/collision_analysis.py": "297eeaacc6621d8d7dc33b58535972fbdca9ed7f0a3c2bb09a59dac15772eeac",
+  "src/features/matrix_encoder.py": "364bbdf88c74555faac8aeabf87262b130afdb1f15e58adc25b9dd33500bdda0",
+  "src/features/oov_encoder.py": "8abe1bf542ee12e044029336439eadd7ce8b4d17cc3c88036552ae83583f0694",
+  "src/features/oov_protocol.py": "402addca1109b42b7ab48af08682604c46306dbace98c780b6bb7aecf48f99b5",
+  "src/features/vocabulary.py": "219bba26e2081fc9970d0ed08ca49e512b3a7384c9bbb0fb23c5dd9a9c2b1d53"
+}

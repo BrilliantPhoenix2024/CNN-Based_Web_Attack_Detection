@@ -1,0 +1,27 @@
+{
+  "configuration": {
+    "approved_preprocessing_checksums_sha256": "fea43d1651590d47a40a7f4fc10c3e9091eab3c885a7e2145d6d20ff0276b237",
+    "approved_split_sha256": "cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1",
+    "batch_size": 64,
+    "mapping": "row_major",
+    "matrix_dtype": "uint8",
+    "max_known_tokens": 33999,
+    "min_term_frequency": 1,
+    "oov_policy": "reserved_presence_at_zero",
+    "ranking": "descending_term_frequency_then_lexical",
+    "shape": [
+      200,
+      170,
+      1
+    ],
+    "version": 1
+  },
+  "encoder_config_sha256": "91bd29d8b7c96503fae7242c4607fa3f0e4c597bf1adadaed8a4f2bb4d083818",
+  "fitted_partition": "train",
+  "known_positions": 33999,
+  "oov_index": 0,
+  "positions": 34000,
+  "training_documents": 34728,
+  "unused_positions": 0,
+  "vocabulary_sha256": "ed26930f9e49dd6f8f036d88ebe0b229c411664ae6fde2f741209556963f336c"
+}

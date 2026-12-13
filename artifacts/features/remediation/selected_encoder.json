@@ -1,0 +1,25 @@
+{
+  "binary": true,
+  "candidate": "D",
+  "hash_algorithm": "blake2b_64_keyed",
+  "hash_seed": 42,
+  "hashed_range": [
+    0,
+    34000
+  ],
+  "known_start": null,
+  "mapping": "row_major",
+  "reserved_positions": [],
+  "shape": [
+    200,
+    170,
+    1
+  ],
+  "strategy": {
+    "buckets": 34000,
+    "known_capacity": 0,
+    "mode": "full_hash",
+    "paper_similarity_rank": 3
+  },
+  "vocabulary_sha256": null
+}

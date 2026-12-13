@@ -1,0 +1,22 @@
+version: 1
+hash_algorithm: blake2b_64_keyed
+hash_seed: 42
+positions: 34000
+shape: [200, 170, 1]
+min_term_frequency: 1
+selection_order:
+  - development_ambiguity_floor
+  - distinct_token_set_mergers
+  - train_validation_collision_groups
+  - descending_development_occurrence_coverage
+  - sparse_array_bytes
+  - paper_similarity_rank
+  - candidate_id
+candidates:
+  A: {mode: bucket, buckets: 1, known_capacity: 33999, paper_similarity_rank: 0}
+  B: {mode: drop, buckets: 0, known_capacity: 33999, paper_similarity_rank: 1}
+  C16: {mode: bucket, buckets: 16, known_capacity: 33984, paper_similarity_rank: 2}
+  C64: {mode: bucket, buckets: 64, known_capacity: 33936, paper_similarity_rank: 2}
+  C256: {mode: bucket, buckets: 256, known_capacity: 33744, paper_similarity_rank: 2}
+  C1024: {mode: bucket, buckets: 1024, known_capacity: 32976, paper_similarity_rank: 2}
+  D: {mode: full_hash, buckets: 34000, known_capacity: 0, paper_similarity_rank: 3}
