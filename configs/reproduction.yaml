@@ -1,0 +1,21 @@
+python: "3.12"
+dataset:
+  name: CSIC2010v2
+  labels:
+    normal: 0
+    malicious: 1
+split:
+  seed: 42
+  controlled:
+    train: 0.60
+    validation: 0.10
+    test: 0.30
+  paper_reference:
+    train: 0.70
+    holdout: 0.30
+representation:
+  input_shape: [200, 170, 1]
+training:
+  epoch_budgets: [200, 400]
+  optimizer: sgd
+  loss: binary_crossentropy

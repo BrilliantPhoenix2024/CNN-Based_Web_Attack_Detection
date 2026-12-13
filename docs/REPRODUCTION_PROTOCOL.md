@@ -1,0 +1,19 @@
+# Reproduction protocol
+
+## Paper-aligned experiment
+
+Preserve the URL/payload representation, exclusion of headers, bag-of-words dictionary, binary 200 × 170 × 1 model input, two convolution/pooling stages, BCE, SGD and 200-/400-epoch budgets. Keep the 70/30 reference allocation as a descriptive comparison. If its holdout participates in epoch selection, report its scores as validation. Record actual sample counts and group-induced ratio deviations.
+
+## Controlled experiment
+
+Obtain authorized CSIC2010v2 files and freeze source hashes and parser version. Quarantine contradictory label groups with auditable counts. Group exact raw duplicates and requests that share a deterministic label-free equivalence key, including requests that become identical after header exclusion. Persist sample IDs, group IDs and assignments. Target stratified, group-preserving 60/10/30 splits with seed 42. Verify pairwise disjointness and publish realized proportions.
+
+Derive EDA that informs modeling from training data. Fit vocabulary, statistics and any learned transformations from training only. Persist a versioned encoder, split manifest, configuration, library versions, hardware, seeds and data order policy. Densify matrices by batch to constrain memory. Record determinism settings and any operations with numerical drift.
+
+Start 200- and 400-epoch experiments with the same initialization and ordering policy. Persist best validation and final checkpoints, loss and accuracy histories, and duration. Predefine validation-based checkpoint selection and tie handling before training. Keep decision threshold at 0.5 unless a development-only procedure has been declared. Freeze model selection before opening the test outputs and retain partial traces if runs are interrupted.
+
+## Evaluation and extensions
+
+Class 1 is positive. Specificity = TN/(TN+FP), FPR = FP/(TN+FP), and FNR = FN/(FN+TP). Report undefined rates explicitly. Compute ROC-AUC from unthresholded malicious-class probabilities for the CNN. Use validation-fitted calibration for methods that require probabilities, or explicitly report AUC based on continuous scores and identify the score type. Save sample IDs, labels, scores, thresholded decisions and artifact hashes. Distinguish peak epoch validation accuracy, mean epoch validation accuracy and independent test accuracy.
+
+Fit baselines and compare them on the same frozen manifests. Use developmental checks for robustness plans. Evaluate malformed requests, unseen tokens and latency using passive, local classification, with benign fixtures or inert examples. Where feasible, quantify repeated-seed variability using a predeclared seed list. Report resource limits and evidence for each completed experiment.

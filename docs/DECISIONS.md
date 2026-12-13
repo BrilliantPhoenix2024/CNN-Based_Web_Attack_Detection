@@ -1,0 +1,14 @@
+# Decisions
+
+| ID | Classification | Decision |
+|---|---|---|
+| D01 | Paper-aligned | Use the reported corpus identity, URL/payload features, binary input dimensions, CNN stage order, SGD, BCE and epoch budgets. |
+| D02 | Reproduction assumption | Assign dictionary IDs by decreasing training token frequency with lexical tie-breaking. Use row-major positions and set known token positions to one regardless of label or repetition. Preserve frequencies as dictionary metadata. |
+| D03 | Reproduction assumption | Reserve one of 34,000 cells for unknown or capacity-excluded tokens. Fix the vocabulary limit, matrix axis order and mapping version in the encoder. |
+| D04 | Reproduction assumption | Start with raw percent escapes and plus signs as literal value content. Split pairs on parameter separators and preserve text after the first equals sign. Finalize malformed-input behavior and parser tests in Phase 03. |
+| D05 | Reproduction assumption | Use one sigmoid output for the malicious class. Choose and record filter sizes, strides, dense units and training hyperparameters in Phase 05. |
+| D06 | Methodological improvement | Fit feature preprocessing only after splitting. Group equivalent requests and use a separate validation set for checkpoint selection. |
+| D07 | Methodological improvement | Preserve prediction-level evidence and calculate metrics independently with malicious as positive. |
+| D08 | Experimental extension | Add matched baselines, repeated seeds where feasible, malformed-input and unknown-token analysis, latency, and a local inference demonstration. |
+| D09 | Engineering | Target Python 3.12 and CPU execution locally. Treat GPU execution on Linux/WSL as a separate environment to verify. Direct dependencies are pinned for setup and the final research environment will receive platform-specific resolved locks before the reproducibility gate. |
+| D10 | Git | Preserve the configured origin and current branch. The existing remote uses underscores in its name. Use the requested display title in documentation. |
