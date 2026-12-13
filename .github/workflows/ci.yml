@@ -1,4 +1,4 @@
-name: Phase 00 checks
+name: Regression checks
 on: [push, pull_request]
 
 permissions:
@@ -16,8 +16,10 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-          cache-dependency-path: requirements-dev.txt
-      - run: python -m pip install -r requirements-dev.txt
+          cache-dependency-path: |
+            requirements-dev.txt
+            requirements-model.txt
+      - run: python -m pip install -r requirements-dev.txt -r requirements-model.txt
       - run: python -m pip check
       - run: python -m ruff check .
       - run: python -m ruff format --check .

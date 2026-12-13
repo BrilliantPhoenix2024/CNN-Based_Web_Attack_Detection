@@ -1,0 +1,168 @@
+{
+  "approved_partition_sizes": {
+    "quarantine": 3184,
+    "test": 17364,
+    "train": 34728,
+    "validation": 5789
+  },
+  "cnn_configuration_sha256": "d139eb668f23ea1ee0312d9ba58fe33c3b2dd81e71c994ce87572aa27199499f",
+  "estimate_scope": "Linear per-request extrapolation; excludes logging and checkpoint I/O",
+  "host": {
+    "cpu_identifier": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "keras": "3.10.0",
+    "logical_cpu_count": 8,
+    "nvidia_adapter_inventory": [
+      "GeForce MX110, 2048 MiB"
+    ],
+    "os": "Windows-10-10.0.19045-SP0",
+    "physical_ram_bytes": 8464355328,
+    "python": "3.12.16",
+    "tensorflow": "2.19.1",
+    "tensorflow_gpu_count": 0,
+    "tensorflow_physical_devices": [
+      "/physical_device:CPU:0"
+    ]
+  },
+  "matching_initialization_and_samples": true,
+  "partitions_used_for_model": [
+    "train",
+    "validation"
+  ],
+  "test_prediction_count": 0,
+  "tracks": {
+    "A": {
+      "batch_sizes": [
+        32,
+        8
+      ],
+      "checkpoint_bytes": 34517767,
+      "checkpoint_sha256": "cc35bb0d89a55cd740f5732727185533b6efb31d0177a4b6e36ebe553de4c07c",
+      "epochs": 1,
+      "gradient_global_norms": [
+        0.18277111649513245,
+        0.5054163932800293
+      ],
+      "initial_weights_sha256": "8524b56b96a1fca4abd4a5055fc626b7823beab3fd90d6f461015981b84f1884",
+      "input_buffer_bytes_per_step": [
+        4352000,
+        1088000
+      ],
+      "last_input_device": "/job:localhost/replica:0/task:0/device:CPU:0",
+      "linear_200_epoch_estimate_hours": 135.11686319003348,
+      "linear_400_epoch_estimate_hours": 270.23372638006697,
+      "linear_full_epoch_estimate_seconds": 2432.1035374206026,
+      "memory": {
+        "after_restore": {
+          "peak_rss_bytes": 1017827328,
+          "rss_bytes": 881811456
+        },
+        "after_training": {
+          "peak_rss_bytes": 1017827328,
+          "rss_bytes": 834490368
+        },
+        "before_training": {
+          "peak_rss_bytes": 596074496,
+          "rss_bytes": 527302656
+        }
+      },
+      "optimizer_steps": 2,
+      "reload_optimizer_iterations": 2,
+      "reload_prediction_max_abs_difference": 0.0,
+      "smoke_only": true,
+      "training_class_counts": [
+        20,
+        20
+      ],
+      "training_requests": 40,
+      "training_sample_order_sha256": "f6f5eddd0dd866bead273b72ac1ba855e948bb653227cfb5bd75bfcd7324471f",
+      "training_step_losses": [
+        0.6928529739379883,
+        0.6915213465690613
+      ],
+      "training_step_seconds": [
+        2.3325239000841975,
+        0.40230000019073486
+      ],
+      "updated_weights_sha256": "8461fa41685454093359d0b18002f16dd2d48d66aa67578b1aeb73280fe87c9b",
+      "validation_class_counts": [
+        4,
+        4
+      ],
+      "validation_loss": 0.6922745704650879,
+      "validation_probability_range": [
+        0.5015146732330322,
+        0.5042057037353516
+      ],
+      "validation_requests": 8,
+      "validation_sample_order_sha256": "098f6ed75f9f22532ce626f9a03195e62fe995e6ced8973f29946615b1fdc381",
+      "validation_seconds": 0.07977809943258762
+    },
+    "D": {
+      "batch_sizes": [
+        32,
+        8
+      ],
+      "checkpoint_bytes": 34517767,
+      "checkpoint_sha256": "b73f8b5f08d02a293a631943ad312f189cde82810760d02e27318762d4e3e07d",
+      "epochs": 1,
+      "gradient_global_norms": [
+        0.1960933655500412,
+        0.5144644379615784
+      ],
+      "initial_weights_sha256": "8524b56b96a1fca4abd4a5055fc626b7823beab3fd90d6f461015981b84f1884",
+      "input_buffer_bytes_per_step": [
+        4352000,
+        1088000
+      ],
+      "last_input_device": "/job:localhost/replica:0/task:0/device:CPU:0",
+      "linear_200_epoch_estimate_hours": 59.41871527662086,
+      "linear_400_epoch_estimate_hours": 118.83743055324172,
+      "linear_full_epoch_estimate_seconds": 1069.5368749791755,
+      "memory": {
+        "after_restore": {
+          "peak_rss_bytes": 1150664704,
+          "rss_bytes": 1081839616
+        },
+        "after_training": {
+          "peak_rss_bytes": 1115500544,
+          "rss_bytes": 1046679552
+        },
+        "before_training": {
+          "peak_rss_bytes": 1017827328,
+          "rss_bytes": 915611648
+        }
+      },
+      "optimizer_steps": 2,
+      "reload_optimizer_iterations": 2,
+      "reload_prediction_max_abs_difference": 0.0,
+      "smoke_only": true,
+      "training_class_counts": [
+        20,
+        20
+      ],
+      "training_requests": 40,
+      "training_sample_order_sha256": "f6f5eddd0dd866bead273b72ac1ba855e948bb653227cfb5bd75bfcd7324471f",
+      "training_step_losses": [
+        0.6929018497467041,
+        0.692690908908844
+      ],
+      "training_step_seconds": [
+        0.8949084002524614,
+        0.2716263001784682
+      ],
+      "updated_weights_sha256": "74b0166c3a986dad37425075f58c62c8322a84cbce8d863dcb88fd391d18cf31",
+      "validation_class_counts": [
+        4,
+        4
+      ],
+      "validation_loss": 0.692607045173645,
+      "validation_probability_range": [
+        0.4994432330131531,
+        0.5045461654663086
+      ],
+      "validation_requests": 8,
+      "validation_sample_order_sha256": "098f6ed75f9f22532ce626f9a03195e62fe995e6ced8973f29946615b1fdc381",
+      "validation_seconds": 0.07842659950256348
+    }
+  }
+}

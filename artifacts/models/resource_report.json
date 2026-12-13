@@ -1,0 +1,56 @@
+{
+  "activation_estimate_scope": "Listed outputs only; excludes framework and backprop buffers",
+  "after_benchmarks_and_save": {
+    "peak_rss_bytes": 640847872,
+    "rss_bytes": 488865792
+  },
+  "before_build": {
+    "peak_rss_bytes": 399708160,
+    "rss_bytes": 399257600
+  },
+  "benchmark_source": "Synthetic binary zero tensors; no corpus access",
+  "forward_benchmark": {
+    "1": {
+      "after_one_warmup_seconds": [
+        0.02770490013062954,
+        0.026893899776041508,
+        0.02909910026937723
+      ],
+      "input_buffer_bytes": 136000,
+      "input_device": "/job:localhost/replica:0/task:0/device:CPU:0",
+      "median_seconds": 0.02770490013062954,
+      "output_device": "/job:localhost/replica:0/task:0/device:CPU:0"
+    },
+    "32": {
+      "after_one_warmup_seconds": [
+        0.3662469005212188,
+        0.25238029938191175,
+        0.22764920070767403
+      ],
+      "input_buffer_bytes": 4352000,
+      "input_device": "/job:localhost/replica:0/task:0/device:CPU:0",
+      "median_seconds": 0.25238029938191175,
+      "output_device": "/job:localhost/replica:0/task:0/device:CPU:0"
+    }
+  },
+  "host": {
+    "cpu_identifier": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "keras": "3.10.0",
+    "logical_cpu_count": 8,
+    "nvidia_adapter_inventory": [
+      "GeForce MX110, 2048 MiB"
+    ],
+    "os": "Windows-10-10.0.19045-SP0",
+    "physical_ram_bytes": 8464355328,
+    "python": "3.12.16",
+    "tensorflow": "2.19.1",
+    "tensorflow_gpu_count": 0,
+    "tensorflow_physical_devices": [
+      "/physical_device:CPU:0"
+    ]
+  },
+  "initial_model_sha256": "d6b7f491d659be96992f786324facecbfeb10cae186c9ec4ba9c8e67d75df31f",
+  "model_file_bytes": 34517767,
+  "parameter_buffer_bytes": 34482180,
+  "sum_of_float32_layer_outputs_and_input_bytes_at_configured_batch": 282478720
+}

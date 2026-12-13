@@ -1,0 +1,242 @@
+{
+  "architecture": "http_request_cnn",
+  "configuration": {
+    "aggregation": "flatten",
+    "batch_size": 32,
+    "blocks": [
+      {
+        "activation": "relu",
+        "filters": 32,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "padding": "same",
+        "pool_padding": "valid",
+        "pool_size": [
+          2,
+          2
+        ],
+        "pool_strides": [
+          2,
+          2
+        ],
+        "pooling": "max",
+        "strides": [
+          1,
+          1
+        ]
+      },
+      {
+        "activation": "relu",
+        "filters": 64,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "padding": "same",
+        "pool_padding": "valid",
+        "pool_size": [
+          2,
+          2
+        ],
+        "pool_strides": [
+          2,
+          2
+        ],
+        "pooling": "max",
+        "strides": [
+          1,
+          1
+        ]
+      }
+    ],
+    "dropout": 0.0,
+    "hidden_activation": "relu",
+    "hidden_units": [
+      64
+    ],
+    "input_shape": [
+      200,
+      170,
+      1
+    ],
+    "l2": 0.0,
+    "learning_rate": 0.01,
+    "loss": "binary_crossentropy",
+    "optimizer": "sgd",
+    "output_activation": "sigmoid",
+    "output_units": 1,
+    "seed": 42,
+    "threshold": 0.5,
+    "version": 1
+  },
+  "configuration_sha256": "d139eb668f23ea1ee0312d9ba58fe33c3b2dd81e71c994ce87572aa27199499f",
+  "input_shape": [
+    null,
+    200,
+    170,
+    1
+  ],
+  "layers": [
+    {
+      "details": {},
+      "display": "Binary input",
+      "name": "binary_http_matrix",
+      "output_shape": [
+        null,
+        200,
+        170,
+        1
+      ],
+      "parameters": 0,
+      "type": "InputLayer"
+    },
+    {
+      "details": {
+        "activation": "relu",
+        "filters": 32,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "padding": "same",
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "display": "Conv2D 32 \u00b7 relu \u00b7 3 \u00d7 3",
+      "name": "conv_1",
+      "output_shape": [
+        null,
+        200,
+        170,
+        32
+      ],
+      "parameters": 320,
+      "type": "Conv2D"
+    },
+    {
+      "details": {
+        "padding": "valid",
+        "pool_size": [
+          2,
+          2
+        ],
+        "strides": [
+          2,
+          2
+        ]
+      },
+      "display": "Max pooling \u00b7 2 \u00d7 2",
+      "name": "pool_1",
+      "output_shape": [
+        null,
+        100,
+        85,
+        32
+      ],
+      "parameters": 0,
+      "type": "MaxPooling2D"
+    },
+    {
+      "details": {
+        "activation": "relu",
+        "filters": 64,
+        "kernel_size": [
+          3,
+          3
+        ],
+        "padding": "same",
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "display": "Conv2D 64 \u00b7 relu \u00b7 3 \u00d7 3",
+      "name": "conv_2",
+      "output_shape": [
+        null,
+        100,
+        85,
+        64
+      ],
+      "parameters": 18496,
+      "type": "Conv2D"
+    },
+    {
+      "details": {
+        "padding": "valid",
+        "pool_size": [
+          2,
+          2
+        ],
+        "strides": [
+          2,
+          2
+        ]
+      },
+      "display": "Max pooling \u00b7 2 \u00d7 2",
+      "name": "pool_2",
+      "output_shape": [
+        null,
+        50,
+        42,
+        64
+      ],
+      "parameters": 0,
+      "type": "MaxPooling2D"
+    },
+    {
+      "details": {},
+      "display": "Flatten",
+      "name": "flatten",
+      "output_shape": [
+        null,
+        134400
+      ],
+      "parameters": 0,
+      "type": "Flatten"
+    },
+    {
+      "details": {
+        "activation": "relu",
+        "units": 64
+      },
+      "display": "Dense 64 \u00b7 relu",
+      "name": "hidden_1",
+      "output_shape": [
+        null,
+        64
+      ],
+      "parameters": 8601664,
+      "type": "Dense"
+    },
+    {
+      "details": {
+        "activation": "sigmoid",
+        "units": 1
+      },
+      "display": "Dense 1 \u00b7 sigmoid",
+      "name": "anomaly_probability",
+      "output_shape": [
+        null,
+        1
+      ],
+      "parameters": 65,
+      "type": "Dense"
+    }
+  ],
+  "non_trainable_parameters": 0,
+  "output_shape": [
+    null,
+    1
+  ],
+  "total_parameters": 8620545,
+  "tracks": {
+    "A": "paper-aligned dictionary reference",
+    "D": "full-hashing extension"
+  },
+  "trainable_parameters": 8620545
+}

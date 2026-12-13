@@ -26,7 +26,7 @@ python3.12 -m venv .venv
 .venv/bin/python -m pip check
 ~~~
 
-For Phase 00 checks alone, install from requirements-dev.txt. The full requirements pin direct dependencies. The final reproducibility phase will verify resolved platform locks. The configured GitHub Actions workflow runs the setup checks on Linux and Windows.
+For the regression suite, install requirements-dev.txt and requirements-model.txt. The full requirements pin direct dependencies. The final reproducibility phase will verify resolved platform locks. The configured GitHub Actions workflow runs the setup checks on Linux and Windows.
 
 ## Research documentation
 

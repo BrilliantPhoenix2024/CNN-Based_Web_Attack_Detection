@@ -69,3 +69,15 @@ dist/
 /artifacts/features/remediation/figures/*
 !/artifacts/features/remediation/figures/*.png
 !/artifacts/features/remediation/figures/*.pdf
+!/artifacts/models/
+/artifacts/models/*
+!/artifacts/models/.gitkeep
+!/artifacts/models/model_summary.txt
+!/artifacts/models/model_metadata.json
+!/artifacts/models/architecture.png
+!/artifacts/models/architecture.pdf
+!/artifacts/models/data_flow.png
+!/artifacts/models/data_flow.pdf
+!/artifacts/models/resource_report.json
+!/artifacts/models/smoke_training_report.json
+!/artifacts/models/checksums.sha256

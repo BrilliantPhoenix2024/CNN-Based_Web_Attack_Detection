@@ -14,3 +14,6 @@
 /src/features/oov_encoder.py text eol=lf
 /src/features/oov_protocol.py text eol=lf
 /src/features/vocabulary.py text eol=lf
+/artifacts/models/*.json text eol=lf
+/artifacts/models/model_summary.txt text eol=lf -whitespace
+/artifacts/models/checksums.sha256 text eol=lf

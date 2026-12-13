@@ -1,0 +1,14 @@
+version: 1
+experiment: CNN-D-200
+track: D
+encoder_metadata: artifacts/features/remediation/selection_decision.json
+model_configuration: configs/cnn.yaml
+split_manifest: artifacts/data/split_manifest.json
+split_manifest_sha256: cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1
+trajectory: CNN-D-shared-400
+epoch_budget: 200
+trajectory_epochs: 400
+preserved_checkpoints: [200, 400]
+selection_metric: val_accuracy
+selection_tie_break: earliest_epoch
+threshold: 0.5
