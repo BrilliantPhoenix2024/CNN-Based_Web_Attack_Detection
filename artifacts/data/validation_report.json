@@ -1,0 +1,37 @@
+{
+  "observations": {
+    "class_counts": {
+      "malicious": 25065,
+      "normal": 36000
+    },
+    "conflicting_label_groups": 0,
+    "duplicate_groups": 0,
+    "duplicate_rows_beyond_first": 0,
+    "invalid_label_rows": 0,
+    "malformed_rows": 0,
+    "request_groups": 61065,
+    "rows": 61065
+  },
+  "source_representation": {
+    "csv_member": {
+      "bytes": 104994169,
+      "name": "output_http_csic_2010_weka_with_duplications_RAW-RFC2616_escd_v02_full.csv",
+      "sha256": "40405eadde600418e5568b717f1d99246bae28ba1b67c7941f8180122dc5bcb7"
+    },
+    "derived_csv_rows": {
+      "anom": 119585,
+      "norm": 104000
+    },
+    "distinct_bare_indices": 36000,
+    "exact_duplicate_csv_rows_beyond_first": 0,
+    "methods_by_source_object": {
+      "GET": 43088,
+      "POST": 17580,
+      "PUT": 397
+    },
+    "multirow_source_objects": 23881,
+    "reconstructed_body_length_checks": 17977,
+    "reconstructed_export_sha256": "fd9f7a687fc0fc7f88495b59a98785c9fd1684ca92c8203ff750daaaadc7d813"
+  },
+  "status": "audited"
+}

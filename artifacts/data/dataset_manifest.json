@@ -1,0 +1,23 @@
+{
+  "format": "scully-raw-v02",
+  "identity_verification": "operator_supplied_evidence",
+  "input": {
+    "bytes": 4101738,
+    "name": "scully-full-raw-v02.zip",
+    "sha256": "46f207d266909bfd46cb255d8a357828cba9ee49a93d8ea7becf0354c7446a0e"
+  },
+  "paper_reference_counts": {
+    "malicious": 119585,
+    "normal": 104000,
+    "total": 223585
+  },
+  "provenance": {
+    "dataset": "Scully CSIC 2010 RAW v02",
+    "export_method": "Group by original class namespace and packet index. Recombine encoded components in CSV row order into GET query or POST/PUT form body, restore available headers, use CRLF framing and preserve source group ID.",
+    "release_evidence": "Full RAW v02 release notes at https://petescully.co.uk/research/csic-2010-http-dataset-in-csv-format-for-weka-analysis/ and Scully thesis section 6.7.1. Acquired 2026-12-13 via HTTPS redirect to www.lexr.ai.",
+    "source": "https://lexr.ai/csic_dataset/output_http_csic_2010_weka_with_duplications_RAW-RFC2616_escd_v02_full.csv.zip",
+    "use_terms": "Scully explicitly invites reuse and requests attribution to original CSIC creators and citation of his thesis for academic work. The original CSIC release page provides public downloads for WAF testing. Used locally for academic analysis. No raw redistribution."
+  },
+  "representation": "reconstructed_http_1x",
+  "status": "local_export_audited"
+}

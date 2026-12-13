@@ -1,6 +1,6 @@
 # CNN-Based Web Attack Detection
 
-A defensive research project for classifying recorded HTTP requests as normal (0) or malicious (1), based on Adem Tekerek's [2021 CNN paper](https://doi.org/10.1016/j.cose.2020.102096). Phase 00 establishes the research protocol and tests the project configuration. Corpus acquisition, model implementation and experiments are later phases.
+A defensive research project for classifying recorded HTTP requests as normal (0) or malicious (1), based on Adem Tekerek's [2021 CNN paper](https://doi.org/10.1016/j.cose.2020.102096). Phase 00 establishes the protocol. Phase 01 acquired and audited Scully CSIC 2010 Full RAW v02 for methodological reproduction. Model implementation and experiments are later phases.
 
 ## Setup
 
@@ -33,6 +33,7 @@ For Phase 00 checks alone, install from requirements-dev.txt. The full requireme
 - [Paper analysis and traceability](docs/PAPER_ANALYSIS.md)
 - [Reproduction and evaluation protocol](docs/REPRODUCTION_PROTOCOL.md)
 - [Decisions and assumptions](docs/DECISIONS.md)
+- [Dataset acquisition and local validation](data/README.md)
 - [Phase acceptance criteria](docs/PROJECT_ROADMAP.md)
 
 Keep raw corpora and experiment artifacts in their ignored local directories. The expected CSIC2010v2 counts in the paper analysis are reference figures.

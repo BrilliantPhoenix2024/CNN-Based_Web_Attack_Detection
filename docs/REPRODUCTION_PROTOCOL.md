@@ -6,7 +6,7 @@ Preserve the URL/payload representation, exclusion of headers, bag-of-words dict
 
 ## Controlled experiment
 
-Obtain authorized CSIC2010v2 files and freeze source hashes and parser version. Quarantine contradictory label groups with auditable counts. Group exact raw duplicates and requests that share a deterministic label-free equivalence key, including requests that become identical after header exclusion. Persist sample IDs, group IDs and assignments. Target stratified, group-preserving 60/10/30 splits with seed 42. Verify pairwise disjointness and publish realized proportions.
+Freeze the Scully CSIC 2010 Full RAW v02 source and adapter. Use one reconstructed request per original class namespace and packet index. This is a methodological reproduction on a documented derivative. See [dataset selection](DATASET_SELECTION.md) for the representation and remaining ambiguity. Quarantine contradictory label groups with auditable counts. Group exact raw duplicates and requests that share a deterministic label-free equivalence key, including requests that become identical after header exclusion. Persist sample IDs, group IDs and assignments. Target stratified, group-preserving 60/10/30 splits with seed 42. Verify pairwise disjointness and publish realized proportions.
 
 Derive EDA that informs modeling from training data. Fit vocabulary, statistics and any learned transformations from training only. Persist a versioned encoder, split manifest, configuration, library versions, hardware, seeds and data order policy. Densify matrices by batch to constrain memory. Record determinism settings and any operations with numerical drift.
 

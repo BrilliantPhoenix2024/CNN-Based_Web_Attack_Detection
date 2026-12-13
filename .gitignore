@@ -18,5 +18,10 @@ dist/
 *.key
 /data/*
 !/data/.gitkeep
+!/data/README.md
 /artifacts/*
 !/artifacts/.gitkeep
+!/artifacts/data/
+/artifacts/data/*
+!/artifacts/data/dataset_manifest.json
+!/artifacts/data/validation_report.json

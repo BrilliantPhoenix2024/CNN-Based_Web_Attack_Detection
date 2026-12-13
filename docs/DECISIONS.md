@@ -12,3 +12,4 @@
 | D08 | Experimental extension | Add matched baselines, repeated seeds where feasible, malformed-input and unknown-token analysis, latency, and a local inference demonstration. |
 | D09 | Engineering | Target Python 3.12 and CPU execution locally. Treat GPU execution on Linux/WSL as a separate environment to verify. Direct dependencies are pinned for setup and the final research environment will receive platform-specific resolved locks before the reproducibility gate. |
 | D10 | Git | Preserve the configured origin and current branch. The existing remote uses underscores in its name. Use the requested display title in documentation. |
+| D11 | Dataset substitution | Use publisher-supplied Scully CSIC 2010 Full RAW v02 for methodological reproduction. Use reconstructed requests as the unit, preserve source class namespace and packet index for group control, and treat published Tekerek results as literature evidence. |
