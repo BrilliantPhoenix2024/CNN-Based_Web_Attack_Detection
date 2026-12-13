@@ -10,7 +10,9 @@ Each phase ends at an explicit approval gate. Present tests, status, intended st
 | 03 Preprocessing | Deterministically parse and tokenize HTTP without feeding headers or labels into feature construction. Test malformed, empty and encoded input. |
 | 04 Matrix encoder | Persist the training-only dictionary and label-independent binary encoder. Test capacity, OOV, shape and deterministic transforms. Audit exact matrix equality and require approval before changes if new collisions occur. |
 | 05 CNN | Build and summarize the model, verify its shape and forward pass, and complete a small training smoke test. |
-| 06 Training | Persist CNN-A-200, CNN-A-400, CNN-D-200 and CNN-D-400 under the [matched training plan](TRAINING_PROTOCOL.md), with two shared trajectories and fixed budget checkpoints, or document actual partial runs and blockers. |
+| 06A Hardware feasibility | Measure matched development-only optimizer updates, batch resource limits and projected budgets. Record the execution recommendation. |
+| 06B Pipeline and bounded pilot | Implement and verify the resumable training pipeline and run a separately approved development pilot. |
+| 06C Full training | Persist CNN-A-200, CNN-A-400, CNN-D-200 and CNN-D-400 via two shared trajectories under the [matched training plan](TRAINING_PROTOCOL.md), with fixed checkpoints. |
 | 07 Evaluation | Freeze selection and reproduce independent metrics from persisted test predictions. Verify metrics and error-analysis artifacts. |
 | 08 Baselines and robustness | Compare baselines under matched splits and report measured robustness, variability, size and latency where feasible. Report token length by class, OOV, vocabulary coverage, performance by request length and distribution-shift limits. Complete the mandatory [quarantine and method-feature sensitivity experiment](PREPROCESSING.md#mandatory-phase-08-sensitivity-experiment), including disjoint ambiguous request evaluation, without using the primary test. |
 | 09 Inference | Load saved preprocessing and model from CLI and local Streamlit app. Verify actual local predictions end to end. |

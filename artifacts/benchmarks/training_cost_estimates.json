@@ -1,0 +1,189 @@
+{
+  "combined_two_trajectories_hours": {
+    "16": {
+      "median": {
+        "epoch_200_hours": 83.94567322606841,
+        "epoch_400_hours": 167.89134645213682
+      },
+      "p10": {
+        "epoch_200_hours": 82.51458400833006,
+        "epoch_400_hours": 165.02916801666012
+      },
+      "p90": {
+        "epoch_200_hours": 88.35489464856477,
+        "epoch_400_hours": 176.70978929712953
+      }
+    },
+    "32": {
+      "median": {
+        "epoch_200_hours": 73.25167510234233,
+        "epoch_400_hours": 146.50335020468466
+      },
+      "p10": {
+        "epoch_200_hours": 71.52089314473173,
+        "epoch_400_hours": 143.04178628946346
+      },
+      "p90": {
+        "epoch_200_hours": 78.31010346362987,
+        "epoch_400_hours": 156.62020692725974
+      }
+    }
+  },
+  "excluded_costs": "Startup, interrupted work, history persistence and non-per-epoch saves.",
+  "method": "Timed full and incomplete steps, validation, and one save per epoch.",
+  "per_track": {
+    "A": {
+      "16": {
+        "checkpoint_reload_once_seconds": 0.16944730002433062,
+        "checkpoint_save_per_epoch_seconds": 0.18228300008922815,
+        "timing_scenarios": {
+          "median": {
+            "epoch_200_hours": 42.02263764804229,
+            "epoch_400_hours": 84.04527529608458,
+            "epoch_seconds": 756.4074776647612,
+            "training_seconds": 718.5706309359521,
+            "validation_seconds": 37.65456372871995
+          },
+          "p10": {
+            "epoch_200_hours": 41.40961740381705,
+            "epoch_400_hours": 82.8192348076341,
+            "epoch_seconds": 745.373113268707,
+            "training_seconds": 707.6169054143131,
+            "validation_seconds": 37.57392485430464
+          },
+          "p90": {
+            "epoch_200_hours": 43.03895815716435,
+            "epoch_400_hours": 86.0779163143287,
+            "epoch_seconds": 774.7012468289583,
+            "training_seconds": 734.8873987436294,
+            "validation_seconds": 39.63156508523971
+          }
+        },
+        "train_steps": {
+          "full_steps": 2170,
+          "steps": 2171,
+          "tail_size": 8
+        },
+        "validation_steps": {
+          "full_steps": 361,
+          "steps": 362,
+          "tail_size": 13
+        }
+      },
+      "32": {
+        "checkpoint_reload_once_seconds": 0.17384860012680292,
+        "checkpoint_save_per_epoch_seconds": 0.41651600040495396,
+        "timing_scenarios": {
+          "median": {
+            "epoch_200_hours": 36.486475443364014,
+            "epoch_400_hours": 72.97295088672803,
+            "epoch_seconds": 656.7565579805523,
+            "training_seconds": 621.1708678267896,
+            "validation_seconds": 35.169174153357744
+          },
+          "p10": {
+            "epoch_200_hours": 35.851021994065704,
+            "epoch_400_hours": 71.70204398813141,
+            "epoch_seconds": 645.3183958931827,
+            "training_seconds": 610.3910667954945,
+            "validation_seconds": 34.51081309728325
+          },
+          "p90": {
+            "epoch_200_hours": 38.61868012729101,
+            "epoch_400_hours": 77.23736025458201,
+            "epoch_seconds": 695.1362422912382,
+            "training_seconds": 658.6440960618668,
+            "validation_seconds": 36.075630228966475
+          }
+        },
+        "train_steps": {
+          "full_steps": 1085,
+          "steps": 1086,
+          "tail_size": 8
+        },
+        "validation_steps": {
+          "full_steps": 180,
+          "steps": 181,
+          "tail_size": 29
+        }
+      }
+    },
+    "D": {
+      "16": {
+        "checkpoint_reload_once_seconds": 0.15902469959110022,
+        "checkpoint_save_per_epoch_seconds": 0.16753830015659332,
+        "timing_scenarios": {
+          "median": {
+            "epoch_200_hours": 41.92303557802612,
+            "epoch_400_hours": 83.84607115605225,
+            "epoch_seconds": 754.6146404044703,
+            "training_seconds": 717.1126738372259,
+            "validation_seconds": 37.33442826708779
+          },
+          "p10": {
+            "epoch_200_hours": 41.10496660451301,
+            "epoch_400_hours": 82.20993320902602,
+            "epoch_seconds": 739.8893988812342,
+            "training_seconds": 702.43520209454,
+            "validation_seconds": 37.28665848653763
+          },
+          "p90": {
+            "epoch_200_hours": 45.315936491400414,
+            "epoch_400_hours": 90.63187298280083,
+            "epoch_seconds": 815.6868568452076,
+            "training_seconds": 776.5014193276875,
+            "validation_seconds": 39.01789921736345
+          }
+        },
+        "train_steps": {
+          "full_steps": 2170,
+          "steps": 2171,
+          "tail_size": 8
+        },
+        "validation_steps": {
+          "full_steps": 361,
+          "steps": 362,
+          "tail_size": 13
+        }
+      },
+      "32": {
+        "checkpoint_reload_once_seconds": 0.17052670009434223,
+        "checkpoint_save_per_epoch_seconds": 0.18067320063710213,
+        "timing_scenarios": {
+          "median": {
+            "epoch_200_hours": 36.76519965897832,
+            "epoch_400_hours": 73.53039931795664,
+            "epoch_seconds": 661.7735938616097,
+            "training_seconds": 626.5390901379287,
+            "validation_seconds": 35.05383052304387
+          },
+          "p10": {
+            "epoch_200_hours": 35.66987115066602,
+            "epoch_400_hours": 71.33974230133204,
+            "epoch_seconds": 642.0576807119884,
+            "training_seconds": 607.1014855080284,
+            "validation_seconds": 34.77552200332284
+          },
+          "p90": {
+            "epoch_200_hours": 39.69142333633887,
+            "epoch_400_hours": 79.38284667267774,
+            "epoch_seconds": 714.4456200540997,
+            "training_seconds": 677.93286071131,
+            "validation_seconds": 36.33208614215255
+          }
+        },
+        "train_steps": {
+          "full_steps": 1085,
+          "steps": 1086,
+          "tail_size": 8
+        },
+        "validation_steps": {
+          "full_steps": 180,
+          "steps": 181,
+          "tail_size": 29
+        }
+      }
+    }
+  },
+  "range_scope": "Observed timing P10/P90 scenarios, not confidence intervals."
+}

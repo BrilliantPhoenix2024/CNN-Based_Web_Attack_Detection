@@ -1,0 +1,3068 @@
+{
+  "approved_cnn_fingerprint": "d139eb668f23ea1ee0312d9ba58fe33c3b2dd81e71c994ce87572aa27199499f",
+  "approved_partition_sizes": {
+    "quarantine": 3184,
+    "test": 17364,
+    "train": 34728,
+    "validation": 5789
+  },
+  "cases": [
+    {
+      "available_ram_before_case_bytes": 1310351360,
+      "batch_size": 16,
+      "case_wall_s": 16.75,
+      "checkpoint_bytes": 34517767,
+      "checkpoint_reload_seconds": 0.16944730002433062,
+      "checkpoint_save_seconds": 0.18228300008922815,
+      "initial_weights_sha256": "8524b56b96a1fca4abd4a5055fc626b7823beab3fd90d6f461015981b84f1884",
+      "memory_after_reload": {
+        "peak_rss_bytes": 924127232,
+        "rss_bytes": 889610240
+      },
+      "memory_after_training": {
+        "peak_rss_bytes": 849289216,
+        "rss_bytes": 846127104
+      },
+      "optimizer_updates_all": 20,
+      "profiles": {
+        "train_full": {
+          "cpu_percent_of_one_logical_core": 413.38196184277405,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.20559689961373806,
+              "cpu_seconds": 1.453125,
+              "dense_seconds": 0.0010516000911593437,
+              "forward_seconds": 0.10271359980106354,
+              "optimizer_seconds": 0.020769299939274788,
+              "samples": 16,
+              "tensor_seconds": 0.0022560004144906998,
+              "total_seconds": 0.33238739985972643
+            },
+            {
+              "backward_seconds": 0.20793640054762363,
+              "cpu_seconds": 1.328125,
+              "dense_seconds": 0.0009447000920772552,
+              "forward_seconds": 0.10318029951304197,
+              "optimizer_seconds": 0.019982799887657166,
+              "samples": 16,
+              "tensor_seconds": 0.0019990000873804092,
+              "total_seconds": 0.33404320012778044
+            },
+            {
+              "backward_seconds": 0.1959403995424509,
+              "cpu_seconds": 1.359375,
+              "dense_seconds": 0.0012721996754407883,
+              "forward_seconds": 0.1093305004760623,
+              "optimizer_seconds": 0.021385500207543373,
+              "samples": 16,
+              "tensor_seconds": 0.0026746001094579697,
+              "total_seconds": 0.33060320001095533
+            },
+            {
+              "backward_seconds": 0.20913289953023195,
+              "cpu_seconds": 1.5625,
+              "dense_seconds": 0.001057400368154049,
+              "forward_seconds": 0.10437440034002066,
+              "optimizer_seconds": 0.02130110003054142,
+              "samples": 16,
+              "tensor_seconds": 0.003196699544787407,
+              "total_seconds": 0.3390624998137355
+            },
+            {
+              "backward_seconds": 0.20013529993593693,
+              "cpu_seconds": 1.25,
+              "dense_seconds": 0.0010743001475930214,
+              "forward_seconds": 0.10349839925765991,
+              "optimizer_seconds": 0.020264100283384323,
+              "samples": 16,
+              "tensor_seconds": 0.0026023006066679955,
+              "total_seconds": 0.3275744002312422
+            },
+            {
+              "backward_seconds": 0.19864009972661734,
+              "cpu_seconds": 1.28125,
+              "dense_seconds": 0.00086240004748106,
+              "forward_seconds": 0.11087030079215765,
+              "optimizer_seconds": 0.020512700080871582,
+              "samples": 16,
+              "tensor_seconds": 0.0015678992494940758,
+              "total_seconds": 0.3324533998966217
+            },
+            {
+              "backward_seconds": 0.20342779997736216,
+              "cpu_seconds": 1.640625,
+              "dense_seconds": 0.0009949998930096626,
+              "forward_seconds": 0.10311250016093254,
+              "optimizer_seconds": 0.021129700355231762,
+              "samples": 16,
+              "tensor_seconds": 0.0018170997500419617,
+              "total_seconds": 0.3304821001365781
+            },
+            {
+              "backward_seconds": 0.21384960040450096,
+              "cpu_seconds": 1.234375,
+              "dense_seconds": 0.0011149998754262924,
+              "forward_seconds": 0.10372649971395731,
+              "optimizer_seconds": 0.01963720005005598,
+              "samples": 16,
+              "tensor_seconds": 0.002153799869120121,
+              "total_seconds": 0.34048209991306067
+            },
+            {
+              "backward_seconds": 0.20109349954873323,
+              "cpu_seconds": 1.296875,
+              "dense_seconds": 0.0008191997185349464,
+              "forward_seconds": 0.10144160035997629,
+              "optimizer_seconds": 0.021047400310635567,
+              "samples": 16,
+              "tensor_seconds": 0.0014204997569322586,
+              "total_seconds": 0.3258221996948123
+            },
+            {
+              "backward_seconds": 0.19654840044677258,
+              "cpu_seconds": 1.375,
+              "dense_seconds": 0.0009949002414941788,
+              "forward_seconds": 0.10259940009564161,
+              "optimizer_seconds": 0.020715800113976002,
+              "samples": 16,
+              "tensor_seconds": 0.0017070993781089783,
+              "total_seconds": 0.32256560027599335
+            },
+            {
+              "backward_seconds": 0.2009356003254652,
+              "cpu_seconds": 1.265625,
+              "dense_seconds": 0.0010257000103592873,
+              "forward_seconds": 0.1081177992746234,
+              "optimizer_seconds": 0.01950860023498535,
+              "samples": 16,
+              "tensor_seconds": 0.0018977001309394836,
+              "total_seconds": 0.3314853999763727
+            },
+            {
+              "backward_seconds": 0.20261909998953342,
+              "cpu_seconds": 1.390625,
+              "dense_seconds": 0.0008706003427505493,
+              "forward_seconds": 0.10325529985129833,
+              "optimizer_seconds": 0.02112480066716671,
+              "samples": 16,
+              "tensor_seconds": 0.0015153996646404266,
+              "total_seconds": 0.32938520051538944
+            }
+          ],
+          "sample_order_sha256": "330bde705c8a97750570b5530ce05b28b9c57b74e9f4fc0a7334bbb631f72aea",
+          "samples_per_second": 48.285528014486765,
+          "timing": {
+            "backward_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.005002568692971638,
+              "iqr_to_median": 0.03180616592568777,
+              "mean": 0.2029879999657472,
+              "median": 0.20185629976913333,
+              "p10": 0.19675757037475705,
+              "p90": 0.20901324963197113,
+              "population_sd": 0.005109936524700632,
+              "q1": 0.19976149988360703,
+              "q3": 0.20618177484720945
+            },
+            "cpu_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.005813953488372093,
+              "iqr_to_median": 0.09593023255813954,
+              "mean": 1.3697916666666667,
+              "median": 1.34375,
+              "p10": 1.2515625,
+              "p90": 1.5515625,
+              "population_sd": 0.12125465340440432,
+              "q1": 1.27734375,
+              "q3": 1.40625
+            },
+            "dense_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.058940134856732,
+              "iqr_to_median": 0.13406261666305636,
+              "mean": 0.0010069167086233695,
+              "median": 0.001010349951684475,
+              "p10": 0.000863220077008009,
+              "p90": 0.0011109299026429652,
+              "population_sd": 0.00011914898479319226,
+              "q1": 0.0009261751547455788,
+              "q3": 0.001061625313013792
+            },
+            "forward_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.007279190611513885,
+              "iqr_to_median": 0.022224269869002847,
+              "mean": 0.10468504996970296,
+              "median": 0.10337684955447912,
+              "p10": 0.1026108200661838,
+              "p90": 0.10920923035591841,
+              "population_sd": 0.002880721211869035,
+              "q1": 0.10301277507096529,
+              "q3": 0.10531025007367134
+            },
+            "optimizer_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.011599355041871026,
+              "iqr_to_median": 0.04494386676343029,
+              "mean": 0.020614916846777003,
+              "median": 0.020742550026625395,
+              "p10": 0.0196717600338161,
+              "p90": 0.021283960063010456,
+              "population_sd": 0.0006139789712950671,
+              "q1": 0.020193775184452534,
+              "q3": 0.021126025589182973
+            },
+            "tensor_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.3423670845233685,
+              "iqr_to_median": 0.3440224184701426,
+              "mean": 0.0020673415468384824,
+              "median": 0.0019483501091599464,
+              "p10": 0.0015206496231257916,
+              "p90": 0.002667370159178972,
+              "population_sd": 0.0005141166978314344,
+              "q1": 0.0016722993459552526,
+              "q3": 0.0023425754625350237
+            },
+            "total_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.0075118331662496485,
+              "iqr_to_median": 0.01183632979070703,
+              "mean": 0.33136222503768903,
+              "median": 0.331044299993664,
+              "p10": 0.3259974197484553,
+              "p90": 0.33856056984514,
+              "population_sd": 0.004826923316266743,
+              "q1": 0.3289325004443526,
+              "q3": 0.3328508499544114
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.2753870999440551,
+              "cpu_seconds": 1.8125,
+              "dense_seconds": 0.00046950019896030426,
+              "forward_seconds": 0.1799413003027439,
+              "optimizer_seconds": 0.0436014998704195,
+              "samples": 16,
+              "tensor_seconds": 0.0013453997671604156,
+              "total_seconds": 0.5007448000833392
+            },
+            {
+              "backward_seconds": 0.20407210011035204,
+              "cpu_seconds": 1.296875,
+              "dense_seconds": 0.001796899363398552,
+              "forward_seconds": 0.10494259931147099,
+              "optimizer_seconds": 0.02015980053693056,
+              "samples": 16,
+              "tensor_seconds": 0.0035721007734537125,
+              "total_seconds": 0.33454350009560585
+            },
+            {
+              "backward_seconds": 0.2201153002679348,
+              "cpu_seconds": 1.328125,
+              "dense_seconds": 0.0011050999164581299,
+              "forward_seconds": 0.1157079990953207,
+              "optimizer_seconds": 0.021558700129389763,
+              "samples": 16,
+              "tensor_seconds": 0.0024831006303429604,
+              "total_seconds": 0.36097020003944635
+            }
+          ]
+        },
+        "train_tail": {
+          "cpu_percent_of_one_logical_core": 379.0722981433182,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.1239630002528429,
+              "cpu_seconds": 0.515625,
+              "dense_seconds": 0.0005327994003891945,
+              "forward_seconds": 0.06674449983984232,
+              "optimizer_seconds": 0.020782699808478355,
+              "samples": 8,
+              "tensor_seconds": 0.0013564005494117737,
+              "total_seconds": 0.21337939985096455
+            },
+            {
+              "backward_seconds": 0.11793479975312948,
+              "cpu_seconds": 0.8125,
+              "dense_seconds": 0.0005962001159787178,
+              "forward_seconds": 0.06423790007829666,
+              "optimizer_seconds": 0.01959110051393509,
+              "samples": 8,
+              "tensor_seconds": 0.0013178996741771698,
+              "total_seconds": 0.20367790013551712
+            },
+            {
+              "backward_seconds": 0.12183219939470291,
+              "cpu_seconds": 0.859375,
+              "dense_seconds": 0.000571100041270256,
+              "forward_seconds": 0.060538300313055515,
+              "optimizer_seconds": 0.02132169995456934,
+              "samples": 8,
+              "tensor_seconds": 0.0010586995631456375,
+              "total_seconds": 0.20532199926674366
+            },
+            {
+              "backward_seconds": 0.11924980022013187,
+              "cpu_seconds": 0.9375,
+              "dense_seconds": 0.0005493992939591408,
+              "forward_seconds": 0.05976659990847111,
+              "optimizer_seconds": 0.02120020054280758,
+              "samples": 8,
+              "tensor_seconds": 0.001235700212419033,
+              "total_seconds": 0.20200170017778873
+            }
+          ],
+          "sample_order_sha256": "e5660a3541aaf55c035f4c9c1bd7cf88d77c254adf5e63a5c5197c422f63f342",
+          "samples_per_second": 38.81700332987578,
+          "timing": {
+            "backward_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.003383912496333054,
+              "iqr_to_median": 0.028569943101174763,
+              "mean": 0.12074494990520179,
+              "median": 0.12054099980741739,
+              "p10": 0.1183292998932302,
+              "p90": 0.1233237599954009,
+              "population_sd": 0.0023275725525926266,
+              "q1": 0.11892105010338128,
+              "q3": 0.12236489960923791
+            },
+            "cpu_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.2803738317757009,
+              "iqr_to_median": 0.16822429906542055,
+              "mean": 0.78125,
+              "median": 0.8359375,
+              "p10": 0.6046875,
+              "p90": 0.9140625,
+              "population_sd": 0.15972693984578806,
+              "q1": 0.73828125,
+              "q3": 0.87890625
+            },
+            "dense_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.0075860653114758455,
+              "iqr_to_median": 0.05734182675644384,
+              "mean": 0.0005623747128993273,
+              "median": 0.0005602496676146984,
+              "p10": 0.0005377793684601783,
+              "p90": 0.0005886700935661792,
+              "population_sd": 2.3787338309535308e-05,
+              "q1": 0.0005452493205666542,
+              "q3": 0.0005773750599473715
+            },
+            "forward_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.08557320757582854,
+              "iqr_to_median": 0.07243648696786044,
+              "mean": 0.0628218250349164,
+              "median": 0.06238810019567609,
+              "p10": 0.05999811002984643,
+              "p90": 0.06599251991137862,
+              "population_sd": 0.0028258419932074004,
+              "q1": 0.06034537521190941,
+              "q3": 0.06486455001868308
+            },
+            "optimizer_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.051166073734533635,
+              "iqr_to_median": 0.03552757930801879,
+              "mean": 0.02072392520494759,
+              "median": 0.020991450175642967,
+              "p10": 0.01994858030229807,
+              "p90": 0.021285250131040812,
+              "population_sd": 0.0006839077209914287,
+              "q1": 0.02048479998484254,
+              "q3": 0.02123057539574802
+            },
+            "tensor_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.1487705454634311,
+              "iqr_to_median": 0.10657491300762571,
+              "mean": 0.0012421749997884035,
+              "median": 0.0012767999432981014,
+              "p10": 0.001111799757927656,
+              "p90": 0.0013448502868413925,
+              "population_sd": 0.00011455005589345851,
+              "q1": 0.0011914500501006842,
+              "q3": 0.0013275248929858208
+            },
+            "total_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.023798540185889026,
+              "iqr_to_median": 0.019938876624043096,
+              "mean": 0.20609524985775352,
+              "median": 0.2044999497011304,
+              "p10": 0.20250456016510726,
+              "p90": 0.21096217967569827,
+              "population_sd": 0.0043662766249411376,
+              "q1": 0.20325885014608502,
+              "q3": 0.20733634941279888
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.12184599973261356,
+              "cpu_seconds": 0.8125,
+              "dense_seconds": 0.0004691006615757942,
+              "forward_seconds": 0.061446900479495525,
+              "optimizer_seconds": 0.020425399765372276,
+              "samples": 8,
+              "tensor_seconds": 0.0010811993852257729,
+              "total_seconds": 0.20526860002428293
+            }
+          ]
+        },
+        "validation_full": {
+          "cpu_percent_of_one_logical_core": 344.5458667416962,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.4375,
+              "dense_seconds": 0.0010532001033425331,
+              "forward_seconds": 0.10098950006067753,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.001957000233232975,
+              "total_seconds": 0.10400080028921366
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.265625,
+              "dense_seconds": 0.0009265998378396034,
+              "forward_seconds": 0.10822580009698868,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.0018170997500419617,
+              "total_seconds": 0.11097059957683086
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.34375,
+              "dense_seconds": 0.0010630004107952118,
+              "forward_seconds": 0.1007353002205491,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.002100699581205845,
+              "total_seconds": 0.10389980021864176
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.421875,
+              "dense_seconds": 0.0009154006838798523,
+              "forward_seconds": 0.10539309959858656,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.0017969999462366104,
+              "total_seconds": 0.10810660012066364
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.265625,
+              "dense_seconds": 0.0010332996025681496,
+              "forward_seconds": 0.10090880002826452,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.001843700185418129,
+              "total_seconds": 0.10378669947385788
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.453125,
+              "dense_seconds": 0.0009396001696586609,
+              "forward_seconds": 0.10140269994735718,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.0017856992781162262,
+              "total_seconds": 0.10412919986993074
+            }
+          ],
+          "sample_order_sha256": "af9071c39fd86ea4c090fef3433b25e6f7955700b542229c81c8bbc06c20f3e7",
+          "samples_per_second": 151.20641466149868,
+          "timing": {
+            "backward_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "cpu_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.20408163265306123,
+              "iqr_to_median": 0.3877551020408163,
+              "mean": 0.3645833333333333,
+              "median": 0.3828125,
+              "p10": 0.265625,
+              "p90": 0.4453125,
+              "population_sd": 0.07795119555779044,
+              "q1": 0.28515625,
+              "q3": 0.43359375
+            },
+            "dense_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.11516036981002037,
+              "iqr_to_median": 0.1200010857327634,
+              "mean": 0.000988516801347335,
+              "median": 0.0009864498861134052,
+              "p10": 0.0009210002608597279,
+              "p90": 0.0010581002570688725,
+              "population_sd": 6.232943496437662e-05,
+              "q1": 0.0009298499207943678,
+              "q3": 0.0010482249781489372
+            },
+            "forward_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.004083160187628237,
+              "iqr_to_median": 0.03425551626271984,
+              "mean": 0.10294253332540393,
+              "median": 0.10119610000401735,
+              "p10": 0.10082205012440681,
+              "p90": 0.10680944984778762,
+              "population_sd": 0.0028609892725922344,
+              "q1": 0.10092897503636777,
+              "q3": 0.10439549968577921
+            },
+            "optimizer_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "tensor_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.08741274574801679,
+              "iqr_to_median": 0.06919270450402136,
+              "mean": 0.0018835331623752911,
+              "median": 0.0018303999677300453,
+              "p10": 0.0017913496121764183,
+              "p90": 0.00202884990721941,
+              "population_sd": 0.0001122632283965793,
+              "q1": 0.0018020248971879482,
+              "q3": 0.0019286752212792635
+            },
+            "total_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.0012338402019786423,
+              "iqr_to_median": 0.030627010226864235,
+              "mean": 0.1058156165915231,
+              "median": 0.1040650000795722,
+              "p10": 0.10384324984624982,
+              "p90": 0.10953859984874725,
+              "population_sd": 0.0027612458457658626,
+              "q1": 0.10392505023628473,
+              "q3": 0.10711225005798042
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.453125,
+              "dense_seconds": 0.0009268997237086296,
+              "forward_seconds": 0.10270290076732635,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.0019391998648643494,
+              "total_seconds": 0.10557060036808252
+            }
+          ]
+        },
+        "validation_tail": {
+          "cpu_percent_of_one_logical_core": 417.6976246656144,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.28125,
+              "dense_seconds": 0.000745200552046299,
+              "forward_seconds": 0.08416280057281256,
+              "optimizer_seconds": 0.0,
+              "samples": 13,
+              "tensor_seconds": 0.001455899327993393,
+              "total_seconds": 0.08636489976197481
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.484375,
+              "dense_seconds": 0.0008519003167748451,
+              "forward_seconds": 0.08453090023249388,
+              "optimizer_seconds": 0.0,
+              "samples": 13,
+              "tensor_seconds": 0.0017149997875094414,
+              "total_seconds": 0.08709869999438524
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.328125,
+              "dense_seconds": 0.000784900039434433,
+              "forward_seconds": 0.08608460053801537,
+              "optimizer_seconds": 0.0,
+              "samples": 13,
+              "tensor_seconds": 0.0015172995626926422,
+              "total_seconds": 0.08838849980384111
+            }
+          ],
+          "sample_order_sha256": "2ca25c5a78a298e6965c8e87469573486b82081afd0d07088786de6f2b6917e8",
+          "samples_per_second": 148.9390387379105,
+          "timing": {
+            "backward_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "cpu_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.38095238095238093,
+              "iqr_to_median": 0.30952380952380953,
+              "mean": 0.3645833333333333,
+              "median": 0.328125,
+              "p10": 0.290625,
+              "p90": 0.453125,
+              "population_sd": 0.08684027083610972,
+              "q1": 0.3046875,
+              "q3": 0.40625
+            },
+            "dense_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.09325980682977764,
+              "iqr_to_median": 0.06797028880609411,
+              "mean": 0.0007940003027518591,
+              "median": 0.000784900039434433,
+              "p10": 0.0007531404495239258,
+              "p90": 0.0008385002613067627,
+              "population_sd": 4.4032723003213886e-05,
+              "q1": 0.000765050295740366,
+              "q3": 0.000818400178104639
+            },
+            "forward_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.013544748834958495,
+              "iqr_to_median": 0.011367440544919595,
+              "mean": 0.08492610044777393,
+              "median": 0.08453090023249388,
+              "p10": 0.08423642050474882,
+              "p90": 0.08577386047691107,
+              "population_sd": 0.0008328530019082723,
+              "q1": 0.08434685040265322,
+              "q3": 0.08530775038525462
+            },
+            "optimizer_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "tensor_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.1056154967996327,
+              "iqr_to_median": 0.08538210445939941,
+              "mean": 0.0015627328927318256,
+              "median": 0.0015172995626926422,
+              "p10": 0.0014681793749332429,
+              "p90": 0.0016754597425460815,
+              "population_sd": 0.00011054833826338558,
+              "q1": 0.0014865994453430176,
+              "q3": 0.0016161496751010418
+            },
+            "total_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.01582917009355184,
+              "iqr_to_median": 0.011616706345770675,
+              "mean": 0.08728403318673372,
+              "median": 0.08709869999438524,
+              "p10": 0.0865116598084569,
+              "p90": 0.08813053984194993,
+              "population_sd": 0.0008364610277830779,
+              "q1": 0.08673179987818003,
+              "q3": 0.08774359989911318
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.421875,
+              "dense_seconds": 0.0006598997861146927,
+              "forward_seconds": 0.09207799937576056,
+              "optimizer_seconds": 0.0,
+              "samples": 13,
+              "tensor_seconds": 0.001405300572514534,
+              "total_seconds": 0.09414410032331944
+            }
+          ]
+        }
+      },
+      "sparse_array_bytes_loaded": 1215758,
+      "sparse_to_dense_probe": {
+        "reference_seconds": {
+          "count": 8,
+          "half_median_relative_drift": 0.4215167670904445,
+          "iqr_to_median": 0.3553282437931796,
+          "mean": 0.0007959749782457948,
+          "median": 0.0007380498573184013,
+          "p10": 0.0005533796735107899,
+          "p90": 0.001044110395014286,
+          "population_sd": 0.0002145621137812933,
+          "q1": 0.0006556499283760786,
+          "q3": 0.0009178998880088329
+        },
+        "rows_verified": 128,
+        "scope": "Single-threaded materialization probe, with no change to the approved loader",
+        "vectorized_seconds": {
+          "count": 8,
+          "half_median_relative_drift": 0.43951007782403306,
+          "iqr_to_median": 0.38089087996146037,
+          "mean": 0.0003132002893835306,
+          "median": 0.0002938504330813885,
+          "p10": 0.0002227097749710083,
+          "p90": 0.0004035906866192818,
+          "population_sd": 7.407254141357561e-05,
+          "q1": 0.00026525044813752174,
+          "q3": 0.00037717539817094803
+        }
+      },
+      "status": "completed",
+      "test_predictions": 0,
+      "track": "A",
+      "training_loader_seconds": 0.6048049004748464,
+      "validation_loader_seconds": 0.11641029920428991
+    },
+    {
+      "available_ram_before_case_bytes": 1355776000,
+      "batch_size": 16,
+      "case_wall_s": 16.531000000424683,
+      "checkpoint_bytes": 34517767,
+      "checkpoint_reload_seconds": 0.15902469959110022,
+      "checkpoint_save_seconds": 0.16753830015659332,
+      "initial_weights_sha256": "8524b56b96a1fca4abd4a5055fc626b7823beab3fd90d6f461015981b84f1884",
+      "memory_after_reload": {
+        "peak_rss_bytes": 922746880,
+        "rss_bytes": 888229888
+      },
+      "memory_after_training": {
+        "peak_rss_bytes": 848584704,
+        "rss_bytes": 845340672
+      },
+      "optimizer_updates_all": 20,
+      "profiles": {
+        "train_full": {
+          "cpu_percent_of_one_logical_core": 430.3848861817782,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.22745759971439838,
+              "cpu_seconds": 1.234375,
+              "dense_seconds": 0.0011982005089521408,
+              "forward_seconds": 0.12088389974087477,
+              "optimizer_seconds": 0.02317040041089058,
+              "samples": 16,
+              "tensor_seconds": 0.0019276002421975136,
+              "total_seconds": 0.3746377006173134
+            },
+            {
+              "backward_seconds": 0.2028949996456504,
+              "cpu_seconds": 1.46875,
+              "dense_seconds": 0.0011760992929339409,
+              "forward_seconds": 0.10281960014253855,
+              "optimizer_seconds": 0.02125730086117983,
+              "samples": 16,
+              "tensor_seconds": 0.002104000188410282,
+              "total_seconds": 0.330252000130713
+            },
+            {
+              "backward_seconds": 0.19860999938100576,
+              "cpu_seconds": 1.5625,
+              "dense_seconds": 0.001189500093460083,
+              "forward_seconds": 0.10394430067390203,
+              "optimizer_seconds": 0.022558700293302536,
+              "samples": 16,
+              "tensor_seconds": 0.0016743997111916542,
+              "total_seconds": 0.32797690015286207
+            },
+            {
+              "backward_seconds": 0.2169591998681426,
+              "cpu_seconds": 1.390625,
+              "dense_seconds": 0.0013995999470353127,
+              "forward_seconds": 0.11795490048825741,
+              "optimizer_seconds": 0.021140700206160545,
+              "samples": 16,
+              "tensor_seconds": 0.0020238999277353287,
+              "total_seconds": 0.3594783004373312
+            },
+            {
+              "backward_seconds": 0.20142309926450253,
+              "cpu_seconds": 1.40625,
+              "dense_seconds": 0.0012317001819610596,
+              "forward_seconds": 0.10227570030838251,
+              "optimizer_seconds": 0.020939700305461884,
+              "samples": 16,
+              "tensor_seconds": 0.0017483001574873924,
+              "total_seconds": 0.32761850021779537
+            },
+            {
+              "backward_seconds": 0.19441370014101267,
+              "cpu_seconds": 1.5625,
+              "dense_seconds": 0.0011900998651981354,
+              "forward_seconds": 0.10506290011107922,
+              "optimizer_seconds": 0.02090530004352331,
+              "samples": 16,
+              "tensor_seconds": 0.0017544999718666077,
+              "total_seconds": 0.32332650013267994
+            },
+            {
+              "backward_seconds": 0.19523559976369143,
+              "cpu_seconds": 1.796875,
+              "dense_seconds": 0.0011066002771258354,
+              "forward_seconds": 0.10434169974178076,
+              "optimizer_seconds": 0.020932200364768505,
+              "samples": 16,
+              "tensor_seconds": 0.0015297001227736473,
+              "total_seconds": 0.32314580027014017
+            },
+            {
+              "backward_seconds": 0.20388949941843748,
+              "cpu_seconds": 1.546875,
+              "dense_seconds": 0.0012606000527739525,
+              "forward_seconds": 0.10270339995622635,
+              "optimizer_seconds": 0.020964100025594234,
+              "samples": 16,
+              "tensor_seconds": 0.0016769003123044968,
+              "total_seconds": 0.3304944997653365
+            },
+            {
+              "backward_seconds": 0.19771269988268614,
+              "cpu_seconds": 1.5625,
+              "dense_seconds": 0.001321299932897091,
+              "forward_seconds": 0.10417389962822199,
+              "optimizer_seconds": 0.021077100187540054,
+              "samples": 16,
+              "tensor_seconds": 0.0018835002556443214,
+              "total_seconds": 0.3261684998869896
+            },
+            {
+              "backward_seconds": 0.20017149951308966,
+              "cpu_seconds": 1.28125,
+              "dense_seconds": 0.001339099369943142,
+              "forward_seconds": 0.10902180057018995,
+              "optimizer_seconds": 0.021019400097429752,
+              "samples": 16,
+              "tensor_seconds": 0.0018776003271341324,
+              "total_seconds": 0.33342939987778664
+            },
+            {
+              "backward_seconds": 0.20423030015081167,
+              "cpu_seconds": 1.328125,
+              "dense_seconds": 0.0013276003301143646,
+              "forward_seconds": 0.10249859932810068,
+              "optimizer_seconds": 0.021449300460517406,
+              "samples": 16,
+              "tensor_seconds": 0.0016879001632332802,
+              "total_seconds": 0.3311937004327774
+            },
+            {
+              "backward_seconds": 0.2135947998613119,
+              "cpu_seconds": 1.203125,
+              "dense_seconds": 0.0011801999062299728,
+              "forward_seconds": 0.10303810052573681,
+              "optimizer_seconds": 0.022592700086534023,
+              "samples": 16,
+              "tensor_seconds": 0.0016955994069576263,
+              "total_seconds": 0.34210139978677034
+            }
+          ],
+          "sample_order_sha256": "330bde705c8a97750570b5530ce05b28b9c57b74e9f4fc0a7334bbb631f72aea",
+          "samples_per_second": 47.644770102717935,
+          "timing": {
+            "backward_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.0006358854063639303,
+              "iqr_to_median": 0.04049163564072803,
+              "mean": 0.20471608305039504,
+              "median": 0.20215904945507646,
+              "p10": 0.1954833097755909,
+              "p90": 0.21662275986745955,
+              "population_sd": 0.009416231307197811,
+              "q1": 0.19838567450642586,
+              "q3": 0.20657142507843673
+            },
+            "cpu_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.0,
+              "iqr_to_median": 0.17119565217391305,
+              "mean": 1.4453125,
+              "median": 1.4375,
+              "p10": 1.2390625,
+              "p90": 1.5625,
+              "population_sd": 0.1643103286911183,
+              "q1": 1.31640625,
+              "q3": 1.5625
+            },
+            "dense_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.07967387813203551,
+              "iqr_to_median": 0.11169179551766405,
+              "mean": 0.0012433833132187526,
+              "median": 0.0012149503454566002,
+              "p10": 0.0011765093542635441,
+              "p90": 0.0013379494659602642,
+              "population_sd": 8.275189408846851e-05,
+              "q1": 0.0011871750466525555,
+              "q3": 0.0013228750322014093
+            },
+            "forward_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.00862587043524483,
+              "iqr_to_median": 0.031348292702520646,
+              "mean": 0.10655990010127425,
+              "median": 0.10405910015106201,
+              "p10": 0.10251907939091325,
+              "p90": 0.11706159049645067,
+              "population_sd": 0.0060338888446615155,
+              "q1": 0.1027905500959605,
+              "q3": 0.1060526252258569
+            },
+            "optimizer_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.007141555920936962,
+              "iqr_to_median": 0.03641356565166924,
+              "mean": 0.021500575278575223,
+              "median": 0.0211089001968503,
+              "p10": 0.020932950358837844,
+              "p90": 0.022589300107210875,
+              "population_sd": 0.0007628156461780564,
+              "q1": 0.020958000095561147,
+              "q3": 0.02172665041871369
+            },
+            "tensor_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.08524626951189584,
+              "iqr_to_median": 0.11954724451842984,
+              "mean": 0.001798658398911357,
+              "median": 0.001751400064677,
+              "p10": 0.0016746497713029385,
+              "p90": 0.002014269959181547,
+              "population_sd": 0.00015916490178930767,
+              "q1": 0.0016851502005010843,
+              "q3": 0.0018945252522826195
+            },
+            "total_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.005235441905606896,
+              "iqr_to_median": 0.025248411368810664,
+              "mean": 0.33581860014237463,
+              "median": 0.33037324994802475,
+              "p10": 0.3236107001081109,
+              "p90": 0.3577406103722751,
+              "population_sd": 0.015086195009943234,
+              "q1": 0.3272560001350939,
+              "q3": 0.33559739985503256
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.24485000036656857,
+              "cpu_seconds": 1.625,
+              "dense_seconds": 0.0005685994401574135,
+              "forward_seconds": 0.16950989980250597,
+              "optimizer_seconds": 0.04352959990501404,
+              "samples": 16,
+              "tensor_seconds": 0.0011603999882936478,
+              "total_seconds": 0.45961849950253963
+            },
+            {
+              "backward_seconds": 0.2021578000858426,
+              "cpu_seconds": 1.328125,
+              "dense_seconds": 0.0013506002724170685,
+              "forward_seconds": 0.10356820002198219,
+              "optimizer_seconds": 0.021381699480116367,
+              "samples": 16,
+              "tensor_seconds": 0.0018664998933672905,
+              "total_seconds": 0.33032479975372553
+            },
+            {
+              "backward_seconds": 0.19938850030303001,
+              "cpu_seconds": 1.84375,
+              "dense_seconds": 0.0013602999970316887,
+              "forward_seconds": 0.10334309935569763,
+              "optimizer_seconds": 0.02127769961953163,
+              "samples": 16,
+              "tensor_seconds": 0.0016964003443717957,
+              "total_seconds": 0.32706599961966276
+            }
+          ]
+        },
+        "train_tail": {
+          "cpu_percent_of_one_logical_core": 461.4776529979014,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.12177850026637316,
+              "cpu_seconds": 0.921875,
+              "dense_seconds": 0.0006537996232509613,
+              "forward_seconds": 0.05963809974491596,
+              "optimizer_seconds": 0.020698600448668003,
+              "samples": 8,
+              "tensor_seconds": 0.001061299815773964,
+              "total_seconds": 0.20383029989898205
+            },
+            {
+              "backward_seconds": 0.1233534999191761,
+              "cpu_seconds": 0.921875,
+              "dense_seconds": 0.0007200995460152626,
+              "forward_seconds": 0.05879699997603893,
+              "optimizer_seconds": 0.020561199635267258,
+              "samples": 8,
+              "tensor_seconds": 0.0010621007531881332,
+              "total_seconds": 0.2044938998296857
+            },
+            {
+              "backward_seconds": 0.11884440016001463,
+              "cpu_seconds": 0.828125,
+              "dense_seconds": 0.0007068999111652374,
+              "forward_seconds": 0.05817649979144335,
+              "optimizer_seconds": 0.02072560042142868,
+              "samples": 8,
+              "tensor_seconds": 0.0008309995755553246,
+              "total_seconds": 0.19928439985960722
+            },
+            {
+              "backward_seconds": 0.1189490994438529,
+              "cpu_seconds": 1.0625,
+              "dense_seconds": 0.0006088996306061745,
+              "forward_seconds": 0.06054710038006306,
+              "optimizer_seconds": 0.02042200043797493,
+              "samples": 8,
+              "tensor_seconds": 0.0010855002328753471,
+              "total_seconds": 0.2016126001253724
+            }
+          ],
+          "sample_order_sha256": "e5660a3541aaf55c035f4c9c1bd7cf88d77c254adf5e63a5c5197c422f63f342",
+          "samples_per_second": 39.54419386358586,
+          "timing": {
+            "backward_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.030484666446703203,
+              "iqr_to_median": 0.026995870524126938,
+              "mean": 0.1207313749473542,
+              "median": 0.12036379985511303,
+              "p10": 0.11887580994516611,
+              "p90": 0.12288100002333521,
+              "population_sd": 0.0019176281326171263,
+              "q1": 0.11892292462289333,
+              "q3": 0.1221722501795739
+            },
+            "cpu_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.025423728813559324,
+              "iqr_to_median": 0.0635593220338983,
+              "mean": 0.93359375,
+              "median": 0.921875,
+              "p10": 0.85625,
+              "p90": 1.0203125,
+              "population_sd": 0.08368861439698652,
+              "q1": 0.8984375,
+              "q3": 0.95703125
+            },
+            "dense_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.04269835185894979,
+              "iqr_to_median": 0.09939768931719871,
+              "mean": 0.000672424677759409,
+              "median": 0.0006803497672080994,
+              "p10": 0.0006223696283996106,
+              "p90": 0.000716139655560255,
+              "population_sd": 4.4282499514093216e-05,
+              "q1": 0.0006425746250897646,
+              "q3": 0.0007101998198777437
+            },
+            "forward_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.002435937076350222,
+              "iqr_to_median": 0.020660682123717217,
+              "mean": 0.059289674973115325,
+              "median": 0.05921754986047745,
+              "p10": 0.058362649846822025,
+              "p90": 0.06027440018951893,
+              "population_sd": 0.0008922452176219071,
+              "q1": 0.05864187492989004,
+              "q3": 0.059865349903702736
+            },
+            "optimizer_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.0027193351471263174,
+              "iqr_to_median": 0.008674332185321088,
+              "mean": 0.020601850235834718,
+              "median": 0.02062990004196763,
+              "p10": 0.020463760197162627,
+              "p90": 0.020717500429600477,
+              "population_sd": 0.00012111268847082868,
+              "q1": 0.020526399835944176,
+              "q3": 0.020705350441858172
+            },
+            "tensor_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.09743840307651282,
+              "iqr_to_median": 0.06049340697127699,
+              "mean": 0.0010099750943481922,
+              "median": 0.0010617002844810486,
+              "p10": 0.0009000896476209164,
+              "p90": 0.001078480388969183,
+              "population_sd": 0.00010378775724483724,
+              "q1": 0.001003724755719304,
+              "q3": 0.0010679506231099367
+            },
+            "total_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.018318731794888906,
+              "iqr_to_median": 0.014629186119913323,
+              "mean": 0.20230529992841184,
+              "median": 0.20272145001217723,
+              "p10": 0.1999828599393368,
+              "p90": 0.2042948198504746,
+              "population_sd": 0.002044582150521816,
+              "q1": 0.2010305500589311,
+              "q3": 0.20399619988165796
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.12332369945943356,
+              "cpu_seconds": 0.796875,
+              "dense_seconds": 0.0005240002647042274,
+              "forward_seconds": 0.06619060039520264,
+              "optimizer_seconds": 0.02053930051624775,
+              "samples": 8,
+              "tensor_seconds": 0.001005999743938446,
+              "total_seconds": 0.21158360037952662
+            }
+          ]
+        },
+        "validation_full": {
+          "cpu_percent_of_one_logical_core": 350.7566560750623,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.359375,
+              "dense_seconds": 0.0013555996119976044,
+              "forward_seconds": 0.10045319981873035,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.0014096004888415337,
+              "total_seconds": 0.1032195994630456
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.28125,
+              "dense_seconds": 0.001308700069785118,
+              "forward_seconds": 0.10052869934588671,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.001464799977838993,
+              "total_seconds": 0.10330319963395596
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.546875,
+              "dense_seconds": 0.0012753000482916832,
+              "forward_seconds": 0.10027739964425564,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.0014091003686189651,
+              "total_seconds": 0.10296269971877337
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.25,
+              "dense_seconds": 0.00126700010150671,
+              "forward_seconds": 0.10051130037754774,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.0013499995693564415,
+              "total_seconds": 0.10312919970601797
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.53125,
+              "dense_seconds": 0.0013309000059962273,
+              "forward_seconds": 0.10958779975771904,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.0014397995546460152,
+              "total_seconds": 0.11235939990729094
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.234375,
+              "dense_seconds": 0.001390400342643261,
+              "forward_seconds": 0.10033340007066727,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.0014073997735977173,
+              "total_seconds": 0.10313230007886887
+            }
+          ],
+          "sample_order_sha256": "af9071c39fd86ea4c090fef3433b25e6f7955700b542229c81c8bbc06c20f3e7",
+          "samples_per_second": 152.8403471578144,
+          "timing": {
+            "backward_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "cpu_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.34146341463414637,
+              "iqr_to_median": 0.7195121951219512,
+              "mean": 0.3671875,
+              "median": 0.3203125,
+              "p10": 0.2421875,
+              "p90": 0.5390625,
+              "population_sd": 0.12781657491466694,
+              "q1": 0.2578125,
+              "q3": 0.48828125
+            },
+            "dense_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.016820681598546917,
+              "iqr_to_median": 0.04983683508400285,
+              "mean": 0.001321316696703434,
+              "median": 0.0013198000378906727,
+              "p10": 0.0012711500748991966,
+              "p90": 0.0013729999773204327,
+              "population_sd": 4.333342042430877e-05,
+              "q1": 0.001283650053665042,
+              "q3": 0.00134942471049726
+            },
+            "forward_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.0005782171354706025,
+              "iqr_to_median": 0.001602269017280981,
+              "mean": 0.10194863316913445,
+              "median": 0.10048225009813905,
+              "p10": 0.10030539985746145,
+              "p90": 0.10505824955180287,
+              "population_sd": 0.0034175362506461697,
+              "q1": 0.10036335000768304,
+              "q3": 0.10052434960380197
+            },
+            "optimizer_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "tensor_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.0015615103234467417,
+              "iqr_to_median": 0.017330583894504547,
+              "mean": 0.0014134499554832776,
+              "median": 0.0014093504287302494,
+              "p10": 0.0013786996714770794,
+              "p90": 0.0014522997662425041,
+              "population_sd": 3.5183849684617315e-05,
+              "q1": 0.0014078249223530293,
+              "q3": 0.0014322497881948948
+            },
+            "total_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.0008461214495289756,
+              "iqr_to_median": 0.0014763594843160697,
+              "mean": 0.10468439975132544,
+              "median": 0.10317594977095723,
+              "p10": 0.10304594971239567,
+              "p90": 0.10783129977062345,
+              "population_sd": 0.0034339212915433996,
+              "q1": 0.1031299747992307,
+              "q3": 0.10328229959122837
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.296875,
+              "dense_seconds": 0.0012491997331380844,
+              "forward_seconds": 0.10867139976471663,
+              "optimizer_seconds": 0.0,
+              "samples": 16,
+              "tensor_seconds": 0.001175600104033947,
+              "total_seconds": 0.11109799984842539
+            }
+          ]
+        },
+        "validation_tail": {
+          "cpu_percent_of_one_logical_core": 398.99584398611256,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.375,
+              "dense_seconds": 0.001204400323331356,
+              "forward_seconds": 0.08442139998078346,
+              "optimizer_seconds": 0.0,
+              "samples": 13,
+              "tensor_seconds": 0.0012338999658823013,
+              "total_seconds": 0.08686070051044226
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.40625,
+              "dense_seconds": 0.0012293998152017593,
+              "forward_seconds": 0.08912610076367855,
+              "optimizer_seconds": 0.0,
+              "samples": 13,
+              "tensor_seconds": 0.0011657997965812683,
+              "total_seconds": 0.0915224002674222
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.28125,
+              "dense_seconds": 0.0010339999571442604,
+              "forward_seconds": 0.08581999968737364,
+              "optimizer_seconds": 0.0,
+              "samples": 13,
+              "tensor_seconds": 0.0010553998872637749,
+              "total_seconds": 0.08791039977222681
+            }
+          ],
+          "sample_order_sha256": "2ca25c5a78a298e6965c8e87469573486b82081afd0d07088786de6f2b6917e8",
+          "samples_per_second": 146.4549450866672,
+          "timing": {
+            "backward_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "cpu_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.08333333333333333,
+              "iqr_to_median": 0.16666666666666666,
+              "mean": 0.3541666666666667,
+              "median": 0.375,
+              "p10": 0.3,
+              "p90": 0.4,
+              "population_sd": 0.05311478659992484,
+              "q1": 0.328125,
+              "q3": 0.390625
+            },
+            "dense_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.06036235274103687,
+              "iqr_to_median": 0.08111914878809788,
+              "mean": 0.001155933365225792,
+              "median": 0.001204400323331356,
+              "p10": 0.0010680800303816795,
+              "p90": 0.0012243999168276786,
+              "population_sd": 8.682188914948259e-05,
+              "q1": 0.0011192001402378082,
+              "q3": 0.0012169000692665577
+            },
+            "forward_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.03555873055067849,
+              "iqr_to_median": 0.02741028198574599,
+              "mean": 0.08645583347727855,
+              "median": 0.08581999968737364,
+              "p10": 0.0847011199221015,
+              "p90": 0.08846488054841757,
+              "population_sd": 0.00197260670525611,
+              "q1": 0.08512069983407855,
+              "q3": 0.0874730502255261
+            },
+            "optimizer_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "tensor_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.10576440682298956,
+              "iqr_to_median": 0.07655691789532884,
+              "mean": 0.001151699883242448,
+              "median": 0.0011657997965812683,
+              "p10": 0.0010774798691272735,
+              "p90": 0.0012202799320220948,
+              "population_sd": 7.35512301452836e-05,
+              "q1": 0.0011105998419225216,
+              "q3": 0.0011998498812317848
+            },
+            "total_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.03248420570013649,
+              "iqr_to_median": 0.02651392650390776,
+              "mean": 0.08876450018336375,
+              "median": 0.08791039977222681,
+              "p10": 0.08707064036279917,
+              "p90": 0.09080000016838312,
+              "population_sd": 0.0019966600094966824,
+              "q1": 0.08738555014133453,
+              "q3": 0.0897164000198245
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.3125,
+              "dense_seconds": 0.0010543996468186378,
+              "forward_seconds": 0.08620600029826164,
+              "optimizer_seconds": 0.0,
+              "samples": 13,
+              "tensor_seconds": 0.0010430999100208282,
+              "total_seconds": 0.08830459974706173
+            }
+          ]
+        }
+      },
+      "sparse_array_bytes_loaded": 1351754,
+      "sparse_to_dense_probe": {
+        "reference_seconds": {
+          "count": 8,
+          "half_median_relative_drift": 0.1145271159562652,
+          "iqr_to_median": 0.10216426870060415,
+          "mean": 0.0011203624308109283,
+          "median": 0.0010879500769078732,
+          "p10": 0.0010503197088837623,
+          "p90": 0.0012164895422756671,
+          "population_sd": 7.061018921132028e-05,
+          "q1": 0.0010661003179848194,
+          "q3": 0.0011772499419748783
+        },
+        "rows_verified": 128,
+        "scope": "Single-threaded materialization probe, with no change to the approved loader",
+        "vectorized_seconds": {
+          "count": 8,
+          "half_median_relative_drift": 0.10316861510912384,
+          "iqr_to_median": 0.13129715040851353,
+          "mean": 0.0005352249136194587,
+          "median": 0.0005190498195588589,
+          "p10": 0.0004885700531303882,
+          "p90": 0.0006066096015274524,
+          "population_sd": 5.088999144128687e-05,
+          "q1": 0.000498275039717555,
+          "q3": 0.0005664248019456863
+        }
+      },
+      "status": "completed",
+      "test_predictions": 0,
+      "track": "D",
+      "training_loader_seconds": 0.4869419001042843,
+      "validation_loader_seconds": 0.09730160050094128
+    },
+    {
+      "available_ram_before_case_bytes": 1284653056,
+      "batch_size": 32,
+      "case_wall_s": 41.82899999991059,
+      "checkpoint_bytes": 34517767,
+      "checkpoint_reload_seconds": 0.17052670009434223,
+      "checkpoint_save_seconds": 0.18067320063710213,
+      "initial_weights_sha256": "8524b56b96a1fca4abd4a5055fc626b7823beab3fd90d6f461015981b84f1884",
+      "memory_after_reload": {
+        "peak_rss_bytes": 1395441664,
+        "rss_bytes": 1360924672
+      },
+      "memory_after_training": {
+        "peak_rss_bytes": 1196081152,
+        "rss_bytes": 1192919040
+      },
+      "optimizer_updates_all": 20,
+      "profiles": {
+        "train_full": {
+          "cpu_percent_of_one_logical_core": 535.1809932411717,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.40544590074568987,
+              "cpu_seconds": 3.1875,
+              "dense_seconds": 0.002922600135207176,
+              "forward_seconds": 0.19924229942262173,
+              "optimizer_seconds": 0.02140969969332218,
+              "samples": 32,
+              "tensor_seconds": 0.006150400266051292,
+              "total_seconds": 0.6351709002628922
+            },
+            {
+              "backward_seconds": 0.39685089979320765,
+              "cpu_seconds": 3.078125,
+              "dense_seconds": 0.0022936994209885597,
+              "forward_seconds": 0.20269900001585484,
+              "optimizer_seconds": 0.01986039988696575,
+              "samples": 32,
+              "tensor_seconds": 0.0037056002765893936,
+              "total_seconds": 0.6254095993936062
+            },
+            {
+              "backward_seconds": 0.39357119984924793,
+              "cpu_seconds": 3.140625,
+              "dense_seconds": 0.0020478004589676857,
+              "forward_seconds": 0.198157399892807,
+              "optimizer_seconds": 0.02064829971641302,
+              "samples": 32,
+              "tensor_seconds": 0.003204899840056896,
+              "total_seconds": 0.6176295997574925
+            },
+            {
+              "backward_seconds": 0.34740479942411184,
+              "cpu_seconds": 3.234375,
+              "dense_seconds": 0.0022374000400304794,
+              "forward_seconds": 0.18599040061235428,
+              "optimizer_seconds": 0.020824899896979332,
+              "samples": 32,
+              "tensor_seconds": 0.003256899304687977,
+              "total_seconds": 0.5597143992781639
+            },
+            {
+              "backward_seconds": 0.3552157999947667,
+              "cpu_seconds": 3.203125,
+              "dense_seconds": 0.002291399985551834,
+              "forward_seconds": 0.20028779935091734,
+              "optimizer_seconds": 0.021053400821983814,
+              "samples": 32,
+              "tensor_seconds": 0.003920200280845165,
+              "total_seconds": 0.5827686004340649
+            },
+            {
+              "backward_seconds": 0.3470641002058983,
+              "cpu_seconds": 3.046875,
+              "dense_seconds": 0.0023530004546046257,
+              "forward_seconds": 0.18618150055408478,
+              "optimizer_seconds": 0.020274399779736996,
+              "samples": 32,
+              "tensor_seconds": 0.003441799432039261,
+              "total_seconds": 0.559314800426364
+            },
+            {
+              "backward_seconds": 0.3521756995469332,
+              "cpu_seconds": 3.140625,
+              "dense_seconds": 0.0021032998338341713,
+              "forward_seconds": 0.1977502005174756,
+              "optimizer_seconds": 0.021289199590682983,
+              "samples": 32,
+              "tensor_seconds": 0.005159200169146061,
+              "total_seconds": 0.578477599658072
+            },
+            {
+              "backward_seconds": 0.34616960026323795,
+              "cpu_seconds": 3.09375,
+              "dense_seconds": 0.002771199680864811,
+              "forward_seconds": 0.1942232996225357,
+              "optimizer_seconds": 0.02050230000168085,
+              "samples": 32,
+              "tensor_seconds": 0.00464050006121397,
+              "total_seconds": 0.5683068996295333
+            },
+            {
+              "backward_seconds": 0.3614000007510185,
+              "cpu_seconds": 3.109375,
+              "dense_seconds": 0.002104499377310276,
+              "forward_seconds": 0.18824240006506443,
+              "optimizer_seconds": 0.022760599851608276,
+              "samples": 32,
+              "tensor_seconds": 0.003499099984765053,
+              "total_seconds": 0.5780066000297666
+            },
+            {
+              "backward_seconds": 0.36104779969900846,
+              "cpu_seconds": 3.0625,
+              "dense_seconds": 0.002415299415588379,
+              "forward_seconds": 0.188382800668478,
+              "optimizer_seconds": 0.020675700157880783,
+              "samples": 32,
+              "tensor_seconds": 0.004006600007414818,
+              "total_seconds": 0.5765281999483705
+            },
+            {
+              "backward_seconds": 0.34477540012449026,
+              "cpu_seconds": 2.96875,
+              "dense_seconds": 0.0022175004705786705,
+              "forward_seconds": 0.1858278000727296,
+              "optimizer_seconds": 0.02069699950516224,
+              "samples": 32,
+              "tensor_seconds": 0.003476100042462349,
+              "total_seconds": 0.5569938002154231
+            },
+            {
+              "backward_seconds": 0.34347809944301844,
+              "cpu_seconds": 3.234375,
+              "dense_seconds": 0.0024803001433610916,
+              "forward_seconds": 0.19836580008268356,
+              "optimizer_seconds": 0.020582400262355804,
+              "samples": 32,
+              "tensor_seconds": 0.0037476997822523117,
+              "total_seconds": 0.5686542997136712
+            }
+          ],
+          "sample_order_sha256": "68e176693fda32cbe5f36fbbe5b6ff04d788e2c310c89c60ea318ba522fa7969",
+          "samples_per_second": 54.80253370789598,
+          "timing": {
+            "backward_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.07130662450216514,
+              "iqr_to_median": 0.06390329914901753,
+              "mean": 0.3628832749867191,
+              "median": 0.35369574977084994,
+              "p10": 0.34491482013836505,
+              "p90": 0.39652292979881165,
+              "population_sd": 0.021524732256485216,
+              "q1": 0.3468404752202332,
+              "q3": 0.3694428005255759
+            },
+            "cpu_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.02,
+              "iqr_to_median": 0.0375,
+              "mean": 3.125,
+              "median": 3.125,
+              "p10": 3.0484375,
+              "p90": 3.23125,
+              "population_sd": 0.07760241888412156,
+              "q1": 3.07421875,
+              "q3": 3.19140625
+            },
+            "dense_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.010403368694387181,
+              "iqr_to_median": 0.10568992241448827,
+              "mean": 0.00235316661807398,
+              "median": 0.002292549703270197,
+              "p10": 0.0021034197881817816,
+              "p90": 0.002742109727114439,
+              "population_sd": 0.00025424817003984315,
+              "q1": 0.002189250197261572,
+              "q3": 0.002431549597531557
+            },
+            "forward_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.037741324398539194,
+              "iqr_to_median": 0.05540042745986779,
+              "mean": 0.19377922507313391,
+              "median": 0.19598675007000566,
+              "p10": 0.18600951060652732,
+              "p90": 0.2001832493580878,
+              "population_sd": 0.0061191926902947995,
+              "q1": 0.18772717518731952,
+              "q3": 0.1985849249176681
+            },
+            "optimizer_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.0024291368745053025,
+              "iqr_to_median": 0.02658638771222448,
+              "mean": 0.02088152493039767,
+              "median": 0.02068634983152151,
+              "p10": 0.020297189801931383,
+              "p90": 0.02139764968305826,
+              "population_sd": 0.0006942759640642462,
+              "q1": 0.020562375197187066,
+              "q3": 0.021112350514158607
+            },
+            "tensor_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.08142702913436596,
+              "iqr_to_median": 0.18717886721346708,
+              "mean": 0.004017416620627046,
+              "median": 0.0037266500294208527,
+              "p10": 0.0032753893174231052,
+              "p90": 0.005107330158352852,
+              "population_sd": 0.0008442278289241419,
+              "q1": 0.003467524889856577,
+              "q3": 0.004165075020864606
+            },
+            "total_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.04782506385304396,
+              "iqr_to_median": 0.04387061476832125,
+              "mean": 0.5839146082289517,
+              "median": 0.5772673999890685,
+              "p10": 0.559354760311544,
+              "p90": 0.6246315994299948,
+              "population_sd": 0.025816804197752324,
+              "q1": 0.566158774541691,
+              "q3": 0.5914838502649218
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.44299119990319014,
+              "cpu_seconds": 3.578125,
+              "dense_seconds": 0.001016499474644661,
+              "forward_seconds": 0.2885090997442603,
+              "optimizer_seconds": 0.03974239993840456,
+              "samples": 32,
+              "tensor_seconds": 0.0023714005947113037,
+              "total_seconds": 0.774630599655211
+            },
+            {
+              "backward_seconds": 0.35971600003540516,
+              "cpu_seconds": 2.890625,
+              "dense_seconds": 0.002478300593793392,
+              "forward_seconds": 0.2003916995599866,
+              "optimizer_seconds": 0.022897700779139996,
+              "samples": 32,
+              "tensor_seconds": 0.0037254998460412025,
+              "total_seconds": 0.5892092008143663
+            },
+            {
+              "backward_seconds": 0.40881200041621923,
+              "cpu_seconds": 3.015625,
+              "dense_seconds": 0.0018676994368433952,
+              "forward_seconds": 0.19338899943977594,
+              "optimizer_seconds": 0.021821600385010242,
+              "samples": 32,
+              "tensor_seconds": 0.0032830005511641502,
+              "total_seconds": 0.629173300229013
+            }
+          ]
+        },
+        "train_tail": {
+          "cpu_percent_of_one_logical_core": 443.3748547297061,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.12462359946221113,
+              "cpu_seconds": 0.890625,
+              "dense_seconds": 0.00064109917730093,
+              "forward_seconds": 0.05884710047394037,
+              "optimizer_seconds": 0.02082710061222315,
+              "samples": 8,
+              "tensor_seconds": 0.0012141000479459763,
+              "total_seconds": 0.20615299977362156
+            },
+            {
+              "backward_seconds": 0.11998109985142946,
+              "cpu_seconds": 0.921875,
+              "dense_seconds": 0.0007308004423975945,
+              "forward_seconds": 0.05904460046440363,
+              "optimizer_seconds": 0.020768899470567703,
+              "samples": 8,
+              "tensor_seconds": 0.0012438995763659477,
+              "total_seconds": 0.20176929980516434
+            },
+            {
+              "backward_seconds": 0.11841459944844246,
+              "cpu_seconds": 0.96875,
+              "dense_seconds": 0.0010847998782992363,
+              "forward_seconds": 0.06010890007019043,
+              "optimizer_seconds": 0.02071790024638176,
+              "samples": 8,
+              "tensor_seconds": 0.001159200444817543,
+              "total_seconds": 0.20148540008813143
+            },
+            {
+              "backward_seconds": 0.11865890026092529,
+              "cpu_seconds": 0.84375,
+              "dense_seconds": 0.0006072996184229851,
+              "forward_seconds": 0.06655830051749945,
+              "optimizer_seconds": 0.020878399722278118,
+              "samples": 8,
+              "tensor_seconds": 0.0014819996431469917,
+              "total_seconds": 0.20818489976227283
+            }
+          ],
+          "sample_order_sha256": "e5660a3541aaf55c035f4c9c1bd7cf88d77c254adf5e63a5c5197c422f63f342",
+          "samples_per_second": 39.13929752096716,
+          "timing": {
+            "backward_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.031558831716087234,
+              "iqr_to_median": 0.021319977330896706,
+              "mean": 0.12041954975575209,
+              "median": 0.11932000005617738,
+              "p10": 0.1184878896921873,
+              "p90": 0.12323084957897663,
+              "population_sd": 0.0024992991333268673,
+              "q1": 0.11859782505780458,
+              "q3": 0.12114172475412488
+            },
+            "cpu_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.0,
+              "iqr_to_median": 0.0603448275862069,
+              "mean": 0.90625,
+              "median": 0.90625,
+              "p10": 0.8578125,
+              "p90": 0.9546875,
+              "population_sd": 0.04555431167847891,
+              "q1": 0.87890625,
+              "q3": 0.93359375
+            },
+            "dense_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.2333989108430987,
+              "iqr_to_median": 0.2721059341536632,
+              "mean": 0.0007659997791051865,
+              "median": 0.0006859498098492622,
+              "p10": 0.0006174394860863685,
+              "p90": 0.0009786000475287438,
+              "population_sd": 0.00018951147582825455,
+              "q1": 0.0006326492875814438,
+              "q3": 0.0008193003013730049
+            },
+            "forward_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.07364869357571302,
+              "iqr_to_median": 0.04575651916224512,
+              "mean": 0.06113972538150847,
+              "median": 0.05957675026729703,
+              "p10": 0.05890635047107935,
+              "p90": 0.06462348038330674,
+              "population_sd": 0.003165013219242092,
+              "q1": 0.058995225466787815,
+              "q3": 0.061721250182017684
+            },
+            "optimizer_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 7.2094881341788736e-06,
+              "iqr_to_median": 0.00402806640296807,
+              "mean": 0.020798075012862682,
+              "median": 0.020798000041395426,
+              "p10": 0.020733200013637543,
+              "p90": 0.020863009989261626,
+              "population_sd": 6.036089340248594e-05,
+              "q1": 0.020756149664521217,
+              "q3": 0.02083992538973689
+            },
+            "tensor_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.07453233997295451,
+              "iqr_to_median": 0.08384821940417322,
+              "mean": 0.0012747999280691147,
+              "median": 0.001228999812155962,
+              "p10": 0.001175670325756073,
+              "p90": 0.0014105696231126786,
+              "population_sd": 0.00012342433880593265,
+              "q1": 0.001200375147163868,
+              "q3": 0.0013034245930612087
+            },
+            "total_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.004285130460931711,
+              "iqr_to_median": 0.0243313488867984,
+              "mean": 0.20439814985729754,
+              "median": 0.20396114978939295,
+              "p10": 0.2015705700032413,
+              "p90": 0.20757532976567744,
+              "population_sd": 0.0028641725195085056,
+              "q1": 0.2016983248759061,
+              "q3": 0.20666097477078438
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.11992419976741076,
+              "cpu_seconds": 0.796875,
+              "dense_seconds": 0.0005232999101281166,
+              "forward_seconds": 0.059930999763309956,
+              "optimizer_seconds": 0.020372699946165085,
+              "samples": 8,
+              "tensor_seconds": 0.0011033006012439728,
+              "total_seconds": 0.20185449998825788
+            }
+          ]
+        },
+        "validation_full": {
+          "cpu_percent_of_one_logical_core": 472.60233451320227,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.984375,
+              "dense_seconds": 0.004342399537563324,
+              "forward_seconds": 0.18875270057469606,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.004141299985349178,
+              "total_seconds": 0.19723800010979176
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.921875,
+              "dense_seconds": 0.0032548001036047935,
+              "forward_seconds": 0.19757260009646416,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.003633599728345871,
+              "total_seconds": 0.20446219947189093
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.984375,
+              "dense_seconds": 0.003200400620698929,
+              "forward_seconds": 0.18587000016123056,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.0030855992808938026,
+              "total_seconds": 0.19215720053762197
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.875,
+              "dense_seconds": 0.003019600175321102,
+              "forward_seconds": 0.18746769987046719,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.003419000655412674,
+              "total_seconds": 0.19390750024467707
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.78125,
+              "dense_seconds": 0.003124999813735485,
+              "forward_seconds": 0.18597310036420822,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.003191799856722355,
+              "total_seconds": 0.19229120016098022
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 1.0,
+              "dense_seconds": 0.003200800158083439,
+              "forward_seconds": 0.18729660008102655,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.0031324997544288635,
+              "total_seconds": 0.19363150000572205
+            }
+          ],
+          "sample_order_sha256": "7f6d7b7b65e1d8041025333932250046a8754553fa5a50749425d5681843a1c4",
+          "samples_per_second": 163.58697145065435,
+          "timing": {
+            "backward_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "cpu_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.11475409836065574,
+              "iqr_to_median": 0.10245901639344263,
+              "mean": 0.9244791666666666,
+              "median": 0.953125,
+              "p10": 0.828125,
+              "p90": 0.9921875,
+              "population_sd": 0.07729594833154078,
+              "q1": 0.88671875,
+              "q3": 0.984375
+            },
+            "dense_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.040554981590188145,
+              "iqr_to_median": 0.03044744419550788,
+              "mean": 0.0033571667348345122,
+              "median": 0.003200600389391184,
+              "p10": 0.0030722999945282936,
+              "p90": 0.0037985998205840588,
+              "population_sd": 0.0004468484800956087,
+              "q1": 0.003143850015476346,
+              "q3": 0.003241300117224455
+            },
+            "forward_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.007770753478162007,
+              "iqr_to_median": 0.0113536700560934,
+              "mean": 0.18882211685801545,
+              "median": 0.18738214997574687,
+              "p10": 0.1859215502627194,
+              "p90": 0.1931626503355801,
+              "population_sd": 0.004032561433985792,
+              "q1": 0.1863039752934128,
+              "q3": 0.18843145039863884
+            },
+            "optimizer_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "tensor_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.13366002220533865,
+              "iqr_to_median": 0.13088435487236158,
+              "mean": 0.0034339665435254574,
+              "median": 0.0033054002560675144,
+              "p10": 0.003109049517661333,
+              "p90": 0.0038874498568475246,
+              "population_sd": 0.00036771471346901786,
+              "q1": 0.0031473247800022364,
+              "q3": 0.0035799499601125717
+            },
+            "total_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.018612320833461694,
+              "iqr_to_median": 0.019503069466069882,
+              "mean": 0.19561460008844733,
+              "median": 0.19376950012519956,
+              "p10": 0.1922242003493011,
+              "p90": 0.20085009979084134,
+              "population_sd": 0.004296527998005169,
+              "q1": 0.19262627512216568,
+              "q3": 0.19640537514351308
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.984375,
+              "dense_seconds": 0.003361799754202366,
+              "forward_seconds": 0.1883474998176098,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.0042399996891617775,
+              "total_seconds": 0.1959513993933797
+            }
+          ]
+        },
+        "validation_tail": {
+          "cpu_percent_of_one_logical_core": 409.43785917315637,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.78125,
+              "dense_seconds": 0.0024343999102711678,
+              "forward_seconds": 0.16981580015271902,
+              "optimizer_seconds": 0.0,
+              "samples": 29,
+              "tensor_seconds": 0.00287570059299469,
+              "total_seconds": 0.17512730043381453
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.671875,
+              "dense_seconds": 0.0029205000028014183,
+              "forward_seconds": 0.17425439972430468,
+              "optimizer_seconds": 0.0,
+              "samples": 29,
+              "tensor_seconds": 0.002828800119459629,
+              "total_seconds": 0.18000509962439537
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.71875,
+              "dense_seconds": 0.0029321005567908287,
+              "forward_seconds": 0.1695694997906685,
+              "optimizer_seconds": 0.0,
+              "samples": 29,
+              "tensor_seconds": 0.002817699685692787,
+              "total_seconds": 0.17532050050795078
+            }
+          ],
+          "sample_order_sha256": "eb2c3e308a5d8d09ba5c75be464a4d096f722a234ed8f803715c9bde8a5d0af8",
+          "samples_per_second": 164.0107913579953,
+          "timing": {
+            "backward_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "cpu_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.11956521739130435,
+              "iqr_to_median": 0.07608695652173914,
+              "mean": 0.7239583333333334,
+              "median": 0.71875,
+              "p10": 0.68125,
+              "p90": 0.76875,
+              "population_sd": 0.04480377743251368,
+              "q1": 0.6953125,
+              "q3": 0.75
+            },
+            "dense_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.16843018971173165,
+              "iqr_to_median": 0.08520812293139082,
+              "mean": 0.0027623334899544716,
+              "median": 0.0029205000028014183,
+              "p10": 0.002531619928777218,
+              "p90": 0.0029297804459929465,
+              "population_sd": 0.00023193241504964996,
+              "q1": 0.002677449956536293,
+              "q3": 0.0029263002797961235
+            },
+            "forward_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.012343666507371212,
+              "iqr_to_median": 0.013794063713220315,
+              "mean": 0.17121323322256407,
+              "median": 0.16981580015271902,
+              "p10": 0.1696187598630786,
+              "p90": 0.17336667980998755,
+              "population_sd": 0.002152779015686235,
+              "q1": 0.16969264997169375,
+              "q3": 0.17203509993851185
+            },
+            "optimizer_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "tensor_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.01854167428008353,
+              "iqr_to_median": 0.010251856768335824,
+              "mean": 0.0028407334660490355,
+              "median": 0.002828800119459629,
+              "p10": 0.0028199197724461554,
+              "p90": 0.002866320498287678,
+              "population_sd": 2.5137354442849274e-05,
+              "q1": 0.002823249902576208,
+              "q3": 0.0028522503562271595
+            },
+            "total_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.014462083013752097,
+              "iqr_to_median": 0.013911091904393795,
+              "mean": 0.17681763352205357,
+              "median": 0.17532050050795078,
+              "p10": 0.17516594044864178,
+              "p90": 0.17906817980110645,
+              "population_sd": 0.0022552585487175133,
+              "q1": 0.17522390047088265,
+              "q3": 0.17766280006617308
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.984375,
+              "dense_seconds": 0.002401200123131275,
+              "forward_seconds": 0.18388510029762983,
+              "optimizer_seconds": 0.0,
+              "samples": 29,
+              "tensor_seconds": 0.002329799346625805,
+              "total_seconds": 0.18861739989370108
+            }
+          ]
+        }
+      },
+      "sparse_array_bytes_loaded": 1351754,
+      "sparse_to_dense_probe": {
+        "reference_seconds": {
+          "count": 8,
+          "half_median_relative_drift": 0.2552907389728671,
+          "iqr_to_median": 0.20862308447537134,
+          "mean": 0.0016900873742997646,
+          "median": 0.0016467496752738953,
+          "p10": 0.0013316200114786626,
+          "p90": 0.0020573096349835395,
+          "population_sd": 0.00031483386478850197,
+          "q1": 0.0015479500871151686,
+          "q3": 0.0018915000837296247
+        },
+        "rows_verified": 256,
+        "scope": "Single-threaded materialization probe, with no change to the approved loader",
+        "vectorized_seconds": {
+          "count": 8,
+          "half_median_relative_drift": 0.16836898906234374,
+          "iqr_to_median": 0.1862677710396077,
+          "mean": 0.0007820500759407878,
+          "median": 0.0007682503201067448,
+          "p10": 0.0006132102571427822,
+          "p90": 0.0009587199427187442,
+          "population_sd": 0.00018016032369722658,
+          "q1": 0.0006879998836666346,
+          "q3": 0.000831100158393383
+        }
+      },
+      "status": "completed",
+      "test_predictions": 0,
+      "track": "D",
+      "training_loader_seconds": 0.523688499815762,
+      "validation_loader_seconds": 0.12444350030273199
+    },
+    {
+      "available_ram_before_case_bytes": 1443516416,
+      "batch_size": 32,
+      "case_wall_s": 23.264999999664724,
+      "checkpoint_bytes": 34517767,
+      "checkpoint_reload_seconds": 0.17384860012680292,
+      "checkpoint_save_seconds": 0.41651600040495396,
+      "initial_weights_sha256": "8524b56b96a1fca4abd4a5055fc626b7823beab3fd90d6f461015981b84f1884",
+      "memory_after_reload": {
+        "peak_rss_bytes": 1394835456,
+        "rss_bytes": 1360318464
+      },
+      "memory_after_training": {
+        "peak_rss_bytes": 1194999808,
+        "rss_bytes": 1191755776
+      },
+      "optimizer_updates_all": 20,
+      "profiles": {
+        "train_full": {
+          "cpu_percent_of_one_logical_core": 554.3135176318625,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.3722670003771782,
+              "cpu_seconds": 3.046875,
+              "dense_seconds": 0.002235500141978264,
+              "forward_seconds": 0.20521869976073503,
+              "optimizer_seconds": 0.02352029923349619,
+              "samples": 32,
+              "tensor_seconds": 0.003761500120162964,
+              "total_seconds": 0.6070029996335506
+            },
+            {
+              "backward_seconds": 0.39237469993531704,
+              "cpu_seconds": 3.3125,
+              "dense_seconds": 0.0020431997254490852,
+              "forward_seconds": 0.20303019974380732,
+              "optimizer_seconds": 0.02164699975401163,
+              "samples": 32,
+              "tensor_seconds": 0.0035665007308125496,
+              "total_seconds": 0.6226615998893976
+            },
+            {
+              "backward_seconds": 0.3522941004484892,
+              "cpu_seconds": 3.1875,
+              "dense_seconds": 0.001972399652004242,
+              "forward_seconds": 0.1948406994342804,
+              "optimizer_seconds": 0.022478800266981125,
+              "samples": 32,
+              "tensor_seconds": 0.0033963005989789963,
+              "total_seconds": 0.574982300400734
+            },
+            {
+              "backward_seconds": 0.3686092998832464,
+              "cpu_seconds": 3.328125,
+              "dense_seconds": 0.002131800167262554,
+              "forward_seconds": 0.2109008999541402,
+              "optimizer_seconds": 0.020616600289940834,
+              "samples": 32,
+              "tensor_seconds": 0.0032724998891353607,
+              "total_seconds": 0.6055311001837254
+            },
+            {
+              "backward_seconds": 0.3566252999007702,
+              "cpu_seconds": 3.296875,
+              "dense_seconds": 0.0016656005755066872,
+              "forward_seconds": 0.1877585994079709,
+              "optimizer_seconds": 0.020699900574982166,
+              "samples": 32,
+              "tensor_seconds": 0.002907400019466877,
+              "total_seconds": 0.5696568004786968
+            },
+            {
+              "backward_seconds": 0.36390470061451197,
+              "cpu_seconds": 3.21875,
+              "dense_seconds": 0.0018223002552986145,
+              "forward_seconds": 0.18631889950484037,
+              "optimizer_seconds": 0.02072149980813265,
+              "samples": 32,
+              "tensor_seconds": 0.003657599911093712,
+              "total_seconds": 0.5764250000938773
+            },
+            {
+              "backward_seconds": 0.35217530000954866,
+              "cpu_seconds": 3.171875,
+              "dense_seconds": 0.0019558994099497795,
+              "forward_seconds": 0.18620000034570694,
+              "optimizer_seconds": 0.0208913991227746,
+              "samples": 32,
+              "tensor_seconds": 0.003106900490820408,
+              "total_seconds": 0.5643294993788004
+            },
+            {
+              "backward_seconds": 0.3590455995872617,
+              "cpu_seconds": 2.890625,
+              "dense_seconds": 0.0020217997953295708,
+              "forward_seconds": 0.19115169998258352,
+              "optimizer_seconds": 0.020833199843764305,
+              "samples": 32,
+              "tensor_seconds": 0.003547700121998787,
+              "total_seconds": 0.5765999993309379
+            },
+            {
+              "backward_seconds": 0.34379469975829124,
+              "cpu_seconds": 3.03125,
+              "dense_seconds": 0.0018851002678275108,
+              "forward_seconds": 0.18561429996043444,
+              "optimizer_seconds": 0.020224500447511673,
+              "samples": 32,
+              "tensor_seconds": 0.0032051997259259224,
+              "total_seconds": 0.5547238001599908
+            },
+            {
+              "backward_seconds": 0.3421014007180929,
+              "cpu_seconds": 3.21875,
+              "dense_seconds": 0.001746300607919693,
+              "forward_seconds": 0.19429179932922125,
+              "optimizer_seconds": 0.020599300041794777,
+              "samples": 32,
+              "tensor_seconds": 0.003434400074183941,
+              "total_seconds": 0.5621732007712126
+            },
+            {
+              "backward_seconds": 0.3528982996940613,
+              "cpu_seconds": 3.546875,
+              "dense_seconds": 0.0018250998109579086,
+              "forward_seconds": 0.19168510008603334,
+              "optimizer_seconds": 0.02003050036728382,
+              "samples": 32,
+              "tensor_seconds": 0.003205600194633007,
+              "total_seconds": 0.5696446001529694
+            },
+            {
+              "backward_seconds": 0.3516163993626833,
+              "cpu_seconds": 3.28125,
+              "dense_seconds": 0.0017318995669484138,
+              "forward_seconds": 0.19037200044840574,
+              "optimizer_seconds": 0.020816500298678875,
+              "samples": 32,
+              "tensor_seconds": 0.0028977999463677406,
+              "total_seconds": 0.5674345996230841
+            }
+          ],
+          "sample_order_sha256": "68e176693fda32cbe5f36fbbe5b6ff04d788e2c310c89c60ea318ba522fa7969",
+          "samples_per_second": 55.24253450657199,
+          "timing": {
+            "backward_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.040481107523312965,
+              "iqr_to_median": 0.03677192863299451,
+              "mean": 0.3589755666907877,
+              "median": 0.35476179979741573,
+              "p10": 0.34457686971873047,
+              "p90": 0.371901230327785,
+              "population_sd": 0.013266406446577691,
+              "q1": 0.3520355748478323,
+              "q3": 0.3650808504316956
+            },
+            "cpu_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.019417475728155338,
+              "iqr_to_median": 0.04975728155339806,
+              "mean": 3.2109375,
+              "median": 3.21875,
+              "p10": 3.0328125,
+              "p90": 3.3265625,
+              "population_sd": 0.16156330592964688,
+              "q1": 3.140625,
+              "q3": 3.30078125
+            },
+            "dense_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.07951036820826712,
+              "iqr_to_median": 0.11655790324622076,
+              "mean": 0.0019197416647026937,
+              "median": 0.0019204998388886452,
+              "p10": 0.0017333396710455418,
+              "p90": 0.0021229401230812074,
+              "population_sd": 0.00016432090241517874,
+              "q1": 0.0018033003434538841,
+              "q3": 0.0020271497778594494
+            },
+            "forward_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.042700176012777494,
+              "iqr_to_median": 0.049574127031534285,
+              "mean": 0.19394857482984662,
+              "median": 0.19141840003430843,
+              "p10": 0.18621189026162027,
+              "p90": 0.20499984975904226,
+              "population_sd": 0.00790333600491479,
+              "q1": 0.18739867443218827,
+              "q3": 0.19688807451166213
+            },
+            "optimizer_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.022935606413906316,
+              "iqr_to_median": 0.02253474175338503,
+              "mean": 0.021089958337446053,
+              "median": 0.02076900005340576,
+              "p10": 0.020261980406939984,
+              "p90": 0.022395620215684177,
+              "population_sd": 0.0009552509530961993,
+              "q1": 0.02061227522790432,
+              "q3": 0.02108029928058386
+            },
+            "tensor_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.08277371773476135,
+              "iqr_to_median": 0.11149691993793791,
+              "mean": 0.003329950151965022,
+              "median": 0.0033344002440571785,
+              "p10": 0.0029273500666022302,
+              "p90": 0.0036484899930655955,
+              "population_sd": 0.0002679634323583691,
+              "q1": 0.0031806249171495438,
+              "q3": 0.0035524002742022276
+            },
+            "total_seconds": {
+              "count": 12,
+              "half_median_relative_drift": 0.04384963019099688,
+              "iqr_to_median": 0.030008497820712902,
+              "mean": 0.5792637916747481,
+              "median": 0.5723195504397154,
+              "p10": 0.5623888306319713,
+              "p90": 0.6068558096885681,
+              "population_sd": 0.020038246938602608,
+              "q1": 0.5666583245620131,
+              "q3": 0.5838327745441347
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.5093457996845245,
+              "cpu_seconds": 3.4375,
+              "dense_seconds": 0.0007722005248069763,
+              "forward_seconds": 0.26223590038716793,
+              "optimizer_seconds": 0.05613289959728718,
+              "samples": 32,
+              "tensor_seconds": 0.0020445995032787323,
+              "total_seconds": 0.8305313996970654
+            },
+            {
+              "backward_seconds": 0.3772275997325778,
+              "cpu_seconds": 3.265625,
+              "dense_seconds": 0.003138200379908085,
+              "forward_seconds": 0.21008710004389286,
+              "optimizer_seconds": 0.021880900487303734,
+              "samples": 32,
+              "tensor_seconds": 0.005316499620676041,
+              "total_seconds": 0.6176503002643585
+            },
+            {
+              "backward_seconds": 0.3948988998308778,
+              "cpu_seconds": 3.015625,
+              "dense_seconds": 0.0028650006279349327,
+              "forward_seconds": 0.1969859004020691,
+              "optimizer_seconds": 0.02201860025525093,
+              "samples": 32,
+              "tensor_seconds": 0.003881099633872509,
+              "total_seconds": 0.6206495007500052
+            }
+          ]
+        },
+        "train_tail": {
+          "cpu_percent_of_one_logical_core": 408.1928405108283,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.12047410011291504,
+              "cpu_seconds": 0.6875,
+              "dense_seconds": 0.0005748998373746872,
+              "forward_seconds": 0.06332809943705797,
+              "optimizer_seconds": 0.02016610000282526,
+              "samples": 8,
+              "tensor_seconds": 0.0011528003960847855,
+              "total_seconds": 0.20569599978625774
+            },
+            {
+              "backward_seconds": 0.12116760015487671,
+              "cpu_seconds": 0.90625,
+              "dense_seconds": 0.0005067000165581703,
+              "forward_seconds": 0.060799299739301205,
+              "optimizer_seconds": 0.021834800019860268,
+              "samples": 8,
+              "tensor_seconds": 0.0008760998025536537,
+              "total_seconds": 0.20518449973315
+            },
+            {
+              "backward_seconds": 0.11713309958577156,
+              "cpu_seconds": 0.8125,
+              "dense_seconds": 0.000646200031042099,
+              "forward_seconds": 0.0632862001657486,
+              "optimizer_seconds": 0.0209927000105381,
+              "samples": 8,
+              "tensor_seconds": 0.0010684998705983162,
+              "total_seconds": 0.20312669966369867
+            },
+            {
+              "backward_seconds": 0.11458329949527979,
+              "cpu_seconds": 0.90625,
+              "dense_seconds": 0.0005820998921990395,
+              "forward_seconds": 0.05924500059336424,
+              "optimizer_seconds": 0.021986600011587143,
+              "samples": 8,
+              "tensor_seconds": 0.001099499873816967,
+              "total_seconds": 0.19749649986624718
+            }
+          ],
+          "sample_order_sha256": "e5660a3541aaf55c035f4c9c1bd7cf88d77c254adf5e63a5c5197c422f63f342",
+          "samples_per_second": 39.43296874368757,
+          "timing": {
+            "backward_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.04177188738105086,
+              "iqr_to_median": 0.03494696764678708,
+              "mean": 0.11833952483721077,
+              "median": 0.1188035998493433,
+              "p10": 0.11534823952242731,
+              "p90": 0.12095955014228821,
+              "population_sd": 0.002651372866870762,
+              "q1": 0.11649564956314862,
+              "q3": 0.12064747512340546
+            },
+            "cpu_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.07272727272727272,
+              "iqr_to_median": 0.14545454545454545,
+              "mean": 0.828125,
+              "median": 0.859375,
+              "p10": 0.725,
+              "p90": 0.90625,
+              "population_sd": 0.0897587913521567,
+              "q1": 0.78125,
+              "q3": 0.90625
+            },
+            "dense_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.12679352082677636,
+              "iqr_to_median": 0.069619799745476,
+              "mean": 0.000577474944293499,
+              "median": 0.0005784998647868633,
+              "p10": 0.0005271599628031253,
+              "p90": 0.0006269699893891812,
+              "population_sd": 4.9396986910427715e-05,
+              "q1": 0.000557849882170558,
+              "q3": 0.0005981249269098043
+            },
+            "forward_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.012863698163506231,
+              "iqr_to_median": 0.046515507983887004,
+              "mean": 0.061664649983868,
+              "median": 0.0620427499525249,
+              "p10": 0.059711290337145326,
+              "p90": 0.06331552965566516,
+              "population_sd": 0.0017320524886974447,
+              "q1": 0.06041072495281696,
+              "q3": 0.06329667498357594
+            },
+            "optimizer_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.022845134522100553,
+              "iqr_to_median": 0.050747767598424885,
+              "mean": 0.021245050011202693,
+              "median": 0.021413750015199184,
+              "p10": 0.020414080005139112,
+              "p90": 0.02194106001406908,
+              "population_sd": 0.0007289573237156735,
+              "q1": 0.02078605000860989,
+              "q3": 0.021872750017791986
+            },
+            "tensor_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.06416031465647595,
+              "iqr_to_median": 0.08526306429219475,
+              "mean": 0.0010492249857634306,
+              "median": 0.0010839998722076416,
+              "p10": 0.0009338198229670525,
+              "p90": 0.0011368102394044399,
+              "population_sd": 0.00010440220332786272,
+              "q1": 0.0010203998535871506,
+              "q3": 0.0011128250043839216
+            },
+            "total_seconds": {
+              "count": 4,
+              "half_median_relative_drift": 0.025121280054560914,
+              "iqr_to_median": 0.017600423585730687,
+              "mean": 0.2028759247623384,
+              "median": 0.20415559969842434,
+              "p10": 0.19918555980548264,
+              "p90": 0.20554254977032543,
+              "population_sd": 0.0032512859686680056,
+              "q1": 0.2017191497143358,
+              "q3": 0.20531237474642694
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.13683560024946928,
+              "cpu_seconds": 0.6875,
+              "dense_seconds": 0.0004541007801890373,
+              "forward_seconds": 0.06410189997404814,
+              "optimizer_seconds": 0.02109679952263832,
+              "samples": 8,
+              "tensor_seconds": 0.001001499593257904,
+              "total_seconds": 0.22348990011960268
+            }
+          ]
+        },
+        "validation_full": {
+          "cpu_percent_of_one_logical_core": 494.4897270452311,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 1.15625,
+              "dense_seconds": 0.0021370993927121162,
+              "forward_seconds": 0.19750310014933348,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.003274800255894661,
+              "total_seconds": 0.20291650015860796
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 1.0625,
+              "dense_seconds": 0.0020792996510863304,
+              "forward_seconds": 0.189881999976933,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.003504600375890732,
+              "total_seconds": 0.19546699989587069
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.859375,
+              "dense_seconds": 0.0021437006071209908,
+              "forward_seconds": 0.1853110995143652,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.003570999950170517,
+              "total_seconds": 0.19102700054645538
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.875,
+              "dense_seconds": 0.002085300162434578,
+              "forward_seconds": 0.18491070065647364,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.0034828996285796165,
+              "total_seconds": 0.19048019964247942
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.8125,
+              "dense_seconds": 0.0020931996405124664,
+              "forward_seconds": 0.18759010080248117,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.003632199950516224,
+              "total_seconds": 0.19331679958850145
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 1.015625,
+              "dense_seconds": 0.0021261004731059074,
+              "forward_seconds": 0.19009620044380426,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.0037033995613455772,
+              "total_seconds": 0.1959270006045699
+            }
+          ],
+          "sample_order_sha256": "7f6d7b7b65e1d8041025333932250046a8754553fa5a50749425d5681843a1c4",
+          "samples_per_second": 164.22404772788647,
+          "timing": {
+            "backward_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "cpu_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.19834710743801653,
+              "iqr_to_median": 0.19834710743801653,
+              "mean": 0.9635416666666666,
+              "median": 0.9453125,
+              "p10": 0.8359375,
+              "p90": 1.109375,
+              "population_sd": 0.12325166214790867,
+              "q1": 0.86328125,
+              "q3": 1.05078125
+            },
+            "dense_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.020809020935940205,
+              "iqr_to_median": 0.02231395235649349,
+              "mean": 0.002110783321162065,
+              "median": 0.002109650056809187,
+              "p10": 0.002082299906760454,
+              "p90": 0.0021403999999165535,
+              "population_sd": 2.569207778594709e-05,
+              "q1": 0.00208727503195405,
+              "q3": 0.002134349662810564
+            },
+            "forward_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.012143409643888676,
+              "iqr_to_median": 0.022050903799771503,
+              "mean": 0.18921553359056512,
+              "median": 0.1887360503897071,
+              "p10": 0.18511090008541942,
+              "p90": 0.19379965029656887,
+              "population_sd": 0.004209547378895111,
+              "q1": 0.1858808498363942,
+              "q3": 0.19004265032708645
+            },
+            "optimizer_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "tensor_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.03606749074153049,
+              "iqr_to_median": 0.03634324413402115,
+              "mean": 0.0035281499537328878,
+              "median": 0.0035378001630306244,
+              "p10": 0.0033788499422371387,
+              "p90": 0.0036677997559309006,
+              "population_sd": 0.00013550104115925954,
+              "q1": 0.0034883248154073954,
+              "q3": 0.003616899950429797
+            },
+            "total_seconds": {
+              "count": 6,
+              "half_median_relative_drift": 0.011061162066016917,
+              "iqr_to_median": 0.021670399466310764,
+              "mean": 0.19485575007274747,
+              "median": 0.19439189974218607,
+              "p10": 0.1907536000944674,
+              "p90": 0.19942175038158894,
+              "population_sd": 0.004136625619406067,
+              "q1": 0.1915994503069669,
+              "q3": 0.1958120004273951
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.8125,
+              "dense_seconds": 0.001661699265241623,
+              "forward_seconds": 0.18800839968025684,
+              "optimizer_seconds": 0.0,
+              "samples": 32,
+              "tensor_seconds": 0.002907000482082367,
+              "total_seconds": 0.1925791995599866
+            }
+          ]
+        },
+        "validation_tail": {
+          "cpu_percent_of_one_logical_core": 466.1847519214416,
+          "device": "/job:localhost/replica:0/task:0/device:CPU:0",
+          "measured_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.71875,
+              "dense_seconds": 0.001796799711883068,
+              "forward_seconds": 0.17353620007634163,
+              "optimizer_seconds": 0.0,
+              "samples": 29,
+              "tensor_seconds": 0.003298000432550907,
+              "total_seconds": 0.1786321997642517
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.90625,
+              "dense_seconds": 0.001880500465631485,
+              "forward_seconds": 0.16898060031235218,
+              "optimizer_seconds": 0.0,
+              "samples": 29,
+              "tensor_seconds": 0.0034360000863671303,
+              "total_seconds": 0.1742983004078269
+            },
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 0.859375,
+              "dense_seconds": 0.0018683001399040222,
+              "forward_seconds": 0.1744305994361639,
+              "optimizer_seconds": 0.0,
+              "samples": 29,
+              "tensor_seconds": 0.0036858003586530685,
+              "total_seconds": 0.17998590040951967
+            }
+          ],
+          "sample_order_sha256": "eb2c3e308a5d8d09ba5c75be464a4d096f722a234ed8f803715c9bde8a5d0af8",
+          "samples_per_second": 163.25262255965956,
+          "timing": {
+            "backward_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "cpu_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.19090909090909092,
+              "iqr_to_median": 0.10909090909090909,
+              "mean": 0.828125,
+              "median": 0.859375,
+              "p10": 0.746875,
+              "p90": 0.896875,
+              "population_sd": 0.07967217989988726,
+              "q1": 0.7890625,
+              "q3": 0.8828125
+            },
+            "dense_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.04153539853006273,
+              "iqr_to_median": 0.022400242862668937,
+              "mean": 0.0018485334391395252,
+              "median": 0.0018683001399040222,
+              "p10": 0.001811099797487259,
+              "p90": 0.0018780604004859924,
+              "population_sd": 3.691879276509603e-05,
+              "q1": 0.0018325499258935452,
+              "q3": 0.0018744003027677536
+            },
+            "forward_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.01054880884379325,
+              "iqr_to_median": 0.015702773027801032,
+              "mean": 0.17231579994161925,
+              "median": 0.17353620007634163,
+              "p10": 0.16989172026515006,
+              "p90": 0.17425171956419944,
+              "population_sd": 0.0023864415600093735,
+              "q1": 0.1712584001943469,
+              "q3": 0.17398339975625277
+            },
+            "optimizer_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0,
+              "iqr_to_median": 0,
+              "mean": 0.0,
+              "median": 0.0,
+              "p10": 0.0,
+              "p90": 0.0,
+              "population_sd": 0.0,
+              "q1": 0.0,
+              "q3": 0.0
+            },
+            "tensor_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.07651332460737952,
+              "iqr_to_median": 0.05643188538335876,
+              "mean": 0.0034732669591903687,
+              "median": 0.0034360000863671303,
+              "p10": 0.003325600363314152,
+              "p90": 0.0036358403041958807,
+              "population_sd": 0.00016049675080559114,
+              "q1": 0.0033670002594590187,
+              "q3": 0.0035609002225100994
+            },
+            "total_seconds": {
+              "count": 3,
+              "half_median_relative_drift": 0.008341717548935567,
+              "iqr_to_median": 0.015919862178260507,
+              "mean": 0.1776388001938661,
+              "median": 0.1786321997642517,
+              "p10": 0.17516508027911187,
+              "p90": 0.17971516028046608,
+              "population_sd": 0.0024258786002389113,
+              "q1": 0.1764652500860393,
+              "q3": 0.1793090500868857
+            }
+          },
+          "warmup_iterations": [
+            {
+              "backward_seconds": 0.0,
+              "cpu_seconds": 1.15625,
+              "dense_seconds": 0.0012798001989722252,
+              "forward_seconds": 0.18506189994513988,
+              "optimizer_seconds": 0.0,
+              "samples": 29,
+              "tensor_seconds": 0.002261299639940262,
+              "total_seconds": 0.18860429991036654
+            }
+          ]
+        }
+      },
+      "sparse_array_bytes_loaded": 1215758,
+      "sparse_to_dense_probe": {
+        "reference_seconds": {
+          "count": 8,
+          "half_median_relative_drift": 0.31121131794107976,
+          "iqr_to_median": 0.24197681365317664,
+          "mean": 0.0013555873883888125,
+          "median": 0.0013071498833596706,
+          "p10": 0.0010859002359211445,
+          "p90": 0.001717199943959713,
+          "population_sd": 0.0002479793105306268,
+          "q1": 0.0011806248221546412,
+          "q3": 0.0014969247858971357
+        },
+        "rows_verified": 256,
+        "scope": "Single-threaded materialization probe, with no change to the approved loader",
+        "vectorized_seconds": {
+          "count": 8,
+          "half_median_relative_drift": 0.2631180503728839,
+          "iqr_to_median": 0.246110356454462,
+          "mean": 0.00046341249253600836,
+          "median": 0.0004336494021117687,
+          "p10": 0.0003556403331458569,
+          "p90": 0.0006099806167185306,
+          "population_sd": 0.00010151660054174849,
+          "q1": 0.00039642443880438805,
+          "q3": 0.0005031500477343798
+        }
+      },
+      "status": "completed",
+      "test_predictions": 0,
+      "track": "A",
+      "training_loader_seconds": 0.6707942998036742,
+      "validation_loader_seconds": 0.17393629997968674
+    },
+    {
+      "available_ram_bytes": 1707331584,
+      "batch_size": 64,
+      "case_wall_s": 8.563000000081956,
+      "required_mib": 1800,
+      "status": "skipped_memory_guard",
+      "track": "A"
+    },
+    {
+      "available_ram_bytes": 1705140224,
+      "batch_size": 64,
+      "case_wall_s": 8.203000000678003,
+      "required_mib": 1800,
+      "status": "skipped_memory_guard",
+      "track": "D"
+    },
+    {
+      "available_ram_bytes": 1671016448,
+      "batch_size": 128,
+      "case_wall_s": 8.23399999924004,
+      "required_mib": 3200,
+      "status": "skipped_memory_guard",
+      "track": "D"
+    },
+    {
+      "available_ram_bytes": 1678483456,
+      "batch_size": 128,
+      "case_wall_s": 7.985000000335276,
+      "required_mib": 3200,
+      "status": "skipped_memory_guard",
+      "track": "A"
+    }
+  ],
+  "config": {
+    "batch_sizes": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "max_seconds_per_case": 155,
+    "max_suite_seconds": 1100,
+    "measured_tail_updates": 4,
+    "measured_train_updates": 12,
+    "measured_validation_batches": 6,
+    "measured_validation_tail_batches": 3,
+    "pipeline_probe_batches": 8,
+    "ram_floor_mib": {
+      "16": 768,
+      "32": 896,
+      "64": 1800,
+      "128": 3200
+    },
+    "seed": 42,
+    "stability_max_half_median_drift": 0.2,
+    "stability_max_iqr_ratio": 0.35,
+    "version": 1,
+    "warmup_tail_updates": 1,
+    "warmup_train_updates": 3,
+    "warmup_validation_batches": 1,
+    "warmup_validation_tail_batches": 1
+  },
+  "configuration_file_sha256": "c4f47b6092957897e6cacabdfd89abd92f0daae90dbb346c84e683dc4df3efc7",
+  "scope": "Development-only bounded benchmark; no epoch training",
+  "suite_case_wall_s": 131.36000000033528,
+  "test_predictions": 0
+}

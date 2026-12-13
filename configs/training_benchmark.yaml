@@ -1,0 +1,17 @@
+version: 1
+batch_sizes: [16, 32, 64, 128]
+seed: 42
+warmup_train_updates: 3
+measured_train_updates: 12
+warmup_tail_updates: 1
+measured_tail_updates: 4
+warmup_validation_batches: 1
+measured_validation_batches: 6
+warmup_validation_tail_batches: 1
+measured_validation_tail_batches: 3
+pipeline_probe_batches: 8
+max_seconds_per_case: 155
+max_suite_seconds: 1100
+ram_floor_mib: {16: 768, 32: 896, 64: 1800, 128: 3200}
+stability_max_half_median_drift: 0.20
+stability_max_iqr_ratio: 0.35

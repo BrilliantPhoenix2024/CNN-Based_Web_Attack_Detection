@@ -35,3 +35,7 @@ The [development-only comparison](OOV_REMEDIATION.md) selected a full-feature-ha
 ## Phase 05 CNN and Phase 06 matched training plan
 
 [The fixed architecture](MODEL_ARCHITECTURE.md) is shared by Track A, the dictionary reference, and Track D, the full-hashing extension. Phase 05 verified matched initial parameters and development samples in both bounded smoke runs. The [approved design amendment and planned full budgets](TRAINING_PROTOCOL.md) preserve two 400-epoch trajectories and their 200-epoch checkpoints. Both tracks keep the same optimizer, membership and validation-only selection rules. The independent test remains outside model fitting and selection. No full experiment was run in Phase 05.
+
+## Phase 06A training feasibility
+
+Use the [development hardware benchmark](HARDWARE_BENCHMARK.md) to estimate the local CPU cost. Timings include separately measured incomplete batches. Preserve the original encoder and architecture configuration and use the same ordinal order for A and D. Stage 06B and full training remain subject to separate approvals. The independent test is isolated from hardware measurement and model fitting. The [external execution plan](TRAINING_FEASIBILITY.md) defines an authorized handoff without transferring the independent test.

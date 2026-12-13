@@ -17,3 +17,7 @@
 /artifacts/models/*.json text eol=lf
 /artifacts/models/model_summary.txt text eol=lf -whitespace
 /artifacts/models/checksums.sha256 text eol=lf
+/configs/training_benchmark.yaml -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+/artifacts/benchmarks/*.json text eol=lf
+/artifacts/benchmarks/*.csv text eol=lf
+/artifacts/benchmarks/checksums.sha256 text eol=lf

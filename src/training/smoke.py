@@ -25,13 +25,15 @@ def tensor_fingerprint(arrays) -> str:
     return digest.hexdigest()
 
 
-def train_step(model, matrices, labels, loss_fn) -> tuple[float, float]:
+def train_step(model, matrices, labels, loss_fn, *, observe=None) -> tuple[float, float]:
     with tf.GradientTape() as tape:
         probabilities = model(matrices, training=True)
         loss = tf.reduce_mean(loss_fn(labels, probabilities))
         if model.losses:
             loss += tf.add_n(model.losses)
     tf.debugging.assert_all_finite(loss, "Non-finite training loss")
+    if observe is not None:
+        observe("forward")
     gradients = tape.gradient(loss, model.trainable_weights)
     if any(gradient is None for gradient in gradients):
         raise ValueError("A trainable parameter has no gradient")
@@ -40,6 +42,8 @@ def train_step(model, matrices, labels, loss_fn) -> tuple[float, float]:
     norm = float(tf.linalg.global_norm(gradients).numpy())
     if not np.isfinite(norm) or norm <= 0:
         raise ValueError("No nonzero finite gradient reached the optimizer")
+    if observe is not None:
+        observe("backward")
     model.optimizer.apply_gradients(zip(gradients, model.trainable_weights, strict=True))
     return float(loss.numpy()), norm
 

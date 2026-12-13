@@ -22,3 +22,5 @@
 | D18 | Selected methodological extension | Seal full feature hashing with BLAKE2b-64 and seed 42. The single independent audit found no cross-partition matrix equality. Approve this extension separately before Phase 05 and preserve the original dictionary reference and exact split. |
 | D19 | CNN engineering defaults | Use one two-block Flatten CNN for both A and D, one sigmoid, BCE, SGD 0.01, batch 32 and seed 42. Layer sizes and output parameterization are explicit assumptions. |
 | D20 | Matched training design | Plan CNN-A-200, CNN-A-400, CNN-D-200 and CNN-D-400 as two shared 400-epoch trajectories with retained 200-epoch checkpoints. Match initial weights, order, optimizer, split and evaluation. |
+| D21 | Hardware feasibility | Benchmark both approved tracks in isolated CPU processes with matched development ordinals, fixed warm-up/measurement counts, measured tails and RAM guards. Keep batch 32 as the approved protocol default. |
+| D22 | Training execution gate | Prefer an authorized GPU-capable environment for a target-hardware pilot before full training. Preserve both tracks, the same architecture and all partition boundaries. |

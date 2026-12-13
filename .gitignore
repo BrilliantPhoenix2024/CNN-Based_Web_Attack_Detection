@@ -81,3 +81,14 @@ dist/
 !/artifacts/models/resource_report.json
 !/artifacts/models/smoke_training_report.json
 !/artifacts/models/checksums.sha256
+!/artifacts/benchmarks/
+/artifacts/benchmarks/*
+!/artifacts/benchmarks/hardware_report.json
+!/artifacts/benchmarks/batch_benchmark.csv
+!/artifacts/benchmarks/training_cost_estimates.json
+!/artifacts/benchmarks/resource_report.json
+!/artifacts/benchmarks/checksums.sha256
+!/artifacts/benchmarks/figures/
+/artifacts/benchmarks/figures/*
+!/artifacts/benchmarks/figures/*.png
+!/artifacts/benchmarks/figures/*.pdf
