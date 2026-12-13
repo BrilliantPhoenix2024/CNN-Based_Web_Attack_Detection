@@ -24,3 +24,4 @@
 | D20 | Matched training design | Plan CNN-A-200, CNN-A-400, CNN-D-200 and CNN-D-400 as two shared 400-epoch trajectories with retained 200-epoch checkpoints. Match initial weights, order, optimizer, split and evaluation. |
 | D21 | Hardware feasibility | Benchmark both approved tracks in isolated CPU processes with matched development ordinals, fixed warm-up/measurement counts, measured tails and RAM guards. Keep batch 32 as the approved protocol default. |
 | D22 | Training execution gate | Prefer an authorized GPU-capable environment for a target-hardware pilot before full training. Preserve both tracks, the same architecture and all partition boundaries. |
+| D23 | Verified GPU pilot | Both five-epoch Colab T4 runs passed local archive, checkpoint and optimizer-state audit. Use the observed timings for Phase 06C planning, preserve the frozen development/test boundaries, and require separate full-training approval. |

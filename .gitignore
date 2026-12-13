@@ -81,6 +81,9 @@ dist/
 !/artifacts/models/resource_report.json
 !/artifacts/models/smoke_training_report.json
 !/artifacts/models/checksums.sha256
+!/artifacts/models/gpu_pilot_report.json
+!/artifacts/models/gpu_pilot_curves.png
+!/artifacts/models/gpu_pilot_curves.pdf
 !/artifacts/benchmarks/
 /artifacts/benchmarks/*
 !/artifacts/benchmarks/hardware_report.json

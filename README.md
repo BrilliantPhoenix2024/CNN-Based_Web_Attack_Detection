@@ -37,3 +37,7 @@ For the regression suite, install requirements-dev.txt and requirements-model.tx
 - [Phase acceptance criteria](docs/PROJECT_ROADMAP.md)
 
 Keep raw corpora and experiment artifacts in their ignored local directories. The expected CSIC2010v2 counts in the paper analysis are reference figures.
+
+## GPU pilot results
+
+Both five-epoch development pilots completed on a verified Colab Tesla T4. At epoch 5, Track A reached 67.80% validation accuracy and Track D reached 69.51%. The mean timed epochs were 35.87 and 36.18 seconds. The independent test remains outside training and checkpoint selection. See the [pilot audit and curves](docs/PHASE_06B_REPORT.md) and [GPU execution guide](docs/GPU_EXECUTION.md). Full trajectories require a separate approval.

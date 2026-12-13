@@ -35,3 +35,12 @@ Track A carries known cross-partition representation collisions despite distinct
 ## Phase 06A feasibility gate
 
 The [sustained benchmark](HARDWARE_BENCHMARK.md) supersedes the earlier two-update time extrapolation for local scheduling. The benchmark kept the approved CNN and measured batch 16 and 32 where RAM allowed. Batch feasibility is a hardware measurement, not a basis for predictive hyperparameter selection. Keep the approved effective batch size of 32 pending a recorded protocol decision. The [execution feasibility plan](TRAINING_FEASIBILITY.md) recommends a separately approved target-hardware pilot with both tracks before full training. Phase 06B implements and verifies a resumable pipeline with a bounded pilot. Phase 06C runs the approved full-budget trajectories only after its own gate.
+
+
+## Phase 06B portable execution gate
+
+The [GPU execution guide](GPU_EXECUTION.md) specifies how to stage sealed development inputs, run the GPU probe, resume the five-epoch pilots, and return model artifacts. The approved SGD, learning rate, batch size, seed and both encoders are carried into the cloud workflow. Both full trajectories require separate approval after reviewing the observed pilot results. The [Phase 06B report](PHASE_06B_REPORT.md) records the local acceptance evidence and outstanding cloud checks.
+
+## Pilot outcome
+
+Both five-epoch T4 pilots are verified. Keep the 400-epoch trajectories separate from the pilots and start them at the approved seeded initialization. Apply the same architecture, encoding inputs, shuffle, optimizer, threshold and checkpoint rules. The recorded development density shift and large train–validation accuracy gaps warrant later stratified diagnostics. Review the [Phase 06B pilot audit](PHASE_06B_REPORT.md) before approving the next phase.

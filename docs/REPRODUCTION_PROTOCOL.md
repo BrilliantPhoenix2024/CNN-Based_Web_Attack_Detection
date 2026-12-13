@@ -39,3 +39,7 @@ The [development-only comparison](OOV_REMEDIATION.md) selected a full-feature-ha
 ## Phase 06A training feasibility
 
 Use the [development hardware benchmark](HARDWARE_BENCHMARK.md) to estimate the local CPU cost. Timings include separately measured incomplete batches. Preserve the original encoder and architecture configuration and use the same ordinal order for A and D. Stage 06B and full training remain subject to separate approvals. The independent test is isolated from hardware measurement and model fitting. The [external execution plan](TRAINING_FEASIBILITY.md) defines an authorized handoff without transferring the independent test.
+
+## Phase 06B external GPU verification
+
+The development-only transfer bundle seals the CNN, both encoders and frozen development arrays. The Colab T4 exports passed archive, history, architecture and optimizer-state verification locally. Preserve the exact carried input and results checksums, runtime evidence, and train/validation distinction. Use the approved validation selection rule and keep independent inference for its subsequent gate. [Pilot audit](PHASE_06B_REPORT.md) · [GPU reproduction steps](GPU_EXECUTION.md)
