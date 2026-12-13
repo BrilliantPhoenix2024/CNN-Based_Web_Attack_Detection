@@ -35,3 +35,9 @@ dist/
 /artifacts/eda/figures/*
 !/artifacts/eda/figures/*.png
 !/artifacts/eda/figures/*.pdf
+!/artifacts/preprocessing/
+/artifacts/preprocessing/*
+!/artifacts/preprocessing/statistics.json
+!/artifacts/preprocessing/preprocessing_manifest.json
+!/artifacts/preprocessing/equivalence_report.json
+!/artifacts/preprocessing/checksums.sha256

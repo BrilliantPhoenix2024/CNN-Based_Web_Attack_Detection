@@ -14,3 +14,5 @@
 | D10 | Git | Preserve the configured origin and current branch. The existing remote uses underscores in its name. Use the requested display title in documentation. |
 | D11 | Dataset substitution | Use publisher-supplied Scully CSIC 2010 Full RAW v02 for methodological reproduction. Use reconstructed requests as the unit, preserve source class namespace and packet index for group control, and treat published Tekerek results as literature evidence. |
 | D12 | Methodological improvement | Use seed 42 with whole normalized URL/body and source groups. Quarantine mixed-label groups in full before splitting. Freeze the 60/10/30 manifest and resolve any new tokenizer-based overlap before training. |
+| D13 | Reproduction assumption | Use version 1 scoped tokens over literal URL/body bytes with a lossless Latin-1 JSON transport. Keep method and headers outside primary features. Audit sequence, multiset and binary set equality. |
+| D14 | Experimental extension | Phase 08 must measure quarantine and method-feature sensitivity on disjoint development-based and ambiguous quarantine folds. The primary independent test remains outside this experiment. |

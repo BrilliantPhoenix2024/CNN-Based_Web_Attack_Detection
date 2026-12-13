@@ -1,0 +1,41 @@
+{
+  "configuration": {
+    "approved_corpus_sha256": "fd9f7a687fc0fc7f88495b59a98785c9fd1684ca92c8203ff750daaaadc7d813",
+    "approved_split_sha256": "cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1",
+    "byte_text_encoding": "latin-1",
+    "max_request_bytes": 65536,
+    "percent_encoding": "preserve_literal",
+    "primary": {
+      "include_method": false
+    },
+    "sensitivity": {
+      "include_method": true
+    },
+    "version": 1
+  },
+  "feature_field": "tokens",
+  "output_scope": "request-level JSONL remains in ignored local storage",
+  "outputs": {
+    "quarantine": {
+      "file": "quarantine.jsonl",
+      "records": 3184,
+      "sha256": "35936db53213aa9d7b9f0888aa59104b4732b393a3a0e228067b4ee634223878"
+    },
+    "test": {
+      "file": "test.jsonl",
+      "records": 17364,
+      "sha256": "ef45e3f75fad353b573d085d5502dfc8251b37b5493cb4981a624eb4766bf9a3"
+    },
+    "train": {
+      "file": "train.jsonl",
+      "records": 34728,
+      "sha256": "13175f82c97483f61c7aa3a8c846e531fa017f9c431eb414aac1d09d69cd7836"
+    },
+    "validation": {
+      "file": "validation.jsonl",
+      "records": 5789,
+      "sha256": "0f3505e5ae992b0af6ec8b927a95c7ee1f60a3587ab7214e1606c5335889e6dd"
+    }
+  },
+  "version": 1
+}

@@ -11,20 +11,34 @@ REQUEST_LINE = re.compile(rb"[!#$%&'*+.^_`|~0-9A-Za-z-]+ [^\x00-\x20\x7f]+ HTTP/
 HEADER_NAME = re.compile(rb"[!#$%&'*+.^_`|~0-9A-Za-z-]+")
 
 
-def has_http_structure(request: bytes) -> bool:
-    """Check capture framing and HTTP/1.x syntax without interpreting the body."""
+def split_http_capture(
+    request: bytes,
+) -> tuple[bytes, tuple[tuple[bytes, bytes], ...], bytes] | None:
+    """Return a validated request line, raw header fields and inert body."""
     crlf = request.find(b"\r\n\r\n")
     lf = request.find(b"\n\n")
     if crlf < 0 and lf < 0:
-        return False
+        return None
     if lf >= 0 and (crlf < 0 or lf < crlf):
         first, *headers = request[:lf].split(b"\n")
+        body = request[lf + 2 :]
     else:
         first, *headers = request[:crlf].split(b"\r\n")
-    return bool(REQUEST_LINE.fullmatch(first)) and all(
-        HEADER_NAME.fullmatch(name) and separator and b"\r" not in value and b"\n" not in value
-        for name, separator, value in (header.partition(b":") for header in headers)
-    )
+        body = request[crlf + 4 :]
+    if not REQUEST_LINE.fullmatch(first):
+        return None
+    fields = []
+    for line in headers:
+        name, separator, value = line.partition(b":")
+        if not HEADER_NAME.fullmatch(name) or not separator or b"\r" in value or b"\n" in value:
+            return None
+        fields.append((name, value))
+    return first, tuple(fields), body
+
+
+def has_http_structure(request: bytes) -> bool:
+    """Check capture framing and HTTP/1.x syntax without interpreting the body."""
+    return split_http_capture(request) is not None
 
 
 def validate(path: Path) -> dict:

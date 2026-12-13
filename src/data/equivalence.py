@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from src.data.loader import file_sha256, read_records
-from src.data.validator import has_http_structure
+from src.data.validator import split_http_capture
 
 PERCENT_ESCAPE = re.compile(rb"%([0-9A-Fa-f]{2})")
 UNRESERVED = b"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~"
@@ -43,12 +43,11 @@ def fingerprint(*values: bytes) -> str:
 
 
 def parse_request(sample_id: int, source_group: str, label: int, raw: bytes) -> Request:
-    if not has_http_structure(raw):
+    framed = split_http_capture(raw)
+    if framed is None:
         raise ValueError(f"Malformed HTTP capture at sample {sample_id}")
-    separator = re.search(rb"\r\n\r\n|\n\n", raw)
-    assert separator is not None
-    method, url, protocol = raw.split(b"\n", 1)[0].rstrip(b"\r").split(b" ")
-    payload = raw[separator.end() :]
+    first, _, payload = framed
+    method, url, protocol = first.split(b" ")
     return Request(
         sample_id,
         source_group,

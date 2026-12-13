@@ -1,0 +1,10 @@
+version: 1
+byte_text_encoding: latin-1
+percent_encoding: preserve_literal
+max_request_bytes: 65536
+primary:
+  include_method: false
+sensitivity:
+  include_method: true
+approved_corpus_sha256: fd9f7a687fc0fc7f88495b59a98785c9fd1684ca92c8203ff750daaaadc7d813
+approved_split_sha256: cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1

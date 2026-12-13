@@ -1,0 +1,165 @@
+{
+  "primary_representation": {
+    "binary_set": {
+      "by_partition": {
+        "quarantine": {
+          "groups": 27,
+          "mixed_groups_within_partition": 27,
+          "repeated_groups_within_partition": 27,
+          "requests": 3184,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 3184
+        },
+        "test": {
+          "groups": 9666,
+          "mixed_groups_within_partition": 0,
+          "repeated_groups_within_partition": 624,
+          "requests": 17364,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 0
+        },
+        "train": {
+          "groups": 10206,
+          "mixed_groups_within_partition": 0,
+          "repeated_groups_within_partition": 1165,
+          "requests": 34728,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 0
+        },
+        "validation": {
+          "groups": 5680,
+          "mixed_groups_within_partition": 0,
+          "repeated_groups_within_partition": 103,
+          "requests": 5789,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 0
+        }
+      },
+      "cross_partition_groups": 0,
+      "cross_retained_partition_groups": 0,
+      "groups": 25579,
+      "mixed_label_groups": 27,
+      "mixed_label_groups_among_retained": 0,
+      "mixed_label_requests": 3184,
+      "new_mixed_label_groups": 0,
+      "pairwise_cross_partition_groups": {
+        "test__quarantine": 0,
+        "train__quarantine": 0,
+        "train__test": 0,
+        "train__validation": 0,
+        "validation__quarantine": 0,
+        "validation__test": 0
+      },
+      "repeated_groups": 1919,
+      "requests_beyond_first": 35486
+    },
+    "multiset": {
+      "by_partition": {
+        "quarantine": {
+          "groups": 27,
+          "mixed_groups_within_partition": 27,
+          "repeated_groups_within_partition": 27,
+          "requests": 3184,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 3184
+        },
+        "test": {
+          "groups": 9666,
+          "mixed_groups_within_partition": 0,
+          "repeated_groups_within_partition": 624,
+          "requests": 17364,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 0
+        },
+        "train": {
+          "groups": 10206,
+          "mixed_groups_within_partition": 0,
+          "repeated_groups_within_partition": 1165,
+          "requests": 34728,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 0
+        },
+        "validation": {
+          "groups": 5680,
+          "mixed_groups_within_partition": 0,
+          "repeated_groups_within_partition": 103,
+          "requests": 5789,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 0
+        }
+      },
+      "cross_partition_groups": 0,
+      "cross_retained_partition_groups": 0,
+      "groups": 25579,
+      "mixed_label_groups": 27,
+      "mixed_label_groups_among_retained": 0,
+      "mixed_label_requests": 3184,
+      "new_mixed_label_groups": 0,
+      "pairwise_cross_partition_groups": {
+        "test__quarantine": 0,
+        "train__quarantine": 0,
+        "train__test": 0,
+        "train__validation": 0,
+        "validation__quarantine": 0,
+        "validation__test": 0
+      },
+      "repeated_groups": 1919,
+      "requests_beyond_first": 35486
+    },
+    "sequence": {
+      "by_partition": {
+        "quarantine": {
+          "groups": 27,
+          "mixed_groups_within_partition": 27,
+          "repeated_groups_within_partition": 27,
+          "requests": 3184,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 3184
+        },
+        "test": {
+          "groups": 9666,
+          "mixed_groups_within_partition": 0,
+          "repeated_groups_within_partition": 624,
+          "requests": 17364,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 0
+        },
+        "train": {
+          "groups": 10206,
+          "mixed_groups_within_partition": 0,
+          "repeated_groups_within_partition": 1165,
+          "requests": 34728,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 0
+        },
+        "validation": {
+          "groups": 5680,
+          "mixed_groups_within_partition": 0,
+          "repeated_groups_within_partition": 103,
+          "requests": 5789,
+          "requests_in_cross_partition_groups": 0,
+          "requests_in_mixed_groups": 0
+        }
+      },
+      "cross_partition_groups": 0,
+      "cross_retained_partition_groups": 0,
+      "groups": 25579,
+      "mixed_label_groups": 27,
+      "mixed_label_groups_among_retained": 0,
+      "mixed_label_requests": 3184,
+      "new_mixed_label_groups": 0,
+      "pairwise_cross_partition_groups": {
+        "test__quarantine": 0,
+        "train__quarantine": 0,
+        "train__test": 0,
+        "train__validation": 0,
+        "validation__quarantine": 0,
+        "validation__test": 0
+      },
+      "repeated_groups": 1919,
+      "requests_beyond_first": 35486
+    }
+  },
+  "sample_overlap": 0,
+  "source_group_overlap": 0
+}
