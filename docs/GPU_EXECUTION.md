@@ -59,3 +59,5 @@ The disabled full-trajectory cell prepares `CNN-A-400` and `CNN-D-400` as separa
 The pilot exports record Python 3.12.13 with TensorFlow 2.19.1, Keras 3.10.0, and a Tesla T4. Avoid a newer Python runtime outside the pinned trainer's supported 3.10–3.12 range. Check `sys.version` before installing the pins. If the assigned image is incompatible, switch to a GPU runtime with Python 3.12 and restart setup. The export does not identify the earlier incompatible Python version or its error text.
 
 Use the same Google account that owns the private project folder. Run `drive.mount("/content/drive")` in the Colab notebook and complete its authorization prompt. Verify `/content/drive/MyDrive/cnn-phase06b/development-v1.zip` is readable before installing dependencies. Check its checksum against the laptop copy and keep the run directories under that same mounted project folder. The completed pilots returned verified result archives through this Drive handoff.
+
+The full trajectories have verified epoch-200 checkpoints. For the next launch and Colab interruption recovery, follow the [Segment 3 procedure](PHASE_06C_SEGMENT_GUIDE.md#segment-3-after-approval).

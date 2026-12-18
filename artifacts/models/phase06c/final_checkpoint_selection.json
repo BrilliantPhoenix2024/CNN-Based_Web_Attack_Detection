@@ -1,0 +1,71 @@
+{
+  "selection_rule": "Earliest maximum validation accuracy within each budget",
+  "classification_threshold": 0.5,
+  "input_lineage": {
+    "counts": {
+      "train": 34728,
+      "validation": 5789
+    },
+    "encoder_sha256": {
+      "A": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+      "D": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c"
+    },
+    "kind": "phase06b-development",
+    "model_sha256": "d139eb668f23ea1ee0312d9ba58fe33c3b2dd81e71c994ce87572aa27199499f",
+    "split_sha256": "cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1"
+  },
+  "tracks": {
+    "A": {
+      "200_fixed_epoch": {
+        "epoch": 200,
+        "path": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-200.keras",
+        "optimizer_iterations": 217200,
+        "sha256": "22431988b081e84170a6f67ecaecdccca0b2db8fe513b95af3b49a9605de9bd7"
+      },
+      "200_best_validation": {
+        "epoch": 102,
+        "path": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-102.keras",
+        "optimizer_iterations": 110772,
+        "sha256": "1f64a2304ee8fcdc3ed73aeeedafc2e6189023c7c73e9a92e601ad000049e794"
+      },
+      "400_fixed_epoch": {
+        "epoch": 400,
+        "path": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-400.keras",
+        "optimizer_iterations": 434400,
+        "sha256": "15244d89583577949ef4e1e636b1358bc07cb2ef8e95b8087a88d4c58d53d7f3"
+      },
+      "400_best_validation": {
+        "epoch": 102,
+        "path": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-102.keras",
+        "optimizer_iterations": 110772,
+        "sha256": "1f64a2304ee8fcdc3ed73aeeedafc2e6189023c7c73e9a92e601ad000049e794"
+      }
+    },
+    "D": {
+      "200_fixed_epoch": {
+        "epoch": 200,
+        "path": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-200.keras",
+        "optimizer_iterations": 217200,
+        "sha256": "16d209ab93d6f65ecd98eb964498f336c6e14d1b916a5ab6a9c2cd1e6abddb42"
+      },
+      "200_best_validation": {
+        "epoch": 17,
+        "path": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-017.keras",
+        "optimizer_iterations": 18462,
+        "sha256": "f3c7daaeb584838a46c96e925cd7a22467e174dd11007509854238ecc7ed8f45"
+      },
+      "400_fixed_epoch": {
+        "epoch": 400,
+        "path": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-400.keras",
+        "optimizer_iterations": 434400,
+        "sha256": "18e924bfdc03a64fe750881ce03dba76a4878cd841cfd9fb3575c47bbd509548"
+      },
+      "400_best_validation": {
+        "epoch": 17,
+        "path": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-017.keras",
+        "optimizer_iterations": 18462,
+        "sha256": "f3c7daaeb584838a46c96e925cd7a22467e174dd11007509854238ecc7ed8f45"
+      }
+    }
+  }
+}

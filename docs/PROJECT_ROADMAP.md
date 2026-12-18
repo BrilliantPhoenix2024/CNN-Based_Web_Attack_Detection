@@ -12,7 +12,7 @@ Each phase ends at an explicit approval gate. Present tests, status, intended st
 | 05 CNN | Build and summarize the model, verify its shape and forward pass, and complete a small training smoke test. |
 | 06A Hardware feasibility | Measure matched development-only optimizer updates, batch resource limits and projected budgets. Record the execution recommendation. |
 | 06B Pipeline and bounded pilot | Implement and verify the resumable training pipeline and run a separately approved development pilot. |
-| 06C Full training | Persist CNN-A-200, CNN-A-400, CNN-D-200 and CNN-D-400 via two shared trajectories under the [matched training plan](TRAINING_PROTOCOL.md), with fixed checkpoints. |
+| 06C Full training | Persist CNN-A-200, CNN-A-400, CNN-D-200 and CNN-D-400 via two shared trajectories under the [matched training plan](TRAINING_PROTOCOL.md). Verify the four [GPU segments](PHASE_06C_SEGMENT_GUIDE.md), optimizer state and fixed and best-validation checkpoints. |
 | 07 Evaluation | Freeze selection and reproduce independent metrics from persisted test predictions. Verify metrics and error-analysis artifacts. |
 | 08 Baselines and robustness | Compare baselines under matched splits and report measured robustness, variability, size and latency where feasible. Report token length by class, OOV, vocabulary coverage, performance by request length and distribution-shift limits. Complete the mandatory [quarantine and method-feature sensitivity experiment](PREPROCESSING.md#mandatory-phase-08-sensitivity-experiment), including disjoint ambiguous request evaluation, without using the primary test. |
 | 09 Inference | Load saved preprocessing and model from CLI and local Streamlit app. Verify actual local predictions end to end. |

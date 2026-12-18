@@ -84,6 +84,14 @@ dist/
 !/artifacts/models/gpu_pilot_report.json
 !/artifacts/models/gpu_pilot_curves.png
 !/artifacts/models/gpu_pilot_curves.pdf
+!/artifacts/models/phase06c/
+/artifacts/models/phase06c/*
+!/artifacts/models/phase06c/segment_100_audit.json
+!/artifacts/models/phase06c/segment_100_curves.pdf
+!/artifacts/models/phase06c/segment_100_curves.png
+!/artifacts/models/phase06c/segment_200_audit.json
+!/artifacts/models/phase06c/segment_200_curves.pdf
+!/artifacts/models/phase06c/segment_200_curves.png
 !/artifacts/benchmarks/
 /artifacts/benchmarks/*
 !/artifacts/benchmarks/hardware_report.json
@@ -95,3 +103,10 @@ dist/
 /artifacts/benchmarks/figures/*
 !/artifacts/benchmarks/figures/*.png
 !/artifacts/benchmarks/figures/*.pdf
+!/artifacts/models/phase06c/segment_300_audit.json
+!/artifacts/models/phase06c/segment_300_curves.pdf
+!/artifacts/models/phase06c/segment_300_curves.png
+!/artifacts/models/phase06c/segment_400_audit.json
+!/artifacts/models/phase06c/segment_400_curves.pdf
+!/artifacts/models/phase06c/segment_400_curves.png
+!/artifacts/models/phase06c/final_checkpoint_selection.json

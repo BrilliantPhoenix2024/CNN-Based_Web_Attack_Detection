@@ -44,3 +44,9 @@ The [GPU execution guide](GPU_EXECUTION.md) specifies how to stage sealed develo
 ## Pilot outcome
 
 Both five-epoch T4 pilots are verified. Keep the 400-epoch trajectories separate from the pilots and start them at the approved seeded initialization. Apply the same architecture, encoding inputs, shuffle, optimizer, threshold and checkpoint rules. The recorded development density shift and large train–validation accuracy gaps warrant later stratified diagnostics. Review the [Phase 06B pilot audit](PHASE_06B_REPORT.md) before approving the next phase.
+
+## Phase 06C segmentation
+
+The existing A/D 400-epoch YAMLs and sealed development bundle remain the scientific configuration. The [Colab segment guide](PHASE_06C_SEGMENT_GUIDE.md) specifies absolute targets 100, 200, 300, and 400 with independent durable run directories. Verify the approved initialization at epoch 1 on each full run, then verify exact optimizer counters and snapshot hashes at every segment boundary. Monitor the validation gap, density shift, loss finiteness, and learning curves without changing the model or the selection rule.
+
+The Segment 2 validation records confirm both runs reached epoch 200 and preserved the fixed and best-validation checkpoints. Use the Segment 2 timings for remaining compute estimates. [Segment 2 audit](PHASE_06C_SEGMENT_200_REPORT.md)

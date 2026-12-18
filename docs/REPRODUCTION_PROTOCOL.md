@@ -43,3 +43,9 @@ Use the [development hardware benchmark](HARDWARE_BENCHMARK.md) to estimate the 
 ## Phase 06B external GPU verification
 
 The development-only transfer bundle seals the CNN, both encoders and frozen development arrays. The Colab T4 exports passed archive, history, architecture and optimizer-state verification locally. Preserve the exact carried input and results checksums, runtime evidence, and train/validation distinction. Use the approved validation selection rule and keep independent inference for its subsequent gate. [Pilot audit](PHASE_06B_REPORT.md) · [GPU reproduction steps](GPU_EXECUTION.md)
+
+## Phase 06C full-trajectory handoff
+
+The [segment execution workflow](PHASE_06C_SEGMENT_GUIDE.md) reuses the approved development-only archive and frozen experiment YAMLs. Match initial weights across the tracks; keep pilots separate. Link each segment export, checkpoint and optimizer-state verification in the [completion report template](PHASE_06C_REPORT_TEMPLATE.md) after execution. Keep independent test inference at its later evaluation gate.
+
+The Segment 2 audit verifies record continuity against Segment 1 and documents the boundaries of interruption evidence. Preserve both recovery archives before resuming. [Segment 2 audit](PHASE_06C_SEGMENT_200_REPORT.md)
