@@ -49,3 +49,18 @@ The development-only transfer bundle seals the CNN, both encoders and frozen dev
 The [segment execution workflow](PHASE_06C_SEGMENT_GUIDE.md) reuses the approved development-only archive and frozen experiment YAMLs. Match initial weights across the tracks; keep pilots separate. Link each segment export, checkpoint and optimizer-state verification in the [completion report template](PHASE_06C_REPORT_TEMPLATE.md) after execution. Keep independent test inference at its later evaluation gate.
 
 The Segment 2 audit verifies record continuity against Segment 1 and documents the boundaries of interruption evidence. Preserve both recovery archives before resuming. [Segment 2 audit](PHASE_06C_SEGMENT_200_REPORT.md)
+
+## Phase 07 independent evaluation procedure
+
+Use the approved Phase 06C training commit and its passing Ubuntu and Windows hosted jobs as the execution gate. Independently query the live remote and job conclusions before opening the held-out partition. Reproduce the final training audit with the same sealed development bundle and compare the resulting audit and selection manifest byte for byte with the approved artifacts. This checks only training and validation material and the recovery snapshots.
+
+Run the bounded development benchmark, then launch CPU inference only after reviewing the memory and projected duration. The commands below assume the repository root and a fresh ignored evaluation output directory.
+
+~~~powershell
+$local = "artifacts/evaluation/local/phase07-fresh"
+.venv/Scripts/python -m scripts.evaluate_phase07 --benchmark --output $local
+.venv/Scripts/python -m scripts.evaluate_phase07 --approved-held-out --output $local
+.venv/Scripts/python -m scripts.report_phase07 --local $local --public artifacts/evaluation/phase07
+~~~
+
+The pipeline consumes the already-frozen sparse A and D matrices in the original split-manifest order and checks their Phase 04 seals. Requests in quarantine stay excluded. The six checkpoint forward passes use inference mode, no compiled optimizer, unchanged weight fingerprints, and batches of at most 32. The eight roles preserve aliases. The class rule is anomalous (1) only when score is strictly above 0.5, matching Keras BinaryAccuracy. Prediction archives and their execution metadata stay local, and the published evidence contains aggregate metrics, provenance, and hashes. The report command separately checks archive hashes, membership, score validity, alignment and class support and can regenerate the aggregate figures without new inference.

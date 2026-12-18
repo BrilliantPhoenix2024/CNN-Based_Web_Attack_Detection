@@ -1,0 +1,114 @@
+"""Check the frozen held-out evaluation contract without loading private artifacts."""
+
+import json
+from pathlib import Path
+
+import numpy as np
+import pytest
+
+from scripts.evaluate_phase07 import (
+    HeldOutRows,
+    checked_predictions,
+    predict_read_only,
+    resolve,
+)
+from scripts.report_phase07 import decisions, paired, score_metrics, verify_prediction
+from src.data.loader import file_sha256
+from src.training.batch_loader import BatchLoader
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def fixture_manifest(root):
+    path = ROOT / "artifacts/models/phase06c/final_checkpoint_selection.json"
+    manifest = json.loads(path.read_bytes())
+    for roles in manifest["tracks"].values():
+        for role in roles.values():
+            model = root / role["path"]
+            model.parent.mkdir(parents=True, exist_ok=True)
+            model.write_text(role["path"], encoding="ascii")
+            role["sha256"] = file_sha256(model)
+    return manifest
+
+
+def test_checkpoint_aliases_and_hashes(tmp_path):
+    manifest = fixture_manifest(tmp_path)
+    models, roles = resolve(manifest, tmp_path)
+    assert len(models) == 6 and len(roles) == 8
+    for track in ("A", "D"):
+        assert roles[f"{track}_200_best_validation"] == roles[f"{track}_400_best_validation"]
+    path = tmp_path / next(iter(models.values()))["path"]
+    path.write_bytes(b"corrupted")
+    with pytest.raises(ValueError, match="hash mismatch"):
+        resolve(manifest, tmp_path)
+
+
+def test_quarantine_and_development_are_excluded():
+    data = (np.array([0, 0]), np.array([], dtype=np.uint16), np.array([4]), np.array([0]))
+    for partition in ("train", "validation", "quarantine"):
+        with pytest.raises(ValueError, match="independent partition"):
+            HeldOutRows(*data, partition=partition)
+
+
+def test_prediction_batches_include_tail_and_reject_reorder():
+    ids, labels = np.array([9, 4, 6]), np.array([0, 1, 0])
+    rows = HeldOutRows(np.array([0, 0, 0, 0]), np.array([], dtype=np.uint16), ids, labels)
+    batches = BatchLoader(rows, 2, seed=42)
+    runner = lambda x: np.full((len(x), 1), 0.5)  # noqa: E731
+    assert checked_predictions(batches, runner, ids, labels).tolist() == [0.5] * 3
+    with pytest.raises(ValueError, match="misaligned"):
+        checked_predictions(batches, runner, ids[::-1], labels)
+    with pytest.raises(ValueError, match="Invalid probability"):
+        checked_predictions(batches, lambda x: np.ones((len(x) + 1, 1)), ids, labels)
+    with pytest.raises(ValueError, match="Invalid probability"):
+        checked_predictions(batches, lambda x: np.full((len(x), 1), np.nan), ids, labels)
+    data = {
+        "ids": ids,
+        "labels": labels,
+        "scores": np.full(3, 0.5),
+        "density": np.zeros(3),
+        "overlap": np.zeros(3),
+    }
+    with pytest.raises(ValueError, match="Labels differ"):
+        verify_prediction(data, ids, 1 - labels)
+
+
+def test_anomaly_mapping_threshold_and_exact_metrics():
+    labels = np.array([0, 0, 1, 1])
+    scores = np.array([0.1, 0.9, 0.5, 0.8])
+    assert decisions(scores).tolist() == [False, True, False, True]
+    metrics, curves = score_metrics(labels, scores)
+    assert [metrics[k] for k in ("tn", "fp", "fn", "tp")] == [1, 1, 1, 1]
+    assert metrics["accuracy"] == metrics["f1"] == metrics["roc_auc"] == 0.5
+    assert metrics["average_precision"] == pytest.approx((0.5 + 2 / 3) / 2)
+    assert curves["recall"][0] == 0 and curves["recall"][-1] == 1
+    assert paired(labels, scores, scores)["disagreement"] == 0
+    assert score_metrics(labels, np.zeros(4))[0]["precision"] is None
+
+
+def test_equal_scores_are_one_rank_group_and_order_independent():
+    for labels in ([0, 1], [1, 0]):
+        m, _ = score_metrics(labels, [0.5, 0.5])
+        assert (m["roc_auc"], m["average_precision"], m["pr_auc"]) == (0.5, 0.5, 0.75)
+
+
+def test_inference_state_guard():
+    ids, labels = np.array([3]), np.array([1])
+    rows = HeldOutRows(np.array([0, 0]), np.array([], dtype=np.uint16), ids, labels)
+    batches = BatchLoader(rows, 1, seed=42)
+    weights = np.array([1.0], dtype=np.float32)
+
+    class Model:
+        def get_weights(self):
+            return [weights]
+
+    def mutates(x):
+        weights[0] += 1
+        return np.full((len(x), 1), 0.6)
+
+    scores, digest = predict_read_only(
+        Model(), batches, lambda x: np.full((len(x), 1), 0.6), ids, labels
+    )
+    assert scores.tolist() == [0.6] and len(digest) == 64
+    with pytest.raises(ValueError, match="Model state changed"):
+        predict_read_only(Model(), batches, mutates, ids, labels)

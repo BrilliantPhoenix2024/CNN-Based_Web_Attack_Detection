@@ -18,3 +18,5 @@ Each phase ends at an explicit approval gate. Present tests, status, intended st
 | 09 Inference | Load saved preprocessing and model from CLI and local Streamlit app. Verify actual local predictions end to end. |
 | 10 Reproducibility | Pass test, coverage, lint and dependency checks. Verify checksums, clean install, metrics and the end-to-end rerun procedure. |
 | 11 Examination deliverables | Verify report, presentation, bilingual notes, exam material, demo guide and verification report against actual outputs. Obtain approval before the release tag. |
+
+Phase 07 uses the [frozen independent evaluation procedure](REPRODUCTION_PROTOCOL.md#phase-07-independent-evaluation-procedure) and the approved Phase 06C checkpoint-selection manifest. The split and encoder selection remain fixed.
