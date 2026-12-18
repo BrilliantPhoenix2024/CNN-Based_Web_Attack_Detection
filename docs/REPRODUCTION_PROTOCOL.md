@@ -102,3 +102,11 @@ Run the Phase 08 stages from the repository root in order. The eligibility step 
 ~~~
 
 Use a clean ignored Phase 08 experiment directory for a new authorized run. Existing selection and prediction outputs seal the fit and inference stages. To reproduce aggregates from saved Phase 08 predictions and metrics, run the report and verification commands only. Keep the primary Phase 07 CNN scores and quarantine-only diagnostics separate. [Phase 08 report](PHASE_08_BASELINE_AND_ROBUSTNESS_REPORT.md)
+
+## Phase 09 local inference procedure
+
+Use the repository-root commands in the [demo user guide](DEMO_USER_GUIDE.md). The registry binds the two published evaluation manifests, selection, model bytes, and exact encoder fingerprints to the approved inventory. Canonical and historical selection hashes are accepted only for the named Phase 06C file. The eight CNN experiment roles resolve to six binaries. Track A epoch 102 and Track D epoch 17 each serve both best-validation roles.
+
+The CLI and Streamlit app accept bounded synthetic UTF-8 captures and use the original parser, tokenizer and encoder. Positive class 1 is Anomalous when its score is strictly above 0.5. Input records stay out of artifacts. Displayed evaluation metrics are read from frozen aggregates. Phase 09 does not regenerate independent predictions.
+
+Verify the published synthetic manifest with python -m scripts.verify_inference_demo --verify. To measure a new run without replacing the evidence, use python -m scripts.verify_inference_demo --measure artifacts/evaluation/local/phase09-repeat/demo_manifest.json. Runtime and resource measurements vary by process and host. The record per model identifies the example by ID and preserves full-precision predictions.

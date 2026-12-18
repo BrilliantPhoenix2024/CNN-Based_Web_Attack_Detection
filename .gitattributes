@@ -32,3 +32,5 @@
 /artifacts/evaluation/phase08/*.json text eol=lf
 /artifacts/evaluation/phase08/*.csv text eol=lf
 /artifacts/evaluation/phase08/evaluation_figures.pdf binary
+/artifacts/evaluation/phase09/demo_manifest.json text eol=lf
+/artifacts/evaluation/phase09/checksums.sha256 text eol=lf

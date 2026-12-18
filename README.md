@@ -41,3 +41,9 @@ Keep raw corpora and experiment artifacts in their ignored local directories. Th
 ## GPU pilot results
 
 Both five-epoch development pilots completed on a verified Colab Tesla T4. At epoch 5, Track A reached 67.80% validation accuracy and Track D reached 69.51%. The mean timed epochs were 35.87 and 36.18 seconds. The independent test remains outside training and checkpoint selection. See the [pilot audit and curves](docs/PHASE_06B_REPORT.md) and [GPU execution guide](docs/GPU_EXECUTION.md). Full trajectories require a separate approval.
+
+## Local academic inference demonstration
+
+Use the approved CNN and classical models to classify synthetic HTTP captures locally on a CPU. The CLI and Streamlit app share a frozen inference service. The [demo user guide](docs/DEMO_USER_GUIDE.md) covers artifact placement, commands and an academic presentation sequence. The [Phase 09 report](docs/PHASE_09_INFERENCE_DEMO_REPORT.md) records real bounded CPU measurements and the evidence gate.
+
+Research prototype for academic demonstration. Not validated for operational security use.

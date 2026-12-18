@@ -1,0 +1,710 @@
+{
+  "models": {
+    "A-200": {
+      "family": "cnn",
+      "encoder": "A",
+      "epoch": 200,
+      "artifact": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-200.keras",
+      "sha256": "22431988b081e84170a6f67ecaecdccca0b2db8fe513b95af3b49a9605de9bd7",
+      "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+      "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+      "parameters": null,
+      "roles": [
+        "A_200_fixed_epoch"
+      ]
+    },
+    "A-102": {
+      "family": "cnn",
+      "encoder": "A",
+      "epoch": 102,
+      "artifact": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-102.keras",
+      "sha256": "1f64a2304ee8fcdc3ed73aeeedafc2e6189023c7c73e9a92e601ad000049e794",
+      "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+      "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+      "parameters": null,
+      "roles": [
+        "A_200_best_validation",
+        "A_400_best_validation"
+      ]
+    },
+    "A-400": {
+      "family": "cnn",
+      "encoder": "A",
+      "epoch": 400,
+      "artifact": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-400.keras",
+      "sha256": "15244d89583577949ef4e1e636b1358bc07cb2ef8e95b8087a88d4c58d53d7f3",
+      "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+      "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+      "parameters": null,
+      "roles": [
+        "A_400_fixed_epoch"
+      ]
+    },
+    "A_logistic": {
+      "family": "logistic",
+      "encoder": "A",
+      "epoch": null,
+      "artifact": "artifacts/evaluation/local/phase08/A_logistic.joblib",
+      "sha256": "19617fe1e3f2df665b28d6a03cc5acd4551a381c3b9f2ccfad6c62ea4bd74a2c",
+      "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+      "metrics": "artifacts/evaluation/phase08/baseline_metrics.json",
+      "parameters": {
+        "C": 10.0
+      },
+      "roles": []
+    },
+    "A_forest": {
+      "family": "forest",
+      "encoder": "A",
+      "epoch": null,
+      "artifact": "artifacts/evaluation/local/phase08/A_forest.joblib",
+      "sha256": "b84d443ea5cee1b9c2755bd0ab643e527a0c7a1b631d81556e939adf5a42e09e",
+      "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+      "metrics": "artifacts/evaluation/phase08/baseline_metrics.json",
+      "parameters": {
+        "n_estimators": 40,
+        "max_depth": 8,
+        "min_samples_leaf": 8
+      },
+      "roles": []
+    },
+    "D-200": {
+      "family": "cnn",
+      "encoder": "D",
+      "epoch": 200,
+      "artifact": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-200.keras",
+      "sha256": "16d209ab93d6f65ecd98eb964498f336c6e14d1b916a5ab6a9c2cd1e6abddb42",
+      "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+      "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+      "parameters": null,
+      "roles": [
+        "D_200_fixed_epoch"
+      ]
+    },
+    "D-17": {
+      "family": "cnn",
+      "encoder": "D",
+      "epoch": 17,
+      "artifact": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-017.keras",
+      "sha256": "f3c7daaeb584838a46c96e925cd7a22467e174dd11007509854238ecc7ed8f45",
+      "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+      "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+      "parameters": null,
+      "roles": [
+        "D_200_best_validation",
+        "D_400_best_validation"
+      ]
+    },
+    "D-400": {
+      "family": "cnn",
+      "encoder": "D",
+      "epoch": 400,
+      "artifact": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-400.keras",
+      "sha256": "18e924bfdc03a64fe750881ce03dba76a4878cd841cfd9fb3575c47bbd509548",
+      "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+      "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+      "parameters": null,
+      "roles": [
+        "D_400_fixed_epoch"
+      ]
+    },
+    "D_logistic": {
+      "family": "logistic",
+      "encoder": "D",
+      "epoch": null,
+      "artifact": "artifacts/evaluation/local/phase08/D_logistic.joblib",
+      "sha256": "ff7026874fffa22c6ea045394a9c6e047358e5e3905a96540e4d43be2aa01171",
+      "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+      "metrics": "artifacts/evaluation/phase08/baseline_metrics.json",
+      "parameters": {
+        "C": 10.0
+      },
+      "roles": []
+    },
+    "D_forest": {
+      "family": "forest",
+      "encoder": "D",
+      "epoch": null,
+      "artifact": "artifacts/evaluation/local/phase08/D_forest.joblib",
+      "sha256": "cb2d373d58b835598a683f8022cad4a338bfd001c7e1c00a3d986b650110bce5",
+      "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+      "metrics": "artifacts/evaluation/phase08/baseline_metrics.json",
+      "parameters": {
+        "n_estimators": 40,
+        "max_depth": 8,
+        "min_samples_leaf": 8
+      },
+      "roles": []
+    }
+  },
+  "role_aliases": {
+    "A_200_fixed_epoch": "A-200",
+    "A_200_best_validation": "A-102",
+    "A_400_fixed_epoch": "A-400",
+    "A_400_best_validation": "A-102",
+    "D_200_fixed_epoch": "D-200",
+    "D_200_best_validation": "D-17",
+    "D_400_fixed_epoch": "D-400",
+    "D_400_best_validation": "D-17"
+  },
+  "evaluations": {
+    "artifacts/evaluation/phase07": "98bef1c08c70e1188c0d198a1b52b5f483b17784a573404b0237371a85e9d67e",
+    "artifacts/evaluation/phase08": "8a3a1f176b99c7742825fcbfe22f81ed622f1debfa46fda2e64e45cee853553d"
+  },
+  "configuration": {
+    "device": "CPU",
+    "threshold": 0.5,
+    "rule": "score > 0.5",
+    "labels": {
+      "0": "Normal",
+      "1": "Anomalous"
+    },
+    "maximum_input_bytes": 65536,
+    "default": "A-102",
+    "model_cache_capacity": 1
+  },
+  "synthetic_examples": {
+    "browse": "8be608fd08c42a37dfdb81c1d81d53d239c6484ddd96d1667749a515ffa8e78b",
+    "head": "1dba084726d317a1f2e7512b91ec34548be6454b0fcf7596c42d46cff37a1972",
+    "form": "9864edb2c3c283d48e4e7d4810c2b9567ded960e1a1e1943b9e05102d44ea314",
+    "unseen": "1db7cc9ce89e63e9410d24299c1dcda253fe5b7ed75bf00ecfdf89c06fcc9071",
+    "empty": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "malformed": "24e92b9704bfa3b24af8b68f6e041c9ae191a2e9ab348148a1865dd3d2206fd1"
+  },
+  "environment": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "python": "3.12.16",
+    "packages": {
+      "tensorflow": "2.19.1",
+      "keras": "3.10.0",
+      "numpy": "2.1.3",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "streamlit": "1.45.1"
+    }
+  },
+  "resources": {
+    "host_memory_bytes": 8464355328,
+    "available_ram_bytes": 1135452160,
+    "cpu": {
+      "manufacturer": "GenuineIntel",
+      "model": "Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz",
+      "physical_cores": 4
+    },
+    "logical_cpu_count": 8,
+    "tensorflow_visible_gpus": 0
+  },
+  "results": {
+    "A-200": {
+      "example": "browse",
+      "first": {
+        "model": "A-200",
+        "model_sha256": "22431988b081e84170a6f67ecaecdccca0b2db8fe513b95af3b49a9605de9bd7",
+        "predicted_class": "Anomalous",
+        "anomaly_score": 1.0,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "A",
+          "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+          "token_count": 7,
+          "dimensions": [
+            200,
+            170,
+            1
+          ],
+          "active_cells": 4,
+          "density": 0.00011764705882352942,
+          "oov_occurrences": 4,
+          "oov_position": 0
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 1078.4965008497238,
+          "preprocessing": 0.46460051089525223,
+          "inference": 127.48620007187128
+        }
+      },
+      "warm_inference_ms": 24.31569993495941,
+      "process_memory_before_bytes": {
+        "rss_bytes": 396677120,
+        "peak_rss_bytes": 396681216
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 569991168,
+        "peak_rss_bytes": 632131584
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    },
+    "A-102": {
+      "example": "browse",
+      "first": {
+        "model": "A-102",
+        "model_sha256": "1f64a2304ee8fcdc3ed73aeeedafc2e6189023c7c73e9a92e601ad000049e794",
+        "predicted_class": "Anomalous",
+        "anomaly_score": 1.0,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "A",
+          "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+          "token_count": 7,
+          "dimensions": [
+            200,
+            170,
+            1
+          ],
+          "active_cells": 4,
+          "density": 0.00011764705882352942,
+          "oov_occurrences": 4,
+          "oov_position": 0
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 1870.3177999705076,
+          "preprocessing": 0.2806996926665306,
+          "inference": 17.73509941995144
+        }
+      },
+      "warm_inference_ms": 20.22750023752451,
+      "process_memory_before_bytes": {
+        "rss_bytes": 570408960,
+        "peak_rss_bytes": 639238144
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 576827392,
+        "peak_rss_bytes": 645644288
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    },
+    "A-400": {
+      "example": "browse",
+      "first": {
+        "model": "A-400",
+        "model_sha256": "15244d89583577949ef4e1e636b1358bc07cb2ef8e95b8087a88d4c58d53d7f3",
+        "predicted_class": "Anomalous",
+        "anomaly_score": 1.0,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "A",
+          "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+          "token_count": 7,
+          "dimensions": [
+            200,
+            170,
+            1
+          ],
+          "active_cells": 4,
+          "density": 0.00011764705882352942,
+          "oov_occurrences": 4,
+          "oov_position": 0
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 2234.0751998126507,
+          "preprocessing": 0.20040012896060944,
+          "inference": 20.671600475907326
+        }
+      },
+      "warm_inference_ms": 18.034799955785275,
+      "process_memory_before_bytes": {
+        "rss_bytes": 576827392,
+        "peak_rss_bytes": 645652480
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 576897024,
+        "peak_rss_bytes": 645722112
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    },
+    "A_logistic": {
+      "example": "form",
+      "first": {
+        "model": "A_logistic",
+        "model_sha256": "19617fe1e3f2df665b28d6a03cc5acd4551a381c3b9f2ccfad6c62ea4bd74a2c",
+        "predicted_class": "Anomalous",
+        "anomaly_score": 0.9999990989364037,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "A",
+          "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+          "token_count": 10,
+          "dimensions": [
+            34000
+          ],
+          "active_cells": 3,
+          "density": 8.823529411764706e-05,
+          "oov_occurrences": 8,
+          "oov_position": 0
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 3783.428099937737,
+          "preprocessing": 0.5558999255299568,
+          "inference": 0.5516000092029572
+        }
+      },
+      "warm_inference_ms": 0.35769958049058914,
+      "process_memory_before_bytes": {
+        "rss_bytes": 576897024,
+        "peak_rss_bytes": 645722112
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 555233280,
+        "peak_rss_bytes": 645722112
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    },
+    "A_forest": {
+      "example": "form",
+      "first": {
+        "model": "A_forest",
+        "model_sha256": "b84d443ea5cee1b9c2755bd0ab643e527a0c7a1b631d81556e939adf5a42e09e",
+        "predicted_class": "Normal",
+        "anomaly_score": 0.45389342116844816,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "A",
+          "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+          "token_count": 10,
+          "dimensions": [
+            34000
+          ],
+          "active_cells": 3,
+          "density": 8.823529411764706e-05,
+          "oov_occurrences": 8,
+          "oov_position": 0
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 334.59020033478737,
+          "preprocessing": 0.34589972347021103,
+          "inference": 3.8612000644207
+        }
+      },
+      "warm_inference_ms": 3.391900099813938,
+      "process_memory_before_bytes": {
+        "rss_bytes": 555233280,
+        "peak_rss_bytes": 645722112
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 559796224,
+        "peak_rss_bytes": 645722112
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    },
+    "D-200": {
+      "example": "browse",
+      "first": {
+        "model": "D-200",
+        "model_sha256": "16d209ab93d6f65ecd98eb964498f336c6e14d1b916a5ab6a9c2cd1e6abddb42",
+        "predicted_class": "Anomalous",
+        "anomaly_score": 1.0,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "D",
+          "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+          "token_count": 7,
+          "dimensions": [
+            200,
+            170,
+            1
+          ],
+          "active_cells": 7,
+          "density": 0.00020588235294117648,
+          "hashing": {
+            "algorithm": "blake2b_64_keyed",
+            "seed": 42,
+            "buckets": 34000
+          }
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 3011.8496008217335,
+          "preprocessing": 0.23719947785139084,
+          "inference": 17.938300035893917
+        }
+      },
+      "warm_inference_ms": 16.9751001521945,
+      "process_memory_before_bytes": {
+        "rss_bytes": 559796224,
+        "peak_rss_bytes": 645722112
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 594329600,
+        "peak_rss_bytes": 663142400
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    },
+    "D-17": {
+      "example": "browse",
+      "first": {
+        "model": "D-17",
+        "model_sha256": "f3c7daaeb584838a46c96e925cd7a22467e174dd11007509854238ecc7ed8f45",
+        "predicted_class": "Anomalous",
+        "anomaly_score": 0.9999997019767761,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "D",
+          "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+          "token_count": 7,
+          "dimensions": [
+            200,
+            170,
+            1
+          ],
+          "active_cells": 7,
+          "density": 0.00020588235294117648,
+          "hashing": {
+            "algorithm": "blake2b_64_keyed",
+            "seed": 42,
+            "buckets": 34000
+          }
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 5021.530100144446,
+          "preprocessing": 0.20140036940574646,
+          "inference": 19.73249949514866
+        }
+      },
+      "warm_inference_ms": 19.786099903285503,
+      "process_memory_before_bytes": {
+        "rss_bytes": 593281024,
+        "peak_rss_bytes": 663142400
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 627703808,
+        "peak_rss_bytes": 696528896
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    },
+    "D-400": {
+      "example": "browse",
+      "first": {
+        "model": "D-400",
+        "model_sha256": "18e924bfdc03a64fe750881ce03dba76a4878cd841cfd9fb3575c47bbd509548",
+        "predicted_class": "Anomalous",
+        "anomaly_score": 1.0,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "D",
+          "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+          "token_count": 7,
+          "dimensions": [
+            200,
+            170,
+            1
+          ],
+          "active_cells": 7,
+          "density": 0.00020588235294117648,
+          "hashing": {
+            "algorithm": "blake2b_64_keyed",
+            "seed": 42,
+            "buckets": 34000
+          }
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 2196.9721000641584,
+          "preprocessing": 0.19620079547166824,
+          "inference": 22.745000198483467
+        }
+      },
+      "warm_inference_ms": 20.6686994060874,
+      "process_memory_before_bytes": {
+        "rss_bytes": 627703808,
+        "peak_rss_bytes": 696528896
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 593293312,
+        "peak_rss_bytes": 696528896
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    },
+    "D_logistic": {
+      "example": "form",
+      "first": {
+        "model": "D_logistic",
+        "model_sha256": "ff7026874fffa22c6ea045394a9c6e047358e5e3905a96540e4d43be2aa01171",
+        "predicted_class": "Anomalous",
+        "anomaly_score": 0.9999989872899822,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "D",
+          "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+          "token_count": 10,
+          "dimensions": [
+            34000
+          ],
+          "active_cells": 10,
+          "density": 0.0002941176470588235,
+          "hashing": {
+            "algorithm": "blake2b_64_keyed",
+            "seed": 42,
+            "buckets": 34000
+          }
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 1296.8414993956685,
+          "preprocessing": 0.4016999155282974,
+          "inference": 0.5599996075034142
+        }
+      },
+      "warm_inference_ms": 0.4019998013973236,
+      "process_memory_before_bytes": {
+        "rss_bytes": 581259264,
+        "peak_rss_bytes": 696528896
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 581271552,
+        "peak_rss_bytes": 696528896
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    },
+    "D_forest": {
+      "example": "form",
+      "first": {
+        "model": "D_forest",
+        "model_sha256": "cb2d373d58b835598a683f8022cad4a338bfd001c7e1c00a3d986b650110bce5",
+        "predicted_class": "Normal",
+        "anomaly_score": 0.44499141902806494,
+        "threshold": 0.5,
+        "features": {
+          "encoder": "D",
+          "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+          "token_count": 10,
+          "dimensions": [
+            34000
+          ],
+          "active_cells": 10,
+          "density": 0.0002941176470588235,
+          "hashing": {
+            "algorithm": "blake2b_64_keyed",
+            "seed": 42,
+            "buckets": 34000
+          }
+        },
+        "milliseconds": {
+          "model_and_encoder_load": 491.6149005293846,
+          "preprocessing": 0.2628006041049957,
+          "inference": 3.5662995651364326
+        }
+      },
+      "warm_inference_ms": 4.159599542617798,
+      "process_memory_before_bytes": {
+        "rss_bytes": 581271552,
+        "peak_rss_bytes": 696528896
+      },
+      "process_memory_after_bytes": {
+        "rss_bytes": 581271552,
+        "peak_rss_bytes": 696528896
+      },
+      "cold_and_warm_predictions_preserved_model_state": true
+    }
+  },
+  "extra_examples": {
+    "browse": {
+      "model": "D_forest",
+      "model_sha256": "cb2d373d58b835598a683f8022cad4a338bfd001c7e1c00a3d986b650110bce5",
+      "predicted_class": "Normal",
+      "anomaly_score": 0.4230895746000417,
+      "threshold": 0.5,
+      "features": {
+        "encoder": "D",
+        "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+        "token_count": 7,
+        "dimensions": [
+          34000
+        ],
+        "active_cells": 7,
+        "density": 0.00020588235294117648,
+        "hashing": {
+          "algorithm": "blake2b_64_keyed",
+          "seed": 42,
+          "buckets": 34000
+        }
+      },
+      "milliseconds": {
+        "model_and_encoder_load": 0.0010998919606208801,
+        "preprocessing": 0.23720040917396545,
+        "inference": 3.7008998915553093
+      }
+    },
+    "head": {
+      "model": "D_forest",
+      "model_sha256": "cb2d373d58b835598a683f8022cad4a338bfd001c7e1c00a3d986b650110bce5",
+      "predicted_class": "Normal",
+      "anomaly_score": 0.4230895746000417,
+      "threshold": 0.5,
+      "features": {
+        "encoder": "D",
+        "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+        "token_count": 2,
+        "dimensions": [
+          34000
+        ],
+        "active_cells": 2,
+        "density": 5.882352941176471e-05,
+        "hashing": {
+          "algorithm": "blake2b_64_keyed",
+          "seed": 42,
+          "buckets": 34000
+        }
+      },
+      "milliseconds": {
+        "model_and_encoder_load": 0.000800006091594696,
+        "preprocessing": 0.20989961922168732,
+        "inference": 3.570999950170517
+      }
+    },
+    "form": {
+      "model": "D_forest",
+      "model_sha256": "cb2d373d58b835598a683f8022cad4a338bfd001c7e1c00a3d986b650110bce5",
+      "predicted_class": "Normal",
+      "anomaly_score": 0.44499141902806494,
+      "threshold": 0.5,
+      "features": {
+        "encoder": "D",
+        "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+        "token_count": 10,
+        "dimensions": [
+          34000
+        ],
+        "active_cells": 10,
+        "density": 0.0002941176470588235,
+        "hashing": {
+          "algorithm": "blake2b_64_keyed",
+          "seed": 42,
+          "buckets": 34000
+        }
+      },
+      "milliseconds": {
+        "model_and_encoder_load": 0.0005997717380523682,
+        "preprocessing": 0.21969899535179138,
+        "inference": 3.058900125324726
+      }
+    },
+    "unseen": {
+      "model": "D_forest",
+      "model_sha256": "cb2d373d58b835598a683f8022cad4a338bfd001c7e1c00a3d986b650110bce5",
+      "predicted_class": "Normal",
+      "anomaly_score": 0.4284075098077225,
+      "threshold": 0.5,
+      "features": {
+        "encoder": "D",
+        "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+        "token_count": 13,
+        "dimensions": [
+          34000
+        ],
+        "active_cells": 12,
+        "density": 0.00035294117647058826,
+        "hashing": {
+          "algorithm": "blake2b_64_keyed",
+          "seed": 42,
+          "buckets": 34000
+        }
+      },
+      "milliseconds": {
+        "model_and_encoder_load": 0.000500120222568512,
+        "preprocessing": 0.18249917775392532,
+        "inference": 2.919599413871765
+      }
+    }
+  },
+  "invalid_examples": {
+    "empty": "Enter an HTTP request",
+    "malformed": "Use an HTTP/1.0 or HTTP/1.1 request line and a blank line after headers"
+  }
+}
