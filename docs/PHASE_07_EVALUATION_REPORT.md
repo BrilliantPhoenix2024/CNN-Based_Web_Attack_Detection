@@ -103,3 +103,25 @@ Phase 07 technical evaluation passed. The results describe weak generalization o
 Proposed message — Evaluate frozen CNN checkpoints on the independent test split
 
 The proposed paths are .gitignore, this report, docs/PROJECT_ROADMAP.md, docs/REPRODUCTION_PROTOCOL.md, scripts/evaluate_phase07.py, scripts/report_phase07.py, tests/test_phase07_evaluation.py, and the five aggregate artifacts linked above. The index remains empty. Phase 08 awaits separate approval.
+
+## Phase 07B checksum portability
+
+The original Windows serializer emitted CRLF. Git stored LF in the Phase 07 metrics and error-analysis JSON blobs, while the manifest recorded SHA-256 over the CRLF bytes. Comparing the approved files and Git blobs established that line endings were the only content difference. Parsed JSON and full-precision values were identical.
+
+| Artifact | Original local SHA-256 | Canonical SHA-256 |
+|---|---|---|
+| evaluation_metrics.json | 0c936c91b712c989c0e9eb71832599b3d1a602d365fa42389defd6f678085abe | c33f49550e2c72f42b78b6611873c971cae08ff235c7c5c0436df497e94af4a7 |
+| error_analysis.json | 9647ed3fedff2d18e4147be74cd2541dd2d022524c372f49f61214ad17118ce4 | f79d04133c04103caa8e1ea4f2e2dca7d6b3019e7144f72aeb0dd4d038dbabcd |
+| evaluation_manifest.json | 182e348d1771f8caaee18def36dcf055272bbc8d086b939f64f90405cd4b7ba1 | 98bef1c08c70e1188c0d198a1b52b5f483b17784a573404b0237371a85e9d67e |
+
+The shared Phase 07 writer now serializes JSON with its existing field order and numeric representation, explicit UTF-8 bytes, LF separators and one trailing LF. The report hashes the exact files after writing them. The scoped Git rules enforce LF for the Phase 07 JSON and CSV and mark the figure PDF binary. Regeneration from frozen predictions preserved the CSV and PDF bytes and updated only the two JSON checksum entries in the manifest. The two data JSON files already match their original Git blobs in canonical form.
+
+Run the strict published-aggregate check in a checkout:
+
+~~~powershell
+.venv/Scripts/python -m scripts.report_phase07 --verify-aggregates
+~~~
+
+This command checks the exact artifact inventory and raw-file digests. Both isolated Git checkout configurations (core.autocrlf=true and core.autocrlf=input) yielded identical bytes on Windows. The second configuration simulates the checkout line-ending policy, and Linux execution was outside this verification.
+
+The four Phase 06C segment audit JSON files and final checkpoint selection JSON also differ between the preserved Windows copies and committed blobs only by CRLF versus LF. In particular, the Phase 07 provenance field records the preserved Windows selection-manifest hash. Those earlier artifacts and checks remain outside this correction. The strict public aggregate verification command needs only the canonical Phase 07 files.

@@ -21,3 +21,6 @@
 /artifacts/benchmarks/*.json text eol=lf
 /artifacts/benchmarks/*.csv text eol=lf
 /artifacts/benchmarks/checksums.sha256 text eol=lf
+/artifacts/evaluation/phase07/*.json text eol=lf
+/artifacts/evaluation/phase07/evaluation_metrics.csv text eol=lf
+/artifacts/evaluation/phase07/evaluation_figures.pdf binary

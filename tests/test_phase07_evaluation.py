@@ -11,8 +11,16 @@ from scripts.evaluate_phase07 import (
     checked_predictions,
     predict_read_only,
     resolve,
+    write,
 )
-from scripts.report_phase07 import decisions, paired, score_metrics, verify_prediction
+from scripts.report_phase07 import (
+    AGGREGATES,
+    decisions,
+    paired,
+    score_metrics,
+    verify_aggregates,
+    verify_prediction,
+)
 from src.data.loader import file_sha256
 from src.training.batch_loader import BatchLoader
 
@@ -112,3 +120,34 @@ def test_inference_state_guard():
     assert scores.tolist() == [0.6] and len(digest) == 64
     with pytest.raises(ValueError, match="Model state changed"):
         predict_read_only(Model(), batches, mutates, ids, labels)
+
+
+def test_phase07_json_uses_canonical_utf8_and_preserves_precision(tmp_path):
+    payload = {"label": "anomalous – café", "score": 0.12345678901234566}
+    first = tmp_path / "first.json"
+    second = tmp_path / "second.json"
+    write(first, payload)
+    write(second, payload)
+    expected = b'{\n  "label": "anomalous \\u2013 caf\\u00e9",\n  "score": 0.12345678901234566\n}\n'
+    assert first.read_bytes() == second.read_bytes() == expected
+    assert json.loads(expected.decode("utf-8")) == payload
+
+
+def test_phase07_manifest_checks_exact_bytes_and_complete_inventory(tmp_path):
+    path = tmp_path / "evaluation_metrics.json"
+    write(path, {"accuracy": 0.12345678901234566})
+    for name in set(AGGREGATES) - {path.name}:
+        (tmp_path / name).write_bytes(b"fixture")
+    hashes = {name: file_sha256(tmp_path / name) for name in AGGREGATES}
+    manifest = tmp_path / "evaluation_manifest.json"
+    write(manifest, {"aggregate_sha256": hashes})
+    verify_aggregates(tmp_path)
+    canonical = path.read_bytes()
+    path.write_bytes(canonical.replace(b"\n", b"\r\n"))
+    with pytest.raises(ValueError, match="Aggregate SHA-256 differs"):
+        verify_aggregates(tmp_path)
+    path.write_bytes(canonical)
+    hashes.pop("error_analysis.json")
+    write(manifest, {"aggregate_sha256": hashes})
+    with pytest.raises(ValueError, match="Unexpected aggregate checksum inventory"):
+        verify_aggregates(tmp_path)

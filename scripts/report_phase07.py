@@ -22,6 +22,21 @@ from scripts.evaluate_phase07 import (
 from src.data.loader import file_sha256
 
 PUBLIC = Path("artifacts/evaluation/phase07")
+AGGREGATES = (
+    "evaluation_metrics.csv",
+    "evaluation_metrics.json",
+    "error_analysis.json",
+    "evaluation_figures.pdf",
+)
+
+
+def verify_aggregates(directory):
+    expected = read(directory / "evaluation_manifest.json")["aggregate_sha256"]
+    require(set(expected) == set(AGGREGATES), "Unexpected aggregate checksum inventory")
+    for name in AGGREGATES:
+        require(
+            file_sha256(directory / name) == expected[name], f"Aggregate SHA-256 differs: {name}"
+        )
 
 
 def divide(a, b):
@@ -256,16 +271,9 @@ def analyze(local, public):
         "log_loss_clip": 1e-7,
         "uncertainty": "paired descriptive comparisons",
     }
-    meta["aggregate_sha256"] = {
-        name: file_sha256(public / name)
-        for name in (
-            "evaluation_metrics.csv",
-            "evaluation_metrics.json",
-            "error_analysis.json",
-            "evaluation_figures.pdf",
-        )
-    }
+    meta["aggregate_sha256"] = {name: file_sha256(public / name) for name in AGGREGATES}
     write(public / "evaluation_manifest.json", meta)
+    verify_aggregates(public)
     return results
 
 
@@ -417,5 +425,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--local", type=Path, default=OUTPUT)
     parser.add_argument("--public", type=Path, default=PUBLIC)
+    parser.add_argument("--verify-aggregates", action="store_true")
     args = parser.parse_args()
-    analyze(args.local, args.public)
+    if args.verify_aggregates:
+        verify_aggregates(args.public)
+        print("All Phase 07 aggregate SHA-256 digests match.")
+    else:
+        analyze(args.local, args.public)
