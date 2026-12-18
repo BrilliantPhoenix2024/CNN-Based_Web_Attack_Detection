@@ -64,3 +64,21 @@ $local = "artifacts/evaluation/local/phase07-fresh"
 ~~~
 
 The pipeline consumes the already-frozen sparse A and D matrices in the original split-manifest order and checks their Phase 04 seals. Requests in quarantine stay excluded. The six checkpoint forward passes use inference mode, no compiled optimizer, unchanged weight fingerprints, and batches of at most 32. The eight roles preserve aliases. The class rule is anomalous (1) only when score is strictly above 0.5, matching Keras BinaryAccuracy. Prediction archives and their execution metadata stay local, and the published evidence contains aggregate metrics, provenance, and hashes. The report command separately checks archive hashes, membership, score validity, alignment and class support and can regenerate the aggregate figures without new inference.
+
+## Phase 07C historical audit checksums
+
+The five published Phase 06C Git blobs already contain the approved LF bytes. The preserved Windows worktree copies contain CRLF. Each pair matched byte for byte after accounting for the newline encoding, with identical JSON fields and full-precision values. The shared audit writer now emits UTF-8 bytes with LF separators and a single final LF. Git attributes pin these five paths to LF. Regenerate audit metadata into an ignored directory to preserve the original evidence.
+
+| Artifact in artifacts/models/phase06c | Historical Windows SHA-256 | Canonical LF SHA-256 |
+|---|---|---|
+| segment_100_audit.json | 25d2002dd6e22ec06e226b7a9b54f8c7d68b5ebb63c02fe861f6c99ed0e9499d | 1062277e263f867f21eaa45b10265e41667c13cdcc87eacd6ce561013d1b3693 |
+| segment_200_audit.json | c66fc86146acf599d2ba229e75b64a109ed05ed6e17305e0274b267185fa5bc3 | 0a7531ae388e249810685e47ecdeaa2ec520734bfb6cb4db3cec7076704ae529 |
+| segment_300_audit.json | 99cf9d538310640d59eebcbd627327cf93b0b6751fe59372367bd57e92deda13 | aeee1af6d97fbea199caf28fd79360bd77eae2555408adbfca6866046f5d886b |
+| segment_400_audit.json | 72cafebe22af025d2571fd34ada4b3136126a5ca0712a941356754a117c0e7f5 | a077117a173973955dddfd5c5cc3b6809d6e796b03ebab5233183e4d83d4fbaf |
+| final_checkpoint_selection.json | 56f44eb4c87f32d8dc920f6f7f089f22e456b72bc208e5eafd9cf4ad6fce682e | f158ba79bdb5b48de1d157fa0e930a6dca2340f14caf81ad6f0e7fce1213923a |
+
+Phase 06C audit generation reproduces the approved field layouts for older endpoints and emits canonical bytes. Phase 07 preflight checks the final audit and selection files against the pinned canonical identities and compares the reproduction cache against those exact bytes or the proven historical encoding for the named file. The verifier hashes the canonical file first and checks that synthesizing the exact historical newline representation yields the corresponding pinned legacy digest. Arbitrary differing JSON, even when parsed values match, fails verification.
+
+The immutable inference manifest and the published evaluation manifest retain the historical selection_manifest_sha256. The report generator validates that reference against the established pair for final_checkpoint_selection.json and verifies the canonical final audit before reading validation metrics. Frozen prediction archives contain aligned data arrays. Their hashes and individual checkpoint hashes remain separate fields in the execution and evaluation manifests. The prior segment reports and published checksum lists remain unchanged.
+
+Use a fresh checkout with the Phase 07C attributes for canonical verification. The existing Windows worktree copies were preserved. To reproduce metadata from verified snapshots, use the existing segment audit command with the desired endpoint and an ignored output path. Phase 07 report regeneration can then use the immutable predictions via the existing report command. The new tests check repeated serialization, exact approved bytes, both named identities, and rejection of tampered files and mapping entries. Windows-based isolated Git checkouts covered core.autocrlf=true, input and false. Actual Linux execution for this correction remains unverified.

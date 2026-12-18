@@ -17,6 +17,7 @@ from src.features.dataset_pipeline import PREPROCESSING
 from src.features.equivalence import read_sparse
 from src.features.oov_protocol import FEATURE_ROOT, SPLIT_SHA256
 from src.features.vocabulary import POSITIONS, SHAPE
+from src.training.audit_artifacts import verify_audit_reproduction, write_audit_json
 from src.training.batch_loader import BatchLoader
 from src.training.portable_data import MODEL_SHA256, load_partition, verify_development
 
@@ -45,8 +46,7 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
-def write(path, data):
-    path.write_bytes((json.dumps(data, indent=2, allow_nan=False) + "\n").encode("utf-8"))
+write = write_audit_json
 
 
 def resolve(selection, root=ROOT):
@@ -100,11 +100,7 @@ def preflight():
         "Frozen partition audit differs",
     )
     for filename in ("segment_400_audit.json", SELECTION.name):
-        require(
-            file_sha256(PREFLIGHT / filename)
-            == file_sha256(ROOT / "artifacts/models/phase06c" / filename),
-            "Final Phase 06C reproduction differs",
-        )
+        verify_audit_reproduction(SELECTION.with_name(filename), PREFLIGHT / filename)
     split = read(SPLIT)
     validation = read(ROOT / "artifacts/data/validation_report.json")
     require(

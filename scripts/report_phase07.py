@@ -20,6 +20,7 @@ from scripts.evaluate_phase07 import (
     write,
 )
 from src.data.loader import file_sha256
+from src.training.audit_artifacts import audit_representations, verify_selection_reference
 
 PUBLIC = Path("artifacts/evaluation/phase07")
 AGGREGATES = (
@@ -185,11 +186,13 @@ def verify_prediction(data, expected_ids, expected_labels):
 def analyze(local, public):
     meta = read(local / "inference_manifest.json")
     selection = read(SELECTION)
-    audit = read(SELECTION.with_name("segment_400_audit.json"))
+    verify_selection_reference(SELECTION, meta["selection_manifest_sha256"])
+    audit_path = SELECTION.with_name("segment_400_audit.json")
+    audit_representations(audit_path)
+    audit = read(audit_path)
     require(
         meta["partition"] == "test"
         and meta["partition_counts"] == COUNTS
-        and meta["selection_manifest_sha256"] == file_sha256(SELECTION)
         and meta["split_sha256"] == file_sha256(SPLIT)
         and meta["threshold"] == THRESHOLD,
         "Evaluation manifest does not match the approval",

@@ -14,6 +14,7 @@ import numpy as np
 from scripts.audit_gpu_pilots import FIELDS, ROOT, require
 from src.data.loader import file_sha256
 from src.models.configuration import load_cnn_configuration
+from src.training.audit_artifacts import write_audit_json
 from src.training.portable_data import TRACKS, verify_development
 from src.training.run_store import RunStore, read_json
 from src.training.transfer import MANIFEST, verify_tree
@@ -340,10 +341,20 @@ def audit(snapshot, bundle, endpoint=100):
             "minimum_validation_loss": best_loss,
             "gap_points": 100 * (history[-1]["accuracy"] - history[-1]["val_accuracy"]),
             "recorded_seconds": duration,
-            "median_epoch_seconds": median(row["seconds"] for row in history),
-            "segment_recorded_seconds": sum(row["seconds"] for row in history[-100:]),
-            "remaining_projected_hours": (
-                mean(row["seconds"] for row in history[-100:]) * (400 - endpoint) / 3600
+            **(
+                {"median_epoch_seconds": median(row["seconds"] for row in history)}
+                if endpoint >= 300
+                else {}
+            ),
+            **(
+                {"remaining_300_hours": duration * 3 / 3600}
+                if endpoint == 100
+                else {
+                    "segment_recorded_seconds": sum(row["seconds"] for row in history[-100:]),
+                    "remaining_projected_hours": (
+                        mean(row["seconds"] for row in history[-100:]) * (400 - endpoint) / 3600
+                    ),
+                }
             ),
             "independent_pilot_epoch_5": pilot["final"],
             "full_trajectory_epoch_5": history[4],
@@ -552,12 +563,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
     evidence = audit(args.snapshot, args.bundle, args.epoch)
     args.output.mkdir(parents=True, exist_ok=True)
-    (args.output / f"segment_{args.epoch}_audit.json").write_text(
-        json.dumps(evidence, indent=2) + "\n", encoding="utf-8"
-    )
+    write_audit_json(args.output / f"segment_{args.epoch}_audit.json", evidence)
     render(evidence, args.output)
     if args.epoch == 400:
         selection = checkpoint_selection(evidence, args.snapshot)
-        (args.output / "final_checkpoint_selection.json").write_text(
-            json.dumps(selection, indent=2) + "\n", encoding="utf-8"
-        )
+        write_audit_json(args.output / "final_checkpoint_selection.json", selection)

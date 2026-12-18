@@ -22,6 +22,14 @@ from scripts.report_phase07 import (
     verify_prediction,
 )
 from src.data.loader import file_sha256
+from src.training.audit_artifacts import (
+    PHASE06C_SEALS,
+    SELECTION_NAME,
+    audit_representations,
+    verify_audit_reproduction,
+    verify_selection_reference,
+    write_audit_json,
+)
 from src.training.batch_loader import BatchLoader
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -151,3 +159,50 @@ def test_phase07_manifest_checks_exact_bytes_and_complete_inventory(tmp_path):
     write(manifest, {"aggregate_sha256": hashes})
     with pytest.raises(ValueError, match="Unexpected aggregate checksum inventory"):
         verify_aggregates(tmp_path)
+
+
+def test_phase06c_seals_and_deterministic_serialization(tmp_path):
+    base = ROOT / "artifacts/models/phase06c"
+    canonical_dir = tmp_path / "canonical"
+    canonical_dir.mkdir()
+    for filename, (canonical_sha, legacy_sha) in PHASE06C_SEALS.items():
+        original = (base / filename).read_bytes()
+        path = canonical_dir / filename
+        write_audit_json(path, json.loads(original))
+        canonical, legacy = audit_representations(path)
+        assert original in (canonical, legacy)
+        assert b"\r" not in canonical
+        assert canonical.endswith(b"\n") and not canonical.endswith(b"\n\n")
+        assert file_sha256(path) == canonical_sha
+        assert json.loads(legacy) == json.loads(canonical)
+        duplicate = tmp_path / filename
+        write_audit_json(duplicate, json.loads(canonical))
+        assert duplicate.read_bytes() == canonical
+        assert file_sha256(duplicate) == canonical_sha
+        duplicate.write_bytes(legacy)
+        assert file_sha256(duplicate) == legacy_sha
+        verify_audit_reproduction(path, duplicate)
+        with pytest.raises(ValueError, match="Unapproved canonical"):
+            audit_representations(duplicate)
+
+
+def test_frozen_selection_references_reject_tampering(tmp_path, monkeypatch):
+    original = ROOT / "artifacts/models/phase06c" / SELECTION_NAME
+    path = tmp_path / SELECTION_NAME
+    write_audit_json(path, json.loads(original.read_bytes()))
+    canonical_sha, historical_sha = PHASE06C_SEALS[SELECTION_NAME]
+    verify_selection_reference(path, canonical_sha)
+    verify_selection_reference(path, historical_sha)
+    with pytest.raises(ValueError, match="Unapproved inference"):
+        verify_selection_reference(path, "0" * 64)
+    altered = tmp_path / "altered"
+    altered.mkdir()
+    changed = altered / SELECTION_NAME
+    changed.write_bytes(path.read_bytes().replace(b"0.5", b"0.4", 1))
+    with pytest.raises(ValueError, match="Unapproved canonical"):
+        verify_selection_reference(changed, historical_sha)
+    with pytest.raises(ValueError, match="reproduction differs"):
+        verify_audit_reproduction(path, changed)
+    monkeypatch.setitem(PHASE06C_SEALS, SELECTION_NAME, (canonical_sha, "0" * 64))
+    with pytest.raises(ValueError, match="mapping is invalid"):
+        verify_selection_reference(path, "0" * 64)
