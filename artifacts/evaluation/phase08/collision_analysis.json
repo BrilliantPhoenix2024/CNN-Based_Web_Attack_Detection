@@ -1,0 +1,1577 @@
+{
+  "scope": "post-hoc independent-test association",
+  "tracks": {
+    "A": {
+      "partitions": {
+        "train": {
+          "representation_groups": 9054,
+          "duplicate_groups": 1304,
+          "requests_in_duplicate_groups": 26978,
+          "largest_group": 1000,
+          "mixed_groups": 38,
+          "mixed_requests": 811,
+          "mixed_class_support": [
+            659,
+            152
+          ],
+          "minimum_deterministic_errors": 147,
+          "requests_matching_reference": 0
+        },
+        "validation": {
+          "representation_groups": 3367,
+          "duplicate_groups": 301,
+          "requests_in_duplicate_groups": 2723,
+          "largest_group": 188,
+          "mixed_groups": 72,
+          "mixed_requests": 1845,
+          "mixed_class_support": [
+            1632,
+            213
+          ],
+          "minimum_deterministic_errors": 212,
+          "requests_matching_reference": 0
+        },
+        "test": {
+          "representation_groups": 6193,
+          "duplicate_groups": 695,
+          "requests_in_duplicate_groups": 11866,
+          "largest_group": 1003,
+          "mixed_groups": 107,
+          "mixed_requests": 3304,
+          "mixed_class_support": [
+            2806,
+            498
+          ],
+          "minimum_deterministic_errors": 482,
+          "requests_matching_reference": 5073
+        }
+      },
+      "pooled_primary_representation_only": {
+        "representation_groups": 18096,
+        "duplicate_groups": 2182,
+        "requests_in_duplicate_groups": 41967,
+        "largest_group": 1003,
+        "mixed_groups": 129,
+        "mixed_requests": 7317,
+        "mixed_class_support": [
+          6436,
+          881
+        ],
+        "minimum_deterministic_errors": 876,
+        "requests_matching_reference": 0
+      },
+      "distinct_rows_shared": {
+        "train__validation": 150,
+        "train__test": 184,
+        "validation__test": 302
+      },
+      "frozen_cnn_errors": {
+        "A-200": {
+          "development_matrix_match": {
+            "requests": 5073,
+            "normal": 2974,
+            "anomalous": 2099,
+            "errors": 1605,
+            "false_positives": 1113,
+            "false_negatives": 492,
+            "fpr": 0.3742434431741762,
+            "fnr": 0.2343973320628871,
+            "error_rate": 0.3163808397397989
+          },
+          "other": {
+            "requests": 12291,
+            "normal": 6918,
+            "anomalous": 5373,
+            "errors": 6149,
+            "false_positives": 5739,
+            "false_negatives": 410,
+            "fpr": 0.8295750216825672,
+            "fnr": 0.07630746324213661,
+            "error_rate": 0.5002847612073875
+          },
+          "density_bins": [
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 5734,
+              "normal": 5000,
+              "anomalous": 734,
+              "errors": 5000,
+              "false_positives": 5000,
+              "false_negatives": 0,
+              "fpr": 1.0,
+              "fnr": 0.0,
+              "error_rate": 0.8719916288803627
+            },
+            {
+              "requests": 6085,
+              "normal": 2894,
+              "anomalous": 3191,
+              "errors": 1918,
+              "false_positives": 1532,
+              "false_negatives": 386,
+              "fpr": 0.5293711126468555,
+              "fnr": 0.12096521466624882,
+              "error_rate": 0.3152013147082991
+            },
+            {
+              "requests": 5076,
+              "normal": 1998,
+              "anomalous": 3078,
+              "errors": 834,
+              "false_positives": 320,
+              "false_negatives": 514,
+              "fpr": 0.16016016016016016,
+              "fnr": 0.16699155295646523,
+              "error_rate": 0.16430260047281323
+            },
+            {
+              "requests": 469,
+              "normal": 0,
+              "anomalous": 469,
+              "errors": 2,
+              "false_positives": 0,
+              "false_negatives": 2,
+              "fpr": null,
+              "fnr": 0.0042643923240938165,
+              "error_rate": 0.0042643923240938165
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ],
+          "length_bins": [
+            {
+              "requests": 9,
+              "normal": 0,
+              "anomalous": 9,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": 0.0,
+              "error_rate": 0.0
+            },
+            {
+              "requests": 6360,
+              "normal": 5522,
+              "anomalous": 838,
+              "errors": 5522,
+              "false_positives": 5522,
+              "false_negatives": 0,
+              "fpr": 1.0,
+              "fnr": 0.0,
+              "error_rate": 0.8682389937106918
+            },
+            {
+              "requests": 6455,
+              "normal": 3069,
+              "anomalous": 3386,
+              "errors": 1311,
+              "false_positives": 1025,
+              "false_negatives": 286,
+              "fpr": 0.33398501140436626,
+              "fnr": 0.08446544595392794,
+              "error_rate": 0.20309837335398914
+            },
+            {
+              "requests": 923,
+              "normal": 0,
+              "anomalous": 923,
+              "errors": 130,
+              "false_positives": 0,
+              "false_negatives": 130,
+              "fpr": null,
+              "fnr": 0.14084507042253522,
+              "error_rate": 0.14084507042253522
+            },
+            {
+              "requests": 3564,
+              "normal": 1301,
+              "anomalous": 2263,
+              "errors": 786,
+              "false_positives": 305,
+              "false_negatives": 481,
+              "fpr": 0.23443504996156803,
+              "fnr": 0.21254971277065843,
+              "error_rate": 0.22053872053872053
+            },
+            {
+              "requests": 53,
+              "normal": 0,
+              "anomalous": 53,
+              "errors": 5,
+              "false_positives": 0,
+              "false_negatives": 5,
+              "fpr": null,
+              "fnr": 0.09433962264150944,
+              "error_rate": 0.09433962264150944
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ]
+        },
+        "A-102": {
+          "development_matrix_match": {
+            "requests": 5073,
+            "normal": 2974,
+            "anomalous": 2099,
+            "errors": 1571,
+            "false_positives": 1030,
+            "false_negatives": 541,
+            "fpr": 0.34633490248823134,
+            "fnr": 0.25774178180085755,
+            "error_rate": 0.30967869110979696
+          },
+          "other": {
+            "requests": 12291,
+            "normal": 6918,
+            "anomalous": 5373,
+            "errors": 6226,
+            "false_positives": 5690,
+            "false_negatives": 536,
+            "fpr": 0.8224920497253542,
+            "fnr": 0.09975804950679322,
+            "error_rate": 0.5065495077699129
+          },
+          "density_bins": [
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 5734,
+              "normal": 5000,
+              "anomalous": 734,
+              "errors": 5000,
+              "false_positives": 5000,
+              "false_negatives": 0,
+              "fpr": 1.0,
+              "fnr": 0.0,
+              "error_rate": 0.8719916288803627
+            },
+            {
+              "requests": 6085,
+              "normal": 2894,
+              "anomalous": 3191,
+              "errors": 1940,
+              "false_positives": 1527,
+              "false_negatives": 413,
+              "fpr": 0.527643400138217,
+              "fnr": 0.12942651206518332,
+              "error_rate": 0.3188167625308135
+            },
+            {
+              "requests": 5076,
+              "normal": 1998,
+              "anomalous": 3078,
+              "errors": 853,
+              "false_positives": 193,
+              "false_negatives": 660,
+              "fpr": 0.0965965965965966,
+              "fnr": 0.21442495126705652,
+              "error_rate": 0.16804570527974783
+            },
+            {
+              "requests": 469,
+              "normal": 0,
+              "anomalous": 469,
+              "errors": 4,
+              "false_positives": 0,
+              "false_negatives": 4,
+              "fpr": null,
+              "fnr": 0.008528784648187633,
+              "error_rate": 0.008528784648187633
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ],
+          "length_bins": [
+            {
+              "requests": 9,
+              "normal": 0,
+              "anomalous": 9,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": 0.0,
+              "error_rate": 0.0
+            },
+            {
+              "requests": 6360,
+              "normal": 5522,
+              "anomalous": 838,
+              "errors": 5522,
+              "false_positives": 5522,
+              "false_negatives": 0,
+              "fpr": 1.0,
+              "fnr": 0.0,
+              "error_rate": 0.8682389937106918
+            },
+            {
+              "requests": 6455,
+              "normal": 3069,
+              "anomalous": 3386,
+              "errors": 1323,
+              "false_positives": 1018,
+              "false_negatives": 305,
+              "fpr": 0.33170413815575106,
+              "fnr": 0.09007678676904902,
+              "error_rate": 0.20495739736638266
+            },
+            {
+              "requests": 923,
+              "normal": 0,
+              "anomalous": 923,
+              "errors": 142,
+              "false_positives": 0,
+              "false_negatives": 142,
+              "fpr": null,
+              "fnr": 0.15384615384615385,
+              "error_rate": 0.15384615384615385
+            },
+            {
+              "requests": 3564,
+              "normal": 1301,
+              "anomalous": 2263,
+              "errors": 804,
+              "false_positives": 180,
+              "false_negatives": 624,
+              "fpr": 0.13835511145272866,
+              "fnr": 0.275740167918692,
+              "error_rate": 0.2255892255892256
+            },
+            {
+              "requests": 53,
+              "normal": 0,
+              "anomalous": 53,
+              "errors": 6,
+              "false_positives": 0,
+              "false_negatives": 6,
+              "fpr": null,
+              "fnr": 0.11320754716981132,
+              "error_rate": 0.11320754716981132
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ]
+        },
+        "A-400": {
+          "development_matrix_match": {
+            "requests": 5073,
+            "normal": 2974,
+            "anomalous": 2099,
+            "errors": 1670,
+            "false_positives": 1243,
+            "false_negatives": 427,
+            "fpr": 0.417955615332885,
+            "fnr": 0.2034302048594569,
+            "error_rate": 0.3291937709442145
+          },
+          "other": {
+            "requests": 12291,
+            "normal": 6918,
+            "anomalous": 5373,
+            "errors": 6138,
+            "false_positives": 5787,
+            "false_negatives": 351,
+            "fpr": 0.8365134431916739,
+            "fnr": 0.06532663316582915,
+            "error_rate": 0.49938979741274103
+          },
+          "density_bins": [
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 5734,
+              "normal": 5000,
+              "anomalous": 734,
+              "errors": 5000,
+              "false_positives": 5000,
+              "false_negatives": 0,
+              "fpr": 1.0,
+              "fnr": 0.0,
+              "error_rate": 0.8719916288803627
+            },
+            {
+              "requests": 6085,
+              "normal": 2894,
+              "anomalous": 3191,
+              "errors": 1912,
+              "false_positives": 1534,
+              "false_negatives": 378,
+              "fpr": 0.530062197650311,
+              "fnr": 0.11845816358508304,
+              "error_rate": 0.314215283483977
+            },
+            {
+              "requests": 5076,
+              "normal": 1998,
+              "anomalous": 3078,
+              "errors": 895,
+              "false_positives": 496,
+              "false_negatives": 399,
+              "fpr": 0.24824824824824826,
+              "fnr": 0.12962962962962962,
+              "error_rate": 0.17631993695823484
+            },
+            {
+              "requests": 469,
+              "normal": 0,
+              "anomalous": 469,
+              "errors": 1,
+              "false_positives": 0,
+              "false_negatives": 1,
+              "fpr": null,
+              "fnr": 0.0021321961620469083,
+              "error_rate": 0.0021321961620469083
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ],
+          "length_bins": [
+            {
+              "requests": 9,
+              "normal": 0,
+              "anomalous": 9,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": 0.0,
+              "error_rate": 0.0
+            },
+            {
+              "requests": 6360,
+              "normal": 5522,
+              "anomalous": 838,
+              "errors": 5522,
+              "false_positives": 5522,
+              "false_negatives": 0,
+              "fpr": 1.0,
+              "fnr": 0.0,
+              "error_rate": 0.8682389937106918
+            },
+            {
+              "requests": 6455,
+              "normal": 3069,
+              "anomalous": 3386,
+              "errors": 1309,
+              "false_positives": 1030,
+              "false_negatives": 279,
+              "fpr": 0.3356142065819485,
+              "fnr": 0.08239810986414649,
+              "error_rate": 0.20278853601859023
+            },
+            {
+              "requests": 923,
+              "normal": 0,
+              "anomalous": 923,
+              "errors": 125,
+              "false_positives": 0,
+              "false_negatives": 125,
+              "fpr": null,
+              "fnr": 0.13542795232936078,
+              "error_rate": 0.13542795232936078
+            },
+            {
+              "requests": 3564,
+              "normal": 1301,
+              "anomalous": 2263,
+              "errors": 847,
+              "false_positives": 478,
+              "false_negatives": 369,
+              "fpr": 0.3674096848578017,
+              "fnr": 0.16305788775961114,
+              "error_rate": 0.23765432098765432
+            },
+            {
+              "requests": 53,
+              "normal": 0,
+              "anomalous": 53,
+              "errors": 5,
+              "false_positives": 0,
+              "false_negatives": 5,
+              "fpr": null,
+              "fnr": 0.09433962264150944,
+              "error_rate": 0.09433962264150944
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ]
+        }
+      }
+    },
+    "D": {
+      "partitions": {
+        "train": {
+          "representation_groups": 10206,
+          "duplicate_groups": 1165,
+          "requests_in_duplicate_groups": 25687,
+          "largest_group": 1000,
+          "mixed_groups": 0,
+          "mixed_requests": 0,
+          "mixed_class_support": [
+            0,
+            0
+          ],
+          "minimum_deterministic_errors": 0,
+          "requests_matching_reference": 0
+        },
+        "validation": {
+          "representation_groups": 5680,
+          "duplicate_groups": 103,
+          "requests_in_duplicate_groups": 212,
+          "largest_group": 3,
+          "mixed_groups": 0,
+          "mixed_requests": 0,
+          "mixed_class_support": [
+            0,
+            0
+          ],
+          "minimum_deterministic_errors": 0,
+          "requests_matching_reference": 0
+        },
+        "test": {
+          "representation_groups": 9666,
+          "duplicate_groups": 624,
+          "requests_in_duplicate_groups": 8322,
+          "largest_group": 1000,
+          "mixed_groups": 0,
+          "mixed_requests": 0,
+          "mixed_class_support": [
+            0,
+            0
+          ],
+          "minimum_deterministic_errors": 0,
+          "requests_matching_reference": 0
+        }
+      },
+      "pooled_primary_representation_only": {
+        "representation_groups": 25552,
+        "duplicate_groups": 1892,
+        "requests_in_duplicate_groups": 34221,
+        "largest_group": 1000,
+        "mixed_groups": 0,
+        "mixed_requests": 0,
+        "mixed_class_support": [
+          0,
+          0
+        ],
+        "minimum_deterministic_errors": 0,
+        "requests_matching_reference": 0
+      },
+      "distinct_rows_shared": {
+        "train__validation": 0,
+        "train__test": 0,
+        "validation__test": 0
+      },
+      "frozen_cnn_errors": {
+        "D-200": {
+          "development_matrix_match": {
+            "requests": 0,
+            "normal": 0,
+            "anomalous": 0,
+            "errors": 0,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "fpr": null,
+            "fnr": null,
+            "error_rate": null
+          },
+          "other": {
+            "requests": 17364,
+            "normal": 9892,
+            "anomalous": 7472,
+            "errors": 8279,
+            "false_positives": 7443,
+            "false_negatives": 836,
+            "fpr": 0.752426202992317,
+            "fnr": 0.11188436830835118,
+            "error_rate": 0.47679106196728865
+          },
+          "density_bins": [
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 5683,
+              "normal": 5000,
+              "anomalous": 683,
+              "errors": 5001,
+              "false_positives": 5000,
+              "false_negatives": 1,
+              "fpr": 1.0,
+              "fnr": 0.0014641288433382138,
+              "error_rate": 0.8799929614640155
+            },
+            {
+              "requests": 4406,
+              "normal": 2226,
+              "anomalous": 2180,
+              "errors": 1705,
+              "false_positives": 1589,
+              "false_negatives": 116,
+              "fpr": 0.7138364779874213,
+              "fnr": 0.05321100917431193,
+              "error_rate": 0.3869723104857013
+            },
+            {
+              "requests": 3717,
+              "normal": 1365,
+              "anomalous": 2352,
+              "errors": 577,
+              "false_positives": 249,
+              "false_negatives": 328,
+              "fpr": 0.1824175824175824,
+              "fnr": 0.13945578231292516,
+              "error_rate": 0.15523271455474846
+            },
+            {
+              "requests": 3558,
+              "normal": 1301,
+              "anomalous": 2257,
+              "errors": 996,
+              "false_positives": 605,
+              "false_negatives": 391,
+              "fpr": 0.4650269023827825,
+              "fnr": 0.17323881258307489,
+              "error_rate": 0.2799325463743676
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ],
+          "length_bins": [
+            {
+              "requests": 9,
+              "normal": 0,
+              "anomalous": 9,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": 0.0,
+              "error_rate": 0.0
+            },
+            {
+              "requests": 6360,
+              "normal": 5522,
+              "anomalous": 838,
+              "errors": 5524,
+              "false_positives": 5522,
+              "false_negatives": 2,
+              "fpr": 1.0,
+              "fnr": 0.002386634844868735,
+              "error_rate": 0.8685534591194969
+            },
+            {
+              "requests": 6455,
+              "normal": 3069,
+              "anomalous": 3386,
+              "errors": 1601,
+              "false_positives": 1316,
+              "false_negatives": 285,
+              "fpr": 0.4288041707396546,
+              "fnr": 0.08417011222681631,
+              "error_rate": 0.24802478698683192
+            },
+            {
+              "requests": 923,
+              "normal": 0,
+              "anomalous": 923,
+              "errors": 153,
+              "false_positives": 0,
+              "false_negatives": 153,
+              "fpr": null,
+              "fnr": 0.1657638136511376,
+              "error_rate": 0.1657638136511376
+            },
+            {
+              "requests": 3564,
+              "normal": 1301,
+              "anomalous": 2263,
+              "errors": 997,
+              "false_positives": 605,
+              "false_negatives": 392,
+              "fpr": 0.4650269023827825,
+              "fnr": 0.17322138753866548,
+              "error_rate": 0.2797418630751964
+            },
+            {
+              "requests": 53,
+              "normal": 0,
+              "anomalous": 53,
+              "errors": 4,
+              "false_positives": 0,
+              "false_negatives": 4,
+              "fpr": null,
+              "fnr": 0.07547169811320754,
+              "error_rate": 0.07547169811320754
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ]
+        },
+        "D-17": {
+          "development_matrix_match": {
+            "requests": 0,
+            "normal": 0,
+            "anomalous": 0,
+            "errors": 0,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "fpr": null,
+            "fnr": null,
+            "error_rate": null
+          },
+          "other": {
+            "requests": 17364,
+            "normal": 9892,
+            "anomalous": 7472,
+            "errors": 8724,
+            "false_positives": 6876,
+            "false_negatives": 1848,
+            "fpr": 0.6951071572988273,
+            "fnr": 0.24732334047109208,
+            "error_rate": 0.502418797512094
+          },
+          "density_bins": [
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 5683,
+              "normal": 5000,
+              "anomalous": 683,
+              "errors": 5004,
+              "false_positives": 5000,
+              "false_negatives": 4,
+              "fpr": 1.0,
+              "fnr": 0.005856515373352855,
+              "error_rate": 0.8805208516628541
+            },
+            {
+              "requests": 4406,
+              "normal": 2226,
+              "anomalous": 2180,
+              "errors": 1722,
+              "false_positives": 1524,
+              "false_negatives": 198,
+              "fpr": 0.6846361185983828,
+              "fnr": 0.0908256880733945,
+              "error_rate": 0.3908306854289605
+            },
+            {
+              "requests": 3717,
+              "normal": 1365,
+              "anomalous": 2352,
+              "errors": 670,
+              "false_positives": 97,
+              "false_negatives": 573,
+              "fpr": 0.07106227106227106,
+              "fnr": 0.24362244897959184,
+              "error_rate": 0.1802528921172989
+            },
+            {
+              "requests": 3558,
+              "normal": 1301,
+              "anomalous": 2257,
+              "errors": 1328,
+              "false_positives": 255,
+              "false_negatives": 1073,
+              "fpr": 0.1960030745580323,
+              "fnr": 0.47540983606557374,
+              "error_rate": 0.3732433951658235
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ],
+          "length_bins": [
+            {
+              "requests": 9,
+              "normal": 0,
+              "anomalous": 9,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": 0.0,
+              "error_rate": 0.0
+            },
+            {
+              "requests": 6360,
+              "normal": 5522,
+              "anomalous": 838,
+              "errors": 5533,
+              "false_positives": 5522,
+              "false_negatives": 11,
+              "fpr": 1.0,
+              "fnr": 0.013126491646778043,
+              "error_rate": 0.8699685534591195
+            },
+            {
+              "requests": 6455,
+              "normal": 3069,
+              "anomalous": 3386,
+              "errors": 1551,
+              "false_positives": 1099,
+              "false_negatives": 452,
+              "fpr": 0.3580971000325839,
+              "fnr": 0.13349084465445954,
+              "error_rate": 0.24027885360185902
+            },
+            {
+              "requests": 923,
+              "normal": 0,
+              "anomalous": 923,
+              "errors": 295,
+              "false_positives": 0,
+              "false_negatives": 295,
+              "fpr": null,
+              "fnr": 0.3196099674972914,
+              "error_rate": 0.3196099674972914
+            },
+            {
+              "requests": 3564,
+              "normal": 1301,
+              "anomalous": 2263,
+              "errors": 1330,
+              "false_positives": 255,
+              "false_negatives": 1075,
+              "fpr": 0.1960030745580323,
+              "fnr": 0.4750331418471056,
+              "error_rate": 0.37317620650953987
+            },
+            {
+              "requests": 53,
+              "normal": 0,
+              "anomalous": 53,
+              "errors": 15,
+              "false_positives": 0,
+              "false_negatives": 15,
+              "fpr": null,
+              "fnr": 0.2830188679245283,
+              "error_rate": 0.2830188679245283
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ]
+        },
+        "D-400": {
+          "development_matrix_match": {
+            "requests": 0,
+            "normal": 0,
+            "anomalous": 0,
+            "errors": 0,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "fpr": null,
+            "fnr": null,
+            "error_rate": null
+          },
+          "other": {
+            "requests": 17364,
+            "normal": 9892,
+            "anomalous": 7472,
+            "errors": 8295,
+            "false_positives": 7438,
+            "false_negatives": 857,
+            "fpr": 0.7519207440355843,
+            "fnr": 0.1146948608137045,
+            "error_rate": 0.4777125086385625
+          },
+          "density_bins": [
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 5683,
+              "normal": 5000,
+              "anomalous": 683,
+              "errors": 5001,
+              "false_positives": 5000,
+              "false_negatives": 1,
+              "fpr": 1.0,
+              "fnr": 0.0014641288433382138,
+              "error_rate": 0.8799929614640155
+            },
+            {
+              "requests": 4406,
+              "normal": 2226,
+              "anomalous": 2180,
+              "errors": 1704,
+              "false_positives": 1585,
+              "false_negatives": 119,
+              "fpr": 0.7120395327942498,
+              "fnr": 0.054587155963302755,
+              "error_rate": 0.3867453472537449
+            },
+            {
+              "requests": 3717,
+              "normal": 1365,
+              "anomalous": 2352,
+              "errors": 583,
+              "false_positives": 250,
+              "false_negatives": 333,
+              "fpr": 0.18315018315018314,
+              "fnr": 0.14158163265306123,
+              "error_rate": 0.15684691955878396
+            },
+            {
+              "requests": 3558,
+              "normal": 1301,
+              "anomalous": 2257,
+              "errors": 1007,
+              "false_positives": 603,
+              "false_negatives": 404,
+              "fpr": 0.46348962336664107,
+              "fnr": 0.17899867080194948,
+              "error_rate": 0.28302417088251824
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ],
+          "length_bins": [
+            {
+              "requests": 9,
+              "normal": 0,
+              "anomalous": 9,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": 0.0,
+              "error_rate": 0.0
+            },
+            {
+              "requests": 6360,
+              "normal": 5522,
+              "anomalous": 838,
+              "errors": 5524,
+              "false_positives": 5522,
+              "false_negatives": 2,
+              "fpr": 1.0,
+              "fnr": 0.002386634844868735,
+              "error_rate": 0.8685534591194969
+            },
+            {
+              "requests": 6455,
+              "normal": 3069,
+              "anomalous": 3386,
+              "errors": 1603,
+              "false_positives": 1313,
+              "false_negatives": 290,
+              "fpr": 0.42782665363310524,
+              "fnr": 0.08564678086237448,
+              "error_rate": 0.24833462432223083
+            },
+            {
+              "requests": 923,
+              "normal": 0,
+              "anomalous": 923,
+              "errors": 156,
+              "false_positives": 0,
+              "false_negatives": 156,
+              "fpr": null,
+              "fnr": 0.16901408450704225,
+              "error_rate": 0.16901408450704225
+            },
+            {
+              "requests": 3564,
+              "normal": 1301,
+              "anomalous": 2263,
+              "errors": 1008,
+              "false_positives": 603,
+              "false_negatives": 405,
+              "fpr": 0.46348962336664107,
+              "fnr": 0.1789659743703049,
+              "error_rate": 0.2828282828282828
+            },
+            {
+              "requests": 53,
+              "normal": 0,
+              "anomalous": 53,
+              "errors": 4,
+              "false_positives": 0,
+              "false_negatives": 4,
+              "fpr": null,
+              "fnr": 0.07547169811320754,
+              "error_rate": 0.07547169811320754
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            },
+            {
+              "requests": 0,
+              "normal": 0,
+              "anomalous": 0,
+              "errors": 0,
+              "false_positives": 0,
+              "false_negatives": 0,
+              "fpr": null,
+              "fnr": null,
+              "error_rate": null
+            }
+          ]
+        }
+      }
+    }
+  },
+  "paired_intervals": {
+    "A_logistic__vs__A-200": {
+      "groups": 9666,
+      "replicates": 500,
+      "seed": 42,
+      "accuracy_delta_pp": 4.405666897028334,
+      "percentile_95_pp": [
+        1.1288186747873379,
+        11.628269533313272
+      ]
+    },
+    "A_logistic__vs__A-400": {
+      "groups": 9666,
+      "replicates": 500,
+      "seed": 42,
+      "accuracy_delta_pp": 4.716655148583276,
+      "percentile_95_pp": [
+        1.3927543453714286,
+        11.874679172822212
+      ]
+    },
+    "A_forest__vs__A-200": {
+      "groups": 9666,
+      "replicates": 500,
+      "seed": 42,
+      "accuracy_delta_pp": 2.1941948859709743,
+      "percentile_95_pp": [
+        -23.876640500807778,
+        22.004745619023367
+      ]
+    },
+    "A_forest__vs__A-400": {
+      "groups": 9666,
+      "replicates": 500,
+      "seed": 42,
+      "accuracy_delta_pp": 2.5051831375259157,
+      "percentile_95_pp": [
+        -23.467794064552283,
+        22.317582549584685
+      ]
+    },
+    "D_logistic__vs__D-200": {
+      "groups": 9666,
+      "replicates": 500,
+      "seed": 42,
+      "accuracy_delta_pp": 4.906703524533517,
+      "percentile_95_pp": [
+        1.5387032597736519,
+        12.209286391161818
+      ]
+    },
+    "D_logistic__vs__D-400": {
+      "groups": 9666,
+      "replicates": 500,
+      "seed": 42,
+      "accuracy_delta_pp": 4.998848191660907,
+      "percentile_95_pp": [
+        1.6428474382000502,
+        12.27283059434311
+      ]
+    },
+    "D_forest__vs__D-200": {
+      "groups": 9666,
+      "replicates": 500,
+      "seed": 42,
+      "accuracy_delta_pp": 7.538585579359594,
+      "percentile_95_pp": [
+        -16.71987228086806,
+        26.463658809750818
+      ]
+    },
+    "D_forest__vs__D-400": {
+      "groups": 9666,
+      "replicates": 500,
+      "seed": 42,
+      "accuracy_delta_pp": 7.630730246486984,
+      "percentile_95_pp": [
+        -16.64318835016759,
+        26.516695168856305
+      ]
+    }
+  }
+}

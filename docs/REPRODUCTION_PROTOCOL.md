@@ -82,3 +82,23 @@ Phase 06C audit generation reproduces the approved field layouts for older endpo
 The immutable inference manifest and the published evaluation manifest retain the historical selection_manifest_sha256. The report generator validates that reference against the established pair for final_checkpoint_selection.json and verifies the canonical final audit before reading validation metrics. Frozen prediction archives contain aligned data arrays. Their hashes and individual checkpoint hashes remain separate fields in the execution and evaluation manifests. The prior segment reports and published checksum lists remain unchanged.
 
 Use a fresh checkout with the Phase 07C attributes for canonical verification. The existing Windows worktree copies were preserved. To reproduce metadata from verified snapshots, use the existing segment audit command with the desired endpoint and an ignored output path. Phase 07 report regeneration can then use the immutable predictions via the existing report command. The new tests check repeated serialization, exact approved bytes, both named identities, and rejection of tampered files and mapping entries. Windows-based isolated Git checkouts covered core.autocrlf=true, input and false. Actual Linux execution for this correction remains unverified.
+
+## Phase 08 follow-up procedure
+
+Use a fresh checkout with the Phase 07C LF attributes and the original frozen inputs. Place verified canonical Phase 06C metadata in the ignored Phase 07C canonical-input cache used by the Phase 08 scripts. Verify the approved baseline and hosted workflow first. These follow-up experiments are conducted with prior knowledge of Phase 07 outcomes.
+
+Run the Phase 08 stages from the repository root in order. The eligibility step uses only exact frozen test representation equality to derive exclusions; the sensitivity fitting step receives only eligible development and quarantine rows.
+
+~~~powershell
+.venv/Scripts/python -m scripts.phase08_baselines benchmark
+.venv/Scripts/python -m scripts.phase08_baselines develop
+.venv/Scripts/python -m scripts.phase08_sensitivity eligibility
+.venv/Scripts/python -m scripts.phase08_sensitivity sensitivity
+.venv/Scripts/python -m scripts.phase08_baselines evaluate
+.venv/Scripts/python -m scripts.phase08_diagnostics descriptive
+.venv/Scripts/python -m scripts.phase08_diagnostics quarantine
+.venv/Scripts/python -m scripts.report_phase08
+.venv/Scripts/python -m scripts.report_phase08 --verify artifacts/evaluation/phase08
+~~~
+
+Use a clean ignored Phase 08 experiment directory for a new authorized run. Existing selection and prediction outputs seal the fit and inference stages. To reproduce aggregates from saved Phase 08 predictions and metrics, run the report and verification commands only. Keep the primary Phase 07 CNN scores and quarantine-only diagnostics separate. [Phase 08 report](PHASE_08_BASELINE_AND_ROBUSTNESS_REPORT.md)

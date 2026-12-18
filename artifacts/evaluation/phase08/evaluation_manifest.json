@@ -1,0 +1,43 @@
+{
+  "phase": "08",
+  "scope": "classical follow-up, development sensitivity and separate quarantine",
+  "rule": "score > 0.5",
+  "seed": 42,
+  "split_sha256": "cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1",
+  "protocol_sha256": "f2cf8a60d7e8de1013f6e087eca473ad56ce918e325a5d683b1b5186db1cbcca",
+  "phase07_manifest_sha256": "98bef1c08c70e1188c0d198a1b52b5f483b17784a573404b0237371a85e9d67e",
+  "phase07_prediction_sha256": {
+    "A-200": "bba4a2a153b33e18bb6efb2f49fdf406caa0acc8e90773f448439111e0c8e577",
+    "A-102": "cd802f71ae5367275d126faf434a6191f5996cb8bf314bd1b1ef0d7f5711b766",
+    "A-400": "a2b2f4d7e99b2e7260c9d4beb9ccd060c701205c1f517506c7a5f4573ed5c10c",
+    "D-200": "5eccf0a8f3b3d6ecd66a6cab1e1148b0a79cfed858da9633a718932ca4f86caa",
+    "D-17": "6df63b8f37caefa2220169f14ceffb9a6b77a4fc7bcae296437e6d402f01d967",
+    "D-400": "94cb41d7e4440798fd014f139458a2f1520296b4f11abe25d82d713c856f0e28"
+  },
+  "primary_prediction_sha256": {
+    "A_logistic": "1fd44db5be8cabb17c7ce21b2ab22a72004065925337d6d7c28af849cf97464c",
+    "A_forest": "621a80f5f52c79267ce3dea3ff53a9ddbc6788fcbe77070486472559b18c5239",
+    "D_logistic": "93e1dd05364bf4d3cc8c5d8321f633d1a97c4667f1e7fc29b145193055529427",
+    "D_forest": "f557bda3dc97b188658f11078639d1eddf507d52b8eb44ef7e4b83abe6d5d344",
+    "majority": "68ca4b558b992e1799be2883abea97481ceda550b82ae7c2456bd6f29b7e1917",
+    "class_prior": "5eaa42d26a29212db050b1efb5243cd40fb011968b9064e251b2608a6d52595a"
+  },
+  "quarantine_prediction_sha256": {
+    "A-200": "b6435a6258bbd6d9aa1394a6c251809d98673fbf2514f2ff8f50e7b956ab6596",
+    "A-102": "50461fd84836fa1cd659d51f2365e57e5ab0385304c23d1b1ce639e515bd7ffe",
+    "A-400": "b939e86eca9b6dfdef5d9649e6c6f19ab9f74e3e9983ad4d7ca1cb909941b7b2",
+    "D-200": "da42e5a71693927b223598455b9124cab10faf6c5b75608fe47ab37fb24a5005",
+    "D-17": "012569b3a4c849b782c7659b723a81d5d2b653b5e8ecfb6e7fbc2e6c6afaa202",
+    "D-400": "814de9b3a13ab9bea3fa0a59b571baa78e557f4e1296fdc08c70421ef8ffc6fb"
+  },
+  "aggregate_sha256": {
+    "experimental_protocol.json": "f2cf8a60d7e8de1013f6e087eca473ad56ce918e325a5d683b1b5186db1cbcca",
+    "baseline_metrics.csv": "18465e9171ae680398a4c3167e7cf67361da6a8db9762a05255fdf23163427f0",
+    "baseline_metrics.json": "87d5844fba5bcc7f10bd4017bfcc71e8620006e395260b20c17f5de7550dcda6",
+    "feature_sensitivity.json": "29ed5cf0ad0908fc691d23f0cd33aa1d633bf32934926552ff652436091faf6a",
+    "collision_analysis.json": "7b6ec81484a2a04cf623b50f1f06b224e243e9c634842593990d3b7e1a7d9d46",
+    "distribution_shift.json": "c150be89525e26ef5e710d23fb00dc5138e28e235fa8c1e5f81defe0319f0809",
+    "quarantine_analysis.json": "313b36c4cfb87b43d6f71055c1a6ba8a5176b4582b2d491eaec88fd7e600acf4",
+    "evaluation_figures.pdf": "e86f324e3ce7b4d5466dc319480907754717a34a2c86bc8f30e017e1f6179003"
+  }
+}

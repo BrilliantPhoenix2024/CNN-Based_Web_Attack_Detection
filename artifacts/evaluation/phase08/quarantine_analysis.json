@@ -1,0 +1,530 @@
+{
+  "scope": "separate mixed-label stress diagnostic; no primary test rows",
+  "support": {
+    "normal": 3025,
+    "anomalous": 159,
+    "requests": 3184
+  },
+  "protected_groups": 27,
+  "protected_group_sizes": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    508,
+    541,
+    1041,
+    1046
+  ],
+  "protected_group_class_counts": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      478,
+      30
+    ],
+    [
+      522,
+      19
+    ],
+    [
+      1000,
+      41
+    ],
+    [
+      1000,
+      46
+    ]
+  ],
+  "errors_if_only_normalized_identity_is_available": 159,
+  "representation": {
+    "A": {
+      "representation_groups": 27,
+      "duplicate_groups": 27,
+      "requests_in_duplicate_groups": 3184,
+      "largest_group": 1046,
+      "mixed_groups": 27,
+      "mixed_requests": 3184,
+      "mixed_class_support": [
+        3025,
+        159
+      ],
+      "minimum_deterministic_errors": 159,
+      "requests_matching_reference": 0,
+      "minimum_deterministic_error_rate": 0.04993718592964824
+    },
+    "D": {
+      "representation_groups": 27,
+      "duplicate_groups": 27,
+      "requests_in_duplicate_groups": 3184,
+      "largest_group": 1046,
+      "mixed_groups": 27,
+      "mixed_requests": 3184,
+      "mixed_class_support": [
+        3025,
+        159
+      ],
+      "minimum_deterministic_errors": 159,
+      "requests_matching_reference": 0,
+      "minimum_deterministic_error_rate": 0.04993718592964824
+    }
+  },
+  "cnn": {
+    "A-200": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 119,
+        "tn": 545,
+        "fp": 2480,
+        "fn": 40,
+        "accuracy": 0.20854271356783918,
+        "balanced_accuracy": 0.46429648110608657,
+        "precision": 0.04578684109272797,
+        "recall": 0.7484276729559748,
+        "specificity": 0.18016528925619835,
+        "f1": 0.08629441624365482,
+        "fpr": 0.8198347107438017,
+        "fnr": 0.25157232704402516,
+        "mcc": -0.04016254232763779,
+        "roc_auc": 0.42409792608763447,
+        "average_precision": 0.04276896778319631,
+        "pr_auc": 0.1660569194452384,
+        "log_loss": 11.049305417839621
+      },
+      "inference_seconds": 16.00020750053227,
+      "weights_sha256": "37ba554475238d44bf527f203100ccde1091c3ecb63e9f3fbd77111da6f07ad8",
+      "prediction_file": "quarantine_A-200.npz",
+      "prediction_sha256": "b6435a6258bbd6d9aa1394a6c251809d98673fbf2514f2ff8f50e7b956ab6596",
+      "checkpoint_sha256": "22431988b081e84170a6f67ecaecdccca0b2db8fe513b95af3b49a9605de9bd7",
+      "rss_bytes": 742367232,
+      "peak_rss_bytes": 810852352
+    },
+    "A-102": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 138,
+        "tn": 23,
+        "fp": 3002,
+        "fn": 21,
+        "accuracy": 0.050565326633165826,
+        "balanced_accuracy": 0.43776391704350537,
+        "precision": 0.04394904458598726,
+        "recall": 0.8679245283018868,
+        "specificity": 0.007603305785123967,
+        "f1": 0.08366171567141559,
+        "fpr": 0.9923966942148761,
+        "fnr": 0.1320754716981132,
+        "mcc": -0.23224284127914774,
+        "roc_auc": 0.4229783252767816,
+        "average_precision": 0.042722026088743974,
+        "pr_auc": 0.16600349804016998,
+        "log_loss": 10.672665537706937
+      },
+      "inference_seconds": 11.694687500596046,
+      "weights_sha256": "6f85416bf4e14726a75a0ef6bc5ea1950eb4832460207df059dd3ce090750284",
+      "prediction_file": "quarantine_A-102.npz",
+      "prediction_sha256": "50461fd84836fa1cd659d51f2365e57e5ab0385304c23d1b1ce639e515bd7ffe",
+      "checkpoint_sha256": "1f64a2304ee8fcdc3ed73aeeedafc2e6189023c7c73e9a92e601ad000049e794",
+      "rss_bytes": 789090304,
+      "peak_rss_bytes": 857792512
+    },
+    "A-400": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 119,
+        "tn": 545,
+        "fp": 2480,
+        "fn": 40,
+        "accuracy": 0.20854271356783918,
+        "balanced_accuracy": 0.46429648110608657,
+        "precision": 0.04578684109272797,
+        "recall": 0.7484276729559748,
+        "specificity": 0.18016528925619835,
+        "f1": 0.08629441624365482,
+        "fpr": 0.8198347107438017,
+        "fnr": 0.25157232704402516,
+        "mcc": -0.04016254232763779,
+        "roc_auc": 0.42415925983678987,
+        "average_precision": 0.04277407624548099,
+        "pr_auc": 0.16605951669970184,
+        "log_loss": 11.424657579485526
+      },
+      "inference_seconds": 10.63470540009439,
+      "weights_sha256": "4db88446ed0cdeb42145828826f3eeefdd23de7b066a2f605807d4ca2c3cbd3d",
+      "prediction_file": "quarantine_A-400.npz",
+      "prediction_sha256": "b939e86eca9b6dfdef5d9649e6c6f19ab9f74e3e9983ad4d7ca1cb909941b7b2",
+      "checkpoint_sha256": "15244d89583577949ef4e1e636b1358bc07cb2ef8e95b8087a88d4c58d53d7f3",
+      "rss_bytes": 789671936,
+      "peak_rss_bytes": 858492928
+    },
+    "D-200": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 139,
+        "tn": 22,
+        "fp": 3003,
+        "fn": 20,
+        "accuracy": 0.050565326633165826,
+        "balanced_accuracy": 0.4407432818753574,
+        "precision": 0.044239338001273075,
+        "recall": 0.8742138364779874,
+        "specificity": 0.007272727272727273,
+        "f1": 0.08421690396849439,
+        "fpr": 0.9927272727272727,
+        "fnr": 0.12578616352201258,
+        "mcc": -0.22625652184764167,
+        "roc_auc": 0.43179479182909714,
+        "average_precision": 0.043865108009675906,
+        "pr_auc": 0.45297036265538554,
+        "log_loss": 15.24672475466253
+      },
+      "inference_seconds": 10.97103019990027,
+      "weights_sha256": "093243f25fa5b279c3a77a7f814bd97116cd985ee8ae92ebd2c08645e04777c8",
+      "prediction_file": "quarantine_D-200.npz",
+      "prediction_sha256": "da42e5a71693927b223598455b9124cab10faf6c5b75608fe47ab37fb24a5005",
+      "checkpoint_sha256": "16d209ab93d6f65ecd98eb964498f336c6e14d1b916a5ab6a9c2cd1e6abddb42",
+      "rss_bytes": 790122496,
+      "peak_rss_bytes": 858804224
+    },
+    "D-17": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 136,
+        "tn": 25,
+        "fp": 3000,
+        "fn": 23,
+        "accuracy": 0.050565326633165826,
+        "balanced_accuracy": 0.43180518737980145,
+        "precision": 0.04336734693877551,
+        "recall": 0.8553459119496856,
+        "specificity": 0.008264462809917356,
+        "f1": 0.08254931714719271,
+        "fpr": 0.9917355371900827,
+        "fnr": 0.14465408805031446,
+        "mcc": -0.24380013514702378,
+        "roc_auc": 0.42719372108737463,
+        "average_precision": 0.043269689765433154,
+        "pr_auc": 0.3052110696862568,
+        "log_loss": 12.63757895600721
+      },
+      "inference_seconds": 11.160238400101662,
+      "weights_sha256": "f719569b9ca14cc6ff249a16adc8b2f5d956ba1272282cda491a348f1418cca1",
+      "prediction_file": "quarantine_D-17.npz",
+      "prediction_sha256": "012569b3a4c849b782c7659b723a81d5d2b653b5e8ecfb6e7fbc2e6c6afaa202",
+      "checkpoint_sha256": "f3c7daaeb584838a46c96e925cd7a22467e174dd11007509854238ecc7ed8f45",
+      "rss_bytes": 790552576,
+      "peak_rss_bytes": 859373568
+    },
+    "D-400": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 138,
+        "tn": 23,
+        "fp": 3002,
+        "fn": 21,
+        "accuracy": 0.050565326633165826,
+        "balanced_accuracy": 0.43776391704350537,
+        "precision": 0.04394904458598726,
+        "recall": 0.8679245283018868,
+        "specificity": 0.007603305785123967,
+        "f1": 0.08366171567141559,
+        "fpr": 0.9923966942148761,
+        "fnr": 0.1320754716981132,
+        "mcc": -0.23224284127914774,
+        "roc_auc": 0.431796870939238,
+        "average_precision": 0.043865198101179614,
+        "pr_auc": 0.45297045274688924,
+        "log_loss": 15.253004979372967
+      },
+      "inference_seconds": 11.180873499251902,
+      "weights_sha256": "bcafde1abc5609d4c1eeaef620e520fe5dc4e6208ef46b3c4bf5d0abb4b370ae",
+      "prediction_file": "quarantine_D-400.npz",
+      "prediction_sha256": "814de9b3a13ab9bea3fa0a59b571baa78e557f4e1296fdc08c70421ef8ffc6fb",
+      "checkpoint_sha256": "18e924bfdc03a64fe750881ce03dba76a4878cd841cfd9fb3575c47bbd509548",
+      "rss_bytes": 790573056,
+      "peak_rss_bytes": 859377664
+    }
+  },
+  "baselines": {
+    "A_logistic": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 136,
+        "tn": 25,
+        "fp": 3000,
+        "fn": 23,
+        "accuracy": 0.050565326633165826,
+        "balanced_accuracy": 0.43180518737980145,
+        "precision": 0.04336734693877551,
+        "recall": 0.8553459119496856,
+        "specificity": 0.008264462809917356,
+        "f1": 0.08254931714719271,
+        "fpr": 0.9917355371900827,
+        "fnr": 0.14465408805031446,
+        "mcc": -0.24380013514702378,
+        "roc_auc": 0.43240812932065076,
+        "average_precision": 0.043933093408715734,
+        "pr_auc": 0.18228233425112675,
+        "log_loss": 7.019425293459382
+      },
+      "inference_seconds": 0.005800900049507618
+    },
+    "A_forest": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 114,
+        "tn": 1005,
+        "fp": 2020,
+        "fn": 45,
+        "accuracy": 0.3514447236180904,
+        "balanced_accuracy": 0.5246062685170747,
+        "precision": 0.053420805998125584,
+        "recall": 0.7169811320754716,
+        "specificity": 0.3322314049586777,
+        "f1": 0.09943305713039687,
+        "fpr": 0.6677685950413224,
+        "fnr": 0.2830188679245283,
+        "mcc": 0.0228005408607316,
+        "roc_auc": 0.505052237642289,
+        "average_precision": 0.0619962959036186,
+        "pr_auc": 0.12481539250027482,
+        "log_loss": 0.6938424679303804
+      },
+      "inference_seconds": 0.013976399786770344
+    },
+    "D_logistic": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 136,
+        "tn": 25,
+        "fp": 3000,
+        "fn": 23,
+        "accuracy": 0.050565326633165826,
+        "balanced_accuracy": 0.43180518737980145,
+        "precision": 0.04336734693877551,
+        "recall": 0.8553459119496856,
+        "specificity": 0.008264462809917356,
+        "f1": 0.08254931714719271,
+        "fpr": 0.9917355371900827,
+        "fnr": 0.14465408805031446,
+        "mcc": -0.24380013514702378,
+        "roc_auc": 0.4324060502105099,
+        "average_precision": 0.04393300435998693,
+        "pr_auc": 0.1822822452023979,
+        "log_loss": 6.497285364502069
+      },
+      "inference_seconds": 0.0036976002156734467
+    },
+    "D_forest": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 33,
+        "tn": 2543,
+        "fp": 482,
+        "fn": 126,
+        "accuracy": 0.8090452261306532,
+        "balanced_accuracy": 0.5241041634180571,
+        "precision": 0.06407766990291262,
+        "recall": 0.20754716981132076,
+        "specificity": 0.8406611570247934,
+        "f1": 0.09792284866468842,
+        "fpr": 0.15933884297520662,
+        "fnr": 0.7924528301886793,
+        "mcc": 0.028517103308948483,
+        "roc_auc": 0.5271646135454026,
+        "average_precision": 0.05241154694186837,
+        "pr_auc": 0.14411035492672186,
+        "log_loss": 0.6694847664881556
+      },
+      "inference_seconds": 0.013361900113523006
+    },
+    "majority": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 0,
+        "tn": 3025,
+        "fp": 0,
+        "fn": 159,
+        "accuracy": 0.9500628140703518,
+        "balanced_accuracy": 0.5,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "mcc": null,
+        "roc_auc": 0.5,
+        "average_precision": 0.04993718592964824,
+        "pr_auc": 0.5249685929648241,
+        "log_loss": 0.8048924343600462
+      }
+    },
+    "class_prior": {
+      "metrics": {
+        "requests": 3184,
+        "normal": 3025,
+        "anomalous": 159,
+        "tp": 0,
+        "tn": 3025,
+        "fp": 0,
+        "fn": 159,
+        "accuracy": 0.9500628140703518,
+        "balanced_accuracy": 0.5,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "fnr": 1.0,
+        "mcc": null,
+        "roc_auc": 0.5,
+        "average_precision": 0.04993718592964824,
+        "pr_auc": 0.5249685929648241,
+        "log_loss": 0.5766386280406911
+      }
+    }
+  },
+  "cnn_role_aliases": {
+    "A_200_fixed_epoch": "A-200",
+    "A_200_best_validation": "A-102",
+    "A_400_fixed_epoch": "A-400",
+    "A_400_best_validation": "A-102",
+    "D_200_fixed_epoch": "D-200",
+    "D_200_best_validation": "D-17",
+    "D_400_fixed_epoch": "D-400",
+    "D_400_best_validation": "D-17"
+  },
+  "development_sensitivity_sha256": "29ed5cf0ad0908fc691d23f0cd33aa1d633bf32934926552ff652436091faf6a"
+}

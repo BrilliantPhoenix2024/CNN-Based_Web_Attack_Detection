@@ -29,3 +29,6 @@
 /artifacts/models/phase06c/segment_300_audit.json text eol=lf
 /artifacts/models/phase06c/segment_400_audit.json text eol=lf
 /artifacts/models/phase06c/final_checkpoint_selection.json text eol=lf
+/artifacts/evaluation/phase08/*.json text eol=lf
+/artifacts/evaluation/phase08/*.csv text eol=lf
+/artifacts/evaluation/phase08/evaluation_figures.pdf binary

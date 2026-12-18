@@ -120,3 +120,14 @@ dist/
 !/artifacts/evaluation/phase07/evaluation_manifest.json
 !/artifacts/evaluation/phase07/evaluation_figures.pdf
 !/artifacts/evaluation/phase07/error_analysis.json
+!/artifacts/evaluation/phase08/
+/artifacts/evaluation/phase08/*
+!/artifacts/evaluation/phase08/experimental_protocol.json
+!/artifacts/evaluation/phase08/baseline_metrics.csv
+!/artifacts/evaluation/phase08/baseline_metrics.json
+!/artifacts/evaluation/phase08/feature_sensitivity.json
+!/artifacts/evaluation/phase08/collision_analysis.json
+!/artifacts/evaluation/phase08/distribution_shift.json
+!/artifacts/evaluation/phase08/quarantine_analysis.json
+!/artifacts/evaluation/phase08/evaluation_manifest.json
+!/artifacts/evaluation/phase08/evaluation_figures.pdf

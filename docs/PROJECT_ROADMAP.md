@@ -20,3 +20,5 @@ Each phase ends at an explicit approval gate. Present tests, status, intended st
 | 11 Examination deliverables | Verify report, presentation, bilingual notes, exam material, demo guide and verification report against actual outputs. Obtain approval before the release tag. |
 
 Phase 07 uses the [frozen independent evaluation procedure](REPRODUCTION_PROTOCOL.md#phase-07-independent-evaluation-procedure) and the approved Phase 06C checkpoint-selection manifest. The split and encoder selection remain fixed.
+
+Phase 08 follow-up experiments and the separate quarantine diagnostic are recorded in the [baseline and robustness report](PHASE_08_BASELINE_AND_ROBUSTNESS_REPORT.md). Phase 09 requires separate approval.
