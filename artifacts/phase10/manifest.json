@@ -1,0 +1,102 @@
+{
+  "baseline": "4d7dbb6f78427117b077306adf97bd150946fee8",
+  "baseline_ci": 50406731422,
+  "protocol": "docs/REPRODUCTION_PROTOCOL.md",
+  "report": "docs/PHASE_10_REPRODUCIBILITY_REPORT.md",
+  "configuration": {
+    "threshold": 0.5,
+    "positive": "score > threshold",
+    "metric_tolerance": 0,
+    "device": "CPU",
+    "threads": 1,
+    "request_access": false
+  },
+  "sha256": {
+    "artifacts/phase10/inventory.json": "d90070630a8a8dbc653a11f1ef2ae314cfb8a167e0b2f5c828e3423ad6acaf8d",
+    "artifacts/phase10/coverage.json": "48701cd6feed7999adfe5db94bab91fba3266c948058a3000dad4bb2e6f4194b",
+    "locks/windows-py312.txt": "bb5774b34e2941604b22965e0625a501cae77e04b062bf39a88508eea63bb143",
+    "artifacts/evaluation/phase09/demo_manifest.json": "eecbeb3cbf82c0ea8915de6fdcb1b35f277a1d8e31e813561ae5da73d13b3905",
+    "artifacts/evaluation/phase07/evaluation_manifest.json": "98bef1c08c70e1188c0d198a1b52b5f483b17784a573404b0237371a85e9d67e",
+    "artifacts/evaluation/phase08/evaluation_manifest.json": "8a3a1f176b99c7742825fcbfe22f81ed622f1debfa46fda2e64e45cee853553d",
+    "artifacts/data/split_manifest.json": "cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1"
+  },
+  "observations": {
+    "os": "Windows 10 Enterprise AMD64",
+    "python": "3.12.14",
+    "pip": [
+      "26.2.2",
+      "25.0.1"
+    ],
+    "baseline_tests": [
+      133,
+      39,
+      116.08
+    ],
+    "clean_tests": {
+      "passed": 136,
+      "failed": 0,
+      "skipped": 0,
+      "xfail": 0,
+      "warnings": 39,
+      "seconds": 57.83
+    },
+    "coverage": {
+      "covered_lines": 2437,
+      "num_statements": 4966,
+      "covered_branches": 495,
+      "num_branches": 1312
+    },
+    "ruff": "PASS",
+    "format": "PASS",
+    "pip_check": "PASS both",
+    "synthetic_models_exact": 10,
+    "archives_verified": 8,
+    "members_verified": 2095,
+    "phase07": "PASS 6 x 20 exact",
+    "phase08": "PASS 6 primary and 6 quarantine x 20 exact",
+    "windows_autocrlf": [
+      "true",
+      "input",
+      "false"
+    ],
+    "levels": [
+      "PASS Windows local",
+      "PASS",
+      "PASS frozen arrays",
+      "NOT EXECUTED"
+    ],
+    "original_retry_seconds": 135.2,
+    "final_clean_seconds": 39.61,
+    "clone_without_private_files": {
+      "passed": 136,
+      "warnings": 39,
+      "seconds": 32.72
+    },
+    "initial_coverage_failure": "135 passed, 1 Streamlit timeout, 39 warnings in 193.90 seconds",
+    "closure": {
+      "environment": "Windows AMD64 Python 3.12.14 pip 25.0.1",
+      "lock_install_seconds": 441.83,
+      "lock_install_exit": 0,
+      "locked_packages": 82,
+      "direct_packages": 12,
+      "package_differences": 0,
+      "imports_exit": 0,
+      "pip_check_exit": 0,
+      "ruff_exit": 0,
+      "format_exit": 0,
+      "coverage_source": "locked Windows full regression run",
+      "modules": 61,
+      "passed": 138,
+      "failed": 0,
+      "skipped": 0,
+      "warnings": 39,
+      "seconds": 49.4
+    }
+  },
+  "limitations": [
+    "Initial coverage run hit Streamlit 3s timeout",
+    "Linux resolution and revised hosted CI pending",
+    "No graphical browser inspection",
+    "No reconstruction or optimizer replay"
+  ]
+}

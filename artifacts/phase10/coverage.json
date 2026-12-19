@@ -1,0 +1,380 @@
+{
+  "scope": [
+    "src",
+    "scripts"
+  ],
+  "totals": {
+    "covered_lines": 2437,
+    "num_statements": 4966,
+    "covered_branches": 495,
+    "num_branches": 1312
+  },
+  "modules": {
+    "scripts/audit_encoded_features.py": {
+      "covered_lines": 0,
+      "num_statements": 37,
+      "covered_branches": 0,
+      "num_branches": 8
+    },
+    "scripts/audit_gpu_pilots.py": {
+      "covered_lines": 0,
+      "num_statements": 109,
+      "covered_branches": 0,
+      "num_branches": 22
+    },
+    "scripts/audit_gpu_segment.py": {
+      "covered_lines": 0,
+      "num_statements": 253,
+      "covered_branches": 0,
+      "num_branches": 80
+    },
+    "scripts/benchmark_training.py": {
+      "covered_lines": 33,
+      "num_statements": 112,
+      "covered_branches": 12,
+      "num_branches": 38
+    },
+    "scripts/build_features.py": {
+      "covered_lines": 0,
+      "num_statements": 14,
+      "covered_branches": 0,
+      "num_branches": 2
+    },
+    "scripts/build_model.py": {
+      "covered_lines": 0,
+      "num_statements": 68,
+      "covered_branches": 0,
+      "num_branches": 16
+    },
+    "scripts/compare_oov_strategies.py": {
+      "covered_lines": 0,
+      "num_statements": 57,
+      "covered_branches": 0,
+      "num_branches": 12
+    },
+    "scripts/demo_inference.py": {
+      "covered_lines": 36,
+      "num_statements": 47,
+      "covered_branches": 6,
+      "num_branches": 12
+    },
+    "scripts/download_dataset.py": {
+      "covered_lines": 37,
+      "num_statements": 44,
+      "covered_branches": 8,
+      "num_branches": 14
+    },
+    "scripts/evaluate_phase07.py": {
+      "covered_lines": 97,
+      "num_statements": 224,
+      "covered_branches": 13,
+      "num_branches": 40
+    },
+    "scripts/phase08_baselines.py": {
+      "covered_lines": 73,
+      "num_statements": 184,
+      "covered_branches": 5,
+      "num_branches": 34
+    },
+    "scripts/phase08_diagnostics.py": {
+      "covered_lines": 45,
+      "num_statements": 146,
+      "covered_branches": 3,
+      "num_branches": 34
+    },
+    "scripts/phase08_sensitivity.py": {
+      "covered_lines": 54,
+      "num_statements": 188,
+      "covered_branches": 7,
+      "num_branches": 52
+    },
+    "scripts/plot_oov_remediation.py": {
+      "covered_lines": 0,
+      "num_statements": 83,
+      "covered_branches": 0,
+      "num_branches": 8
+    },
+    "scripts/plot_training_benchmark.py": {
+      "covered_lines": 0,
+      "num_statements": 92,
+      "covered_branches": 0,
+      "num_branches": 18
+    },
+    "scripts/prepare_gpu_bundle.py": {
+      "covered_lines": 0,
+      "num_statements": 35,
+      "covered_branches": 0,
+      "num_branches": 10
+    },
+    "scripts/preprocess_dataset.py": {
+      "covered_lines": 0,
+      "num_statements": 33,
+      "covered_branches": 0,
+      "num_branches": 10
+    },
+    "scripts/report_phase07.py": {
+      "covered_lines": 56,
+      "num_statements": 192,
+      "covered_branches": 3,
+      "num_branches": 34
+    },
+    "scripts/report_phase08.py": {
+      "covered_lines": 19,
+      "num_statements": 153,
+      "covered_branches": 3,
+      "num_branches": 40
+    },
+    "scripts/run_eda.py": {
+      "covered_lines": 0,
+      "num_statements": 37,
+      "covered_branches": 0,
+      "num_branches": 8
+    },
+    "scripts/smoke_train.py": {
+      "covered_lines": 0,
+      "num_statements": 50,
+      "covered_branches": 0,
+      "num_branches": 14
+    },
+    "scripts/split_dataset.py": {
+      "covered_lines": 14,
+      "num_statements": 37,
+      "covered_branches": 1,
+      "num_branches": 6
+    },
+    "scripts/streamlit_inference.py": {
+      "covered_lines": 76,
+      "num_statements": 84,
+      "covered_branches": 10,
+      "num_branches": 10
+    },
+    "scripts/train_portable.py": {
+      "covered_lines": 0,
+      "num_statements": 95,
+      "covered_branches": 0,
+      "num_branches": 36
+    },
+    "scripts/transfer_training_results.py": {
+      "covered_lines": 0,
+      "num_statements": 36,
+      "covered_branches": 0,
+      "num_branches": 10
+    },
+    "scripts/verify_inference_demo.py": {
+      "covered_lines": 23,
+      "num_statements": 100,
+      "covered_branches": 1,
+      "num_branches": 26
+    },
+    "scripts/verify_phase10.py": {
+      "covered_lines": 49,
+      "num_statements": 85,
+      "covered_branches": 9,
+      "num_branches": 22
+    },
+    "src/data/eda.py": {
+      "covered_lines": 57,
+      "num_statements": 145,
+      "covered_branches": 10,
+      "num_branches": 32
+    },
+    "src/data/equivalence.py": {
+      "covered_lines": 69,
+      "num_statements": 80,
+      "covered_branches": 16,
+      "num_branches": 22
+    },
+    "src/data/loader.py": {
+      "covered_lines": 35,
+      "num_statements": 37,
+      "covered_branches": 4,
+      "num_branches": 6
+    },
+    "src/data/scully.py": {
+      "covered_lines": 77,
+      "num_statements": 84,
+      "covered_branches": 19,
+      "num_branches": 26
+    },
+    "src/data/splitter.py": {
+      "covered_lines": 61,
+      "num_statements": 66,
+      "covered_branches": 25,
+      "num_branches": 30
+    },
+    "src/data/validator.py": {
+      "covered_lines": 45,
+      "num_statements": 45,
+      "covered_branches": 18,
+      "num_branches": 18
+    },
+    "src/features/bow.py": {
+      "covered_lines": 7,
+      "num_statements": 7,
+      "covered_branches": 0,
+      "num_branches": 0
+    },
+    "src/features/collision_analysis.py": {
+      "covered_lines": 86,
+      "num_statements": 89,
+      "covered_branches": 16,
+      "num_branches": 20
+    },
+    "src/features/dataset_pipeline.py": {
+      "covered_lines": 93,
+      "num_statements": 126,
+      "covered_branches": 8,
+      "num_branches": 32
+    },
+    "src/features/equivalence.py": {
+      "covered_lines": 85,
+      "num_statements": 92,
+      "covered_branches": 22,
+      "num_branches": 30
+    },
+    "src/features/matrix_encoder.py": {
+      "covered_lines": 24,
+      "num_statements": 24,
+      "covered_branches": 6,
+      "num_branches": 6
+    },
+    "src/features/oov_encoder.py": {
+      "covered_lines": 40,
+      "num_statements": 42,
+      "covered_branches": 10,
+      "num_branches": 12
+    },
+    "src/features/oov_protocol.py": {
+      "covered_lines": 66,
+      "num_statements": 101,
+      "covered_branches": 16,
+      "num_branches": 42
+    },
+    "src/features/vocabulary.py": {
+      "covered_lines": 44,
+      "num_statements": 48,
+      "covered_branches": 8,
+      "num_branches": 12
+    },
+    "src/models/cnn.py": {
+      "covered_lines": 17,
+      "num_statements": 18,
+      "covered_branches": 5,
+      "num_branches": 6
+    },
+    "src/models/configuration.py": {
+      "covered_lines": 89,
+      "num_statements": 93,
+      "covered_branches": 19,
+      "num_branches": 22
+    },
+    "src/models/demo_examples.py": {
+      "covered_lines": 1,
+      "num_statements": 1,
+      "covered_branches": 0,
+      "num_branches": 0
+    },
+    "src/models/inference.py": {
+      "covered_lines": 118,
+      "num_statements": 158,
+      "covered_branches": 29,
+      "num_branches": 48
+    },
+    "src/models/inference_registry.py": {
+      "covered_lines": 87,
+      "num_statements": 100,
+      "covered_branches": 19,
+      "num_branches": 26
+    },
+    "src/models/model_factory.py": {
+      "covered_lines": 20,
+      "num_statements": 21,
+      "covered_branches": 5,
+      "num_branches": 6
+    },
+    "src/models/resources.py": {
+      "covered_lines": 22,
+      "num_statements": 51,
+      "covered_branches": 2,
+      "num_branches": 12
+    },
+    "src/preprocessing/http_parser.py": {
+      "covered_lines": 49,
+      "num_statements": 49,
+      "covered_branches": 10,
+      "num_branches": 10
+    },
+    "src/preprocessing/normalizer.py": {
+      "covered_lines": 7,
+      "num_statements": 7,
+      "covered_branches": 0,
+      "num_branches": 0
+    },
+    "src/preprocessing/pipeline.py": {
+      "covered_lines": 65,
+      "num_statements": 70,
+      "covered_branches": 11,
+      "num_branches": 16
+    },
+    "src/preprocessing/token_audit.py": {
+      "covered_lines": 60,
+      "num_statements": 60,
+      "covered_branches": 8,
+      "num_branches": 8
+    },
+    "src/preprocessing/tokenizer.py": {
+      "covered_lines": 28,
+      "num_statements": 28,
+      "covered_branches": 19,
+      "num_branches": 20
+    },
+    "src/training/audit_artifacts.py": {
+      "covered_lines": 24,
+      "num_statements": 25,
+      "covered_branches": 9,
+      "num_branches": 10
+    },
+    "src/training/batch_loader.py": {
+      "covered_lines": 67,
+      "num_statements": 119,
+      "covered_branches": 17,
+      "num_branches": 50
+    },
+    "src/training/benchmark.py": {
+      "covered_lines": 96,
+      "num_statements": 204,
+      "covered_branches": 17,
+      "num_branches": 54
+    },
+    "src/training/benchmark_hardware.py": {
+      "covered_lines": 43,
+      "num_statements": 87,
+      "covered_branches": 7,
+      "num_branches": 24
+    },
+    "src/training/portable_data.py": {
+      "covered_lines": 15,
+      "num_statements": 29,
+      "covered_branches": 1,
+      "num_branches": 6
+    },
+    "src/training/run_store.py": {
+      "covered_lines": 91,
+      "num_statements": 104,
+      "covered_branches": 23,
+      "num_branches": 32
+    },
+    "src/training/smoke.py": {
+      "covered_lines": 81,
+      "num_statements": 93,
+      "covered_branches": 20,
+      "num_branches": 32
+    },
+    "src/training/transfer.py": {
+      "covered_lines": 56,
+      "num_statements": 68,
+      "covered_branches": 15,
+      "num_branches": 26
+    }
+  }
+}

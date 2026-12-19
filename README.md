@@ -26,7 +26,7 @@ python3.12 -m venv .venv
 .venv/bin/python -m pip check
 ~~~
 
-For the regression suite, install requirements-dev.txt and requirements-model.txt. The full requirements pin direct dependencies. The final reproducibility phase will verify resolved platform locks. The configured GitHub Actions workflow runs the setup checks on Linux and Windows.
+Use requirements.txt for the full regression suite, including Streamlit. For the Windows replay follow the [locked installation](locks/README.md). Linux resolves separately. The revised workflow awaits hosted verification.
 
 ## Research documentation
 
@@ -47,3 +47,7 @@ Both five-epoch development pilots completed on a verified Colab Tesla T4. At ep
 Use the approved CNN and classical models to classify synthetic HTTP captures locally on a CPU. The CLI and Streamlit app share a frozen inference service. The [demo user guide](docs/DEMO_USER_GUIDE.md) covers artifact placement, commands and an academic presentation sequence. The [Phase 09 report](docs/PHASE_09_INFERENCE_DEMO_REPORT.md) records real bounded CPU measurements and the evidence gate.
 
 Research prototype for academic demonstration. Not validated for operational security use.
+
+## Phase 10 verification
+
+See the [four reproduction levels](docs/REPRODUCIBILITY_GUIDE.md) and [measured evidence](docs/PHASE_10_REPRODUCIBILITY_REPORT.md). Phase 10 uses frozen scores and synthetic inference. Full reconstruction and Phase 11 require separate authorization.

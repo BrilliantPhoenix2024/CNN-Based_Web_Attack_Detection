@@ -21,6 +21,10 @@ Each phase ends at an explicit approval gate. Present tests, status, intended st
 
 Phase 07 uses the [frozen independent evaluation procedure](REPRODUCTION_PROTOCOL.md#phase-07-independent-evaluation-procedure) and the approved Phase 06C checkpoint-selection manifest. The split and encoder selection remain fixed.
 
-Phase 08 follow-up experiments and the separate quarantine diagnostic are recorded in the [baseline and robustness report](PHASE_08_BASELINE_AND_ROBUSTNESS_REPORT.md). Phase 09 requires separate approval.
+Phase 08 follow-up experiments and the separate quarantine diagnostic are recorded in the [baseline and robustness report](PHASE_08_BASELINE_AND_ROBUSTNESS_REPORT.md). Phase 09 was approved after the follow-up review.
 
-Phase 09 uses the frozen checkpoints and previously published metrics in the [local inference demonstration](DEMO_USER_GUIDE.md). The measured synthetic outputs, artifact checks and completion gate appear in the [Phase 09 report](PHASE_09_INFERENCE_DEMO_REPORT.md). Phase 10 requires separate approval.
+Phase 09 uses the frozen checkpoints and previously published metrics in the [local inference demonstration](DEMO_USER_GUIDE.md). The measured synthetic outputs, artifact checks and completion gate appear in the [Phase 09 report](PHASE_09_INFERENCE_DEMO_REPORT.md). Phase 10 was authorized against the corrected Phase 09 commit.
+
+## Phase 10 verification
+
+See the [four reproduction levels](REPRODUCIBILITY_GUIDE.md) and [measured evidence](PHASE_10_REPRODUCIBILITY_REPORT.md). Phase 10 uses frozen scores and synthetic inference. Full reconstruction and Phase 11 require separate authorization.

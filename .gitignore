@@ -136,3 +136,10 @@ dist/
 /artifacts/evaluation/phase09/*
 !/artifacts/evaluation/phase09/demo_manifest.json
 !/artifacts/evaluation/phase09/checksums.sha256
+
+!/artifacts/phase10/
+/artifacts/phase10/*
+!/artifacts/phase10/manifest.json
+!/artifacts/phase10/coverage.json
+!/artifacts/phase10/inventory.json
+!/artifacts/phase10/checksums.sha256

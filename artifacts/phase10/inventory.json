@@ -1,0 +1,1612 @@
+{
+  "groups": [
+    {
+      "id": "protocol",
+      "phase": "00\u201309",
+      "purpose": "Paper analysis, deviations, historical execution and reports",
+      "depends_on": [],
+      "required_for": "1",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        "README.md": {
+          "baseline_blob_sha256": "94753d7c4ee720f1c74c8e4d845c9f3d37728e96444da8bcbd70f5dd68769eaa"
+        },
+        "docs/DATASET_PROVENANCE.md": {
+          "baseline_blob_sha256": "530b4c153f146882c65ff5b6834ee08538465fd4d03f129003d2da95cf1a2909"
+        },
+        "docs/DATASET_SELECTION.md": {
+          "baseline_blob_sha256": "79f556c287273004c74a1ed56031435f66959c38736d2148f7354a84ba862ff7"
+        },
+        "docs/DATA_SPLITTING.md": {
+          "baseline_blob_sha256": "d8f997e4507494dcdc487187864839c59ad23cdbcab6161175d096a4fbe45acf"
+        },
+        "docs/DECISIONS.md": {
+          "baseline_blob_sha256": "58c2c22b2ee114ca35230d567399e04dbaa7083950caeaa2ba0a8529fc72a7f8"
+        },
+        "docs/DEMO_USER_GUIDE.md": {
+          "baseline_blob_sha256": "96cafe35fa3ff8b602ca8be630e47bf08bfced7f0398b60ecfcffd994cb28a29"
+        },
+        "docs/EDA_REPORT.md": {
+          "baseline_blob_sha256": "d4d5aad8e3d946484e52407709f1d08e262d25a51175d52b78617f19fb7e96df"
+        },
+        "docs/FEATURE_ENCODING.md": {
+          "baseline_blob_sha256": "7f06d4fa68e8ccb5dc0662940c3574e4a6257a4489f081a7b28b4b6c97b44ee3"
+        },
+        "docs/GPU_EXECUTION.md": {
+          "baseline_blob_sha256": "7c287472a8ad5942bd9bbf02b3caf9b0e7d0143fd1f7c3ff6ac4ab0efc31893f"
+        },
+        "docs/HARDWARE_BENCHMARK.md": {
+          "baseline_blob_sha256": "38923501de9bdd9c2b0183063d2906790c691c0ae8f2abcb5bc88cf6ba4950cc"
+        },
+        "docs/MODEL_ARCHITECTURE.md": {
+          "baseline_blob_sha256": "0d817edd1a1fe60dabaa5ab22c356c79b58cad8fef6da902dd9f4389733ae9a7"
+        },
+        "docs/OOV_REMEDIATION.md": {
+          "baseline_blob_sha256": "ff16817cab112b2dca4f81a93f9de3cf379ae2cc2d265045cab083dbcf54563b"
+        },
+        "docs/PAPER_ANALYSIS.md": {
+          "baseline_blob_sha256": "7a5bc8063f5c621b6cce0f2558eb0af58558a0616833170c93b03f1577693c38"
+        },
+        "docs/PHASE_00_REPORT.md": {
+          "baseline_blob_sha256": "95deb56ae19c33b38fb9bf65374086ee6d42ef0666cc6412ce646de78e70408e"
+        },
+        "docs/PHASE_01_REPORT.md": {
+          "baseline_blob_sha256": "725ec30d462f0bccedc8d12dea433a4ebe9b76f72868aa6f75fcc73ef08fe9be"
+        },
+        "docs/PHASE_02_REPORT.md": {
+          "baseline_blob_sha256": "ce7a070da6a5d1b3b34eaf662f65e6acf08608ca06bf151524f8281aa43db3f3"
+        },
+        "docs/PHASE_03_REPORT.md": {
+          "baseline_blob_sha256": "7830d4f972cb9c99b53c37e1a977c5b3e0abc82e0c7a455aa829c0cabd2a65ec"
+        },
+        "docs/PHASE_04_REPORT.md": {
+          "baseline_blob_sha256": "124860cca7c0a53e22c3ea043d57ff1eea22d12f682d4efc9e75235b853ec469"
+        },
+        "docs/PHASE_05_REPORT.md": {
+          "baseline_blob_sha256": "ed9558459a61637147874df97271eff19d3d3ada75a1b550d2841e9606af1c33"
+        },
+        "docs/PHASE_06A_REPORT.md": {
+          "baseline_blob_sha256": "0faf4542f1502a228e4650ac8736090a90f7e9f330d7870062926f0b9beb4fff"
+        },
+        "docs/PHASE_06B_REPORT.md": {
+          "baseline_blob_sha256": "b45824fe5e26bcfd54104f61a0ab5bb4a60a186edd7559fcbc2cd491b6f69009"
+        },
+        "docs/PHASE_06C_FINAL_REPORT.md": {
+          "baseline_blob_sha256": "6bdd45e41cd71a671f6b4769d93f1f7c9cfa4f6e5587a8eba51f9d997bc1c251"
+        },
+        "docs/PHASE_06C_REPORT_TEMPLATE.md": {
+          "baseline_blob_sha256": "28ce9f8c43fbed10319c3e7ad69ca10db54ea9fd543172e745ecd3af6fda5d58"
+        },
+        "docs/PHASE_06C_SEGMENT_100_REPORT.md": {
+          "baseline_blob_sha256": "7b71f5d99181ab0c7cff6d19731b223efed54065d88150d06e4a7bdcff21cf80"
+        },
+        "docs/PHASE_06C_SEGMENT_200_REPORT.md": {
+          "baseline_blob_sha256": "d03f00829febbc24cd83a33f78f94dfd5fadd015cafaee1fec03909167125f9e"
+        },
+        "docs/PHASE_06C_SEGMENT_300_REPORT.md": {
+          "baseline_blob_sha256": "f9ce1f07a7155223d4b66c8577323fb43165b51304da6ef5a85da47fbd85a0d1"
+        },
+        "docs/PHASE_06C_SEGMENT_400_REPORT.md": {
+          "baseline_blob_sha256": "9380ef22a8c03cb84eadd665801af97807ffdbb3dcac784aac7b866b2789a037"
+        },
+        "docs/PHASE_06C_SEGMENT_GUIDE.md": {
+          "baseline_blob_sha256": "9df7253d47e13b25a45f6b7d4dc26998d28268fe8aeb05a66de0812e19703c2f"
+        },
+        "docs/PHASE_07_EVALUATION_REPORT.md": {
+          "baseline_blob_sha256": "4da4041f1f7a20e793e8ad1475a2e52c7d8c865613b5c51cfeb91362359f9356"
+        },
+        "docs/PHASE_08_BASELINE_AND_ROBUSTNESS_REPORT.md": {
+          "baseline_blob_sha256": "2c1bc206d897c0a98d155528574aef261d03817a5d6d560ff55a03ef191a0ef6"
+        },
+        "docs/PHASE_09_INFERENCE_DEMO_REPORT.md": {
+          "baseline_blob_sha256": "ee8e9aa92988cfbe6a2c87d2852a4b54496e05c483d08858562a587305d2966e"
+        },
+        "docs/PREPROCESSING.md": {
+          "baseline_blob_sha256": "a56d90d8b4ded6e7ebb2a03800a5db5d4c8f3284c3b8faadb7b6bcab309acbb1"
+        },
+        "docs/PROJECT_ROADMAP.md": {
+          "baseline_blob_sha256": "c7d81c18193465d2207dad967cf70a6ecc5b5748b64e6026bccda65867d7f443"
+        },
+        "docs/REPRODUCTION_PROTOCOL.md": {
+          "baseline_blob_sha256": "8cfb3850fc725efc28f01921d9ea26e5777b69675d86bf766d28e57772585eb8"
+        },
+        "docs/TRAINING_FEASIBILITY.md": {
+          "baseline_blob_sha256": "e975ed8c4a542d6531b56afad49b91c43947352eec2f9445e4c2e6e96a36676c"
+        },
+        "docs/TRAINING_PROTOCOL.md": {
+          "baseline_blob_sha256": "c169fc48870b70de25bc6e6c52c0ffbba486b77ac0ec53d25b8b850d7acef0fd"
+        }
+      }
+    },
+    {
+      "id": "software",
+      "phase": "00\u201309",
+      "purpose": "Python implementation, tests, installation and CI",
+      "depends_on": [
+        "protocol"
+      ],
+      "required_for": "1",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        ".gitattributes": {
+          "baseline_blob_sha256": "cdc19a3561543cbd80cfa3e2cc635c8d04973754d23f6dfe66a95a79ae93788b"
+        },
+        ".github/workflows/ci.yml": {
+          "baseline_blob_sha256": "ca7f66f14f8951edfa979e38ce491a5329eea0ed6cde1da5af407fe69bd5c8d0"
+        },
+        "pyproject.toml": {
+          "baseline_blob_sha256": "5d1f31a43d65fa326d6c644724fb4fa123edc5ec765f8a67343e85964dc61528"
+        },
+        "requirements-dev.txt": {
+          "baseline_blob_sha256": "30931402da969abbf13eb7f87c4187d9bb737209ea5a9471b5a5ad263178c4af"
+        },
+        "requirements-gpu.txt": {
+          "baseline_blob_sha256": "79efa03e4ac090dfff97cebeb3231c4c74bfbd7e5f5ef4e71659d814594eaeda"
+        },
+        "requirements-model.txt": {
+          "baseline_blob_sha256": "efed098dec369031870e170110df46bb53f2f9265a3092fb0a59989d475288b9"
+        },
+        "requirements.txt": {
+          "baseline_blob_sha256": "310256c87a13c21b589531611c8f4db5c972aab9ccf5ea3df7dd8a6254026c9b"
+        },
+        "scripts/.gitkeep": {
+          "baseline_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "scripts/audit_encoded_features.py": {
+          "baseline_blob_sha256": "6f861c57851a445650e9450ef5d02867eced93d831dddeead2a531de3538d858"
+        },
+        "scripts/audit_gpu_pilots.py": {
+          "baseline_blob_sha256": "4ec86f295fe208097452941a161c75ebf7e23b6238e1f748af37b52279916131"
+        },
+        "scripts/audit_gpu_segment.py": {
+          "baseline_blob_sha256": "daff9b07c3f7e04c0fdb6646b06d8d8250a957235ceaa11713eae5ef2d2911e7"
+        },
+        "scripts/benchmark_training.py": {
+          "baseline_blob_sha256": "dd77e77e5f0d8667a10673ecac994048a090f8f132b030f923ba22b30de4ab7f"
+        },
+        "scripts/build_features.py": {
+          "baseline_blob_sha256": "1417ab88489a7475600c008ccca7916c052b3c2272dd9e81ad74bb5d45c8d746"
+        },
+        "scripts/build_model.py": {
+          "baseline_blob_sha256": "f21adead9561bcd836002b37b3eab0503093ea84a1b7ea366227c8ff66bc5b8b"
+        },
+        "scripts/compare_oov_strategies.py": {
+          "baseline_blob_sha256": "749f693b7ba3942b4adbf2de4145b3a8e704589819cc5ca92b82ddbb1da0dbab"
+        },
+        "scripts/demo_inference.py": {
+          "baseline_blob_sha256": "e420bcf3bd7b19b296db81670f7e5e8d26f0adf2b229685f67e0e5eef472d617"
+        },
+        "scripts/download_dataset.py": {
+          "baseline_blob_sha256": "3827ca972434e813551b0b56fbd4af50d4172da8586008ad76c52411b7574176"
+        },
+        "scripts/evaluate_phase07.py": {
+          "baseline_blob_sha256": "9a257fbe611ca4740b997d3a49cc0513e126da463cd3ab455cb9100b15959e3a"
+        },
+        "scripts/phase08_baselines.py": {
+          "baseline_blob_sha256": "8de74ebc23b10f2dcf40417666885f260bbe8069fc09caf39caab261eaf5e1f8"
+        },
+        "scripts/phase08_diagnostics.py": {
+          "baseline_blob_sha256": "a646607bc6c605b6c9bf9a252a5895578304912d78f0415ae642cd79b5d250e8"
+        },
+        "scripts/phase08_sensitivity.py": {
+          "baseline_blob_sha256": "9a753a70ef10d034de1ee600f5b20c4faf8d17d729085cdb38a111c2637e28a6"
+        },
+        "scripts/plot_oov_remediation.py": {
+          "baseline_blob_sha256": "1591ad4f053b74372c3b89b69e154ba81843c54004d6ea6f9c8cb9f3ade538ba"
+        },
+        "scripts/plot_training_benchmark.py": {
+          "baseline_blob_sha256": "0fff3736865c4d56d2278554ba7a703a4621ad08571c82c291392a0501ae8971"
+        },
+        "scripts/prepare_gpu_bundle.py": {
+          "baseline_blob_sha256": "700918ae5c06162720957ddc5b3995818628447fc503b34949ae6687d11add72"
+        },
+        "scripts/preprocess_dataset.py": {
+          "baseline_blob_sha256": "6a36f5489578d4cae634367eb8d33dd4c5b853daa6383d73d9b28c08b6bea797"
+        },
+        "scripts/report_phase07.py": {
+          "baseline_blob_sha256": "41b4bc886cdc3850b17ce2728c340122c1b561c75098b4bc79903274973142eb"
+        },
+        "scripts/report_phase08.py": {
+          "baseline_blob_sha256": "82b90a846d5db2e4a3b6de1b51303443e526b4246d203233a4f9ed8a50b33bde"
+        },
+        "scripts/run_eda.py": {
+          "baseline_blob_sha256": "2771263d55d92b4cad70568d6bc887986d18a6745fcd1b107e9428ed36ca1d87"
+        },
+        "scripts/smoke_train.py": {
+          "baseline_blob_sha256": "f6c3bab273396644d98ee34ab2400b43ad8394ca3cf03345788e4b3ce481f144"
+        },
+        "scripts/split_dataset.py": {
+          "baseline_blob_sha256": "d0af1348c5af3bb234f578e6dd772277246c48fb833c7cede5dc65ca7b70f5f7"
+        },
+        "scripts/streamlit_inference.py": {
+          "baseline_blob_sha256": "79744ba1c131f9cdf7bda15243e45b52669d3504b8ce7cd2790896851db6fc96"
+        },
+        "scripts/train_portable.py": {
+          "baseline_blob_sha256": "f91875b94b822b6cf4d38ae4bca7dc153dcdf114f6656a6e2880692bdb1ef049"
+        },
+        "scripts/transfer_training_results.py": {
+          "baseline_blob_sha256": "ca69e1c94e260a1170a0d8b2af700d48b786a1ec87fe4d358589671176d23561"
+        },
+        "scripts/verify_inference_demo.py": {
+          "baseline_blob_sha256": "14cef38b857fef6ec73d00393929ce9941e180b500a590bd3eeb253c725c48c6"
+        },
+        "src/data/.gitkeep": {
+          "baseline_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "src/data/eda.py": {
+          "baseline_blob_sha256": "244b1ee311c6f1dea134a621417e0b19a93bd08f468d92f640a2516ac7ffa9f0"
+        },
+        "src/data/equivalence.py": {
+          "baseline_blob_sha256": "1fb050cd46f441857f77de48c0342b192eb31c8f7a8d196ddd4cb0ae310973f2"
+        },
+        "src/data/loader.py": {
+          "baseline_blob_sha256": "bdc40b109b08aeb2245cd923d0d455ce05020456b895910bfacc1dd35299def2"
+        },
+        "src/data/scully.py": {
+          "baseline_blob_sha256": "9f734869390869a27f9460b028b81a78197bbbbb8054b773c5a69731f967132e"
+        },
+        "src/data/splitter.py": {
+          "baseline_blob_sha256": "fb2e7f272d48cccea0f9dabaff2dbb551b48a2f56c8e4756bf1542e3fbe04a30"
+        },
+        "src/data/validator.py": {
+          "baseline_blob_sha256": "ff05bf8de6bf3c23c37cbb9d1eaff1faa212d1a619ce44d63d1cb23fab408109"
+        },
+        "src/evaluation/.gitkeep": {
+          "baseline_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "src/features/.gitkeep": {
+          "baseline_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "src/features/bow.py": {
+          "baseline_blob_sha256": "096cd7955d260bacd7b3353c565a673f6fe1bdeea72cea727c468c5db7e1380a"
+        },
+        "src/features/collision_analysis.py": {
+          "baseline_blob_sha256": "297eeaacc6621d8d7dc33b58535972fbdca9ed7f0a3c2bb09a59dac15772eeac"
+        },
+        "src/features/dataset_pipeline.py": {
+          "baseline_blob_sha256": "6d12b84afa0c331ab02def98c03280844f58a4a2eaf43f437842d5a1376379ef"
+        },
+        "src/features/equivalence.py": {
+          "baseline_blob_sha256": "059d23f09ff96965dc2fe41871fb506173088058700ff6e02de4bf45199b1495"
+        },
+        "src/features/figures.py": {
+          "baseline_blob_sha256": "30dde0bb6ea32527e52371d72d9896049d8baa923642666e08eecaba501b9ad5"
+        },
+        "src/features/matrix_encoder.py": {
+          "baseline_blob_sha256": "364bbdf88c74555faac8aeabf87262b130afdb1f15e58adc25b9dd33500bdda0"
+        },
+        "src/features/oov_encoder.py": {
+          "baseline_blob_sha256": "8abe1bf542ee12e044029336439eadd7ce8b4d17cc3c88036552ae83583f0694"
+        },
+        "src/features/oov_independent.py": {
+          "baseline_blob_sha256": "81bdb0a00466c4906c06ae46b51f93d4bd3f965197f7d4c383277d40c16cf346"
+        },
+        "src/features/oov_protocol.py": {
+          "baseline_blob_sha256": "402addca1109b42b7ab48af08682604c46306dbace98c780b6bb7aecf48f99b5"
+        },
+        "src/features/vocabulary.py": {
+          "baseline_blob_sha256": "219bba26e2081fc9970d0ed08ca49e512b3a7384c9bbb0fb23c5dd9a9c2b1d53"
+        },
+        "src/inference/.gitkeep": {
+          "baseline_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "src/models/.gitkeep": {
+          "baseline_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "src/models/cnn.py": {
+          "baseline_blob_sha256": "8744f4d61c60a52b29004229ecba360003cf01f426de032fd05b31abc3fef2ff"
+        },
+        "src/models/configuration.py": {
+          "baseline_blob_sha256": "4424dfbb928638b105f5dc4848e857553f5e1e420bfdadcaea256863e1417757"
+        },
+        "src/models/demo_examples.py": {
+          "baseline_blob_sha256": "f88cc466f9a86319c91bd7250613d868ba591bd7b9b189076bc386280eb021a3"
+        },
+        "src/models/inference.py": {
+          "baseline_blob_sha256": "ca72e59ae70007b6d6b870047e1516e36cb5a96ca8e57ab30bbc29d106bb8be7"
+        },
+        "src/models/inference_registry.py": {
+          "baseline_blob_sha256": "39f24974efa196452a5ff0961ab0b1dc621aa3755b4d2e53e8096b9d6939017d"
+        },
+        "src/models/model_factory.py": {
+          "baseline_blob_sha256": "dc0de63cd64cae0777a9dc5cacb29f1e2295141a2b489798a48eb0c138d3c533"
+        },
+        "src/models/resources.py": {
+          "baseline_blob_sha256": "6489caab5dd6deb545d106f5b1c402e29f84ecaa077d25d86e0afcd11b88bec7"
+        },
+        "src/models/visualization.py": {
+          "baseline_blob_sha256": "ec537186e1fccf393e5606eb66f9a189a08bd7b1b739acbfea391fbe9656c621"
+        },
+        "src/preprocessing/.gitkeep": {
+          "baseline_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "src/preprocessing/http_parser.py": {
+          "baseline_blob_sha256": "5f15c77b0f58292a71e6a3969eb8420e444d54bd25cf03d30734bf775e99b1d3"
+        },
+        "src/preprocessing/normalizer.py": {
+          "baseline_blob_sha256": "af8e2f461e6d587e651ee53380f0f21d0333142e88592697782481b79c4f17a9"
+        },
+        "src/preprocessing/pipeline.py": {
+          "baseline_blob_sha256": "d2153b7f2854f43bc12f386a37e4cec570534b6678f1f8bedd8d755f9bb3b534"
+        },
+        "src/preprocessing/token_audit.py": {
+          "baseline_blob_sha256": "a1e5a603ec0717467ca264186232182705075a98b9ef3e74ea58efccfc41fd0d"
+        },
+        "src/preprocessing/tokenizer.py": {
+          "baseline_blob_sha256": "063832cedf62a069b16cfd79424e67691cd1857ea964f89215263565d29c9eec"
+        },
+        "src/training/.gitkeep": {
+          "baseline_blob_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "src/training/audit_artifacts.py": {
+          "baseline_blob_sha256": "3d373d175f958acd3766ab83fb09532bceeb7ec074bc03639394ea9877f7e742"
+        },
+        "src/training/batch_loader.py": {
+          "baseline_blob_sha256": "7a53f2332e44f1b337aa7f7bfa0609b3846b4847ba35fe207da31ad1076e1ff8"
+        },
+        "src/training/benchmark.py": {
+          "baseline_blob_sha256": "9c1604d5cbd2b2a5563c9e8c109a249255d5d4bf2fc8be12a65eb386673d9471"
+        },
+        "src/training/benchmark_hardware.py": {
+          "baseline_blob_sha256": "5d8c435fbe88939e7d2a988c80d64f96ec2ca3b76ff4c6ab86d75bd4a6372d33"
+        },
+        "src/training/portable_data.py": {
+          "baseline_blob_sha256": "a8d3238f1ce1db40ba2b848015e40778550cb4d61df49e8323e2ab1c657a487c"
+        },
+        "src/training/run_store.py": {
+          "baseline_blob_sha256": "360c37881cc451759646aba335a91591c64e0f19fdb468d0829a031e6e79c71a"
+        },
+        "src/training/runtime.py": {
+          "baseline_blob_sha256": "a57323aeb5214b8d71fe3198f71779f8d105edd0c8184b115357ff53bc2b5d14"
+        },
+        "src/training/smoke.py": {
+          "baseline_blob_sha256": "959fb8258fc9f1394af318851623a5de8ec7cca4fd6a38aa7eaf2998129ca6a9"
+        },
+        "src/training/transfer.py": {
+          "baseline_blob_sha256": "0ae5360cdd7a1178f6a41eab2003f1f1f8eaf67bc5f188593bc487387f5e7141"
+        },
+        "tests/conftest.py": {
+          "baseline_blob_sha256": "c834c011a1c155d7ca0ae02bcef540ae33c56d1668032aea246f4001c3923ff0"
+        },
+        "tests/test_batch_loader.py": {
+          "baseline_blob_sha256": "d014ff58abc00d2c1cead0e15089c816424488b78f1d7881fa677cf31c9b48d3"
+        },
+        "tests/test_bow.py": {
+          "baseline_blob_sha256": "38457c5ccecbf57ca77be7212abad577282a25d43992d7aed8a1b109156fc0a6"
+        },
+        "tests/test_data_splitting.py": {
+          "baseline_blob_sha256": "19e83843f42ab878a963815be8321c6b43f8205b143bbad73ad50775de7a0393"
+        },
+        "tests/test_dataset.py": {
+          "baseline_blob_sha256": "ecb69a7a20ad157a14824e74ccbf2599fbd1e094e41542eaa345b67a929137dc"
+        },
+        "tests/test_eda.py": {
+          "baseline_blob_sha256": "a47f01d527d6e16357fc6202145557dcebb4190bad2c11517cb6db1ecdd8e984"
+        },
+        "tests/test_encoded_equivalence.py": {
+          "baseline_blob_sha256": "fac7ec946cbeb7ff545f9898dc39cbbb48d6a02a15e93b83abf219395fdc29ee"
+        },
+        "tests/test_equivalence.py": {
+          "baseline_blob_sha256": "57302d41589395e5bfb3545a223f297ab85632ae387d85612ba82eaf016ec480"
+        },
+        "tests/test_feature_pipeline.py": {
+          "baseline_blob_sha256": "1ff5176626c70f9bba109e8a12b66d8390035c177673815a7739cfca3773f565"
+        },
+        "tests/test_gpu_segments.py": {
+          "baseline_blob_sha256": "5468d0c3000282683451363dc14082fea091f2c3033deca7a0210e5b16f99a37"
+        },
+        "tests/test_http_parser.py": {
+          "baseline_blob_sha256": "c38a1d776bad45e437436c7d8b6dfeb1b1e4c95b1af9e87e62aaf0211904c3db"
+        },
+        "tests/test_inference_demo.py": {
+          "baseline_blob_sha256": "234f58a6115532fe2fc842c43a72386c177820c33984d7bbb8c9a116276a9f2b"
+        },
+        "tests/test_matrix_encoder.py": {
+          "baseline_blob_sha256": "2ef0f9780526835beeaa2fdd653315e41e098bf0e65692c0a701738ad3e94c0a"
+        },
+        "tests/test_model.py": {
+          "baseline_blob_sha256": "472043afa9feafe4a4250768474ae147043a60878c1c994870e438e0485405e0"
+        },
+        "tests/test_model_configuration.py": {
+          "baseline_blob_sha256": "b63b80db5ceeeb1773a88c771942e26556c9c4210f82a9781b80b42fa56adedd"
+        },
+        "tests/test_model_factory.py": {
+          "baseline_blob_sha256": "90d450a8c9a451d9e03c7e7616e556727b0f9b545702f634f45aafa6c7bb3f62"
+        },
+        "tests/test_model_serialization.py": {
+          "baseline_blob_sha256": "e74fa276f8f43e084d0a732e4eacbafe2a1d64066fd4068ede6b46b0de0c86e8"
+        },
+        "tests/test_normalizer.py": {
+          "baseline_blob_sha256": "84eb083bf481c29ffba22a1e8e3647bed20dc4727bd1d34fbcaf12685e331567"
+        },
+        "tests/test_oov_remediation.py": {
+          "baseline_blob_sha256": "029ba1d0e94c3c38fd0ed30aca60404833563a0190f1276832f5dfa1e5b0fc69"
+        },
+        "tests/test_phase00.py": {
+          "baseline_blob_sha256": "85bfb67a5a4608dbb2645c4e11e27b87adbaaf3505b5f7985ae24e27bbdfb6e7"
+        },
+        "tests/test_phase07_evaluation.py": {
+          "baseline_blob_sha256": "ca29d7a23abd9c7520f191099401708839711b6c7ce7e282774990a0ab6bc825"
+        },
+        "tests/test_phase08.py": {
+          "baseline_blob_sha256": "574ab32a2010474ab5e2d7971bb5bf8b5a2c90de4aedf2e273c73436a29018bf"
+        },
+        "tests/test_portable_training.py": {
+          "baseline_blob_sha256": "9f9059da5dd5c1fadeec72c02dd49694aa0ac16e1cc641ddda0124295bb012eb"
+        },
+        "tests/test_preprocessing.py": {
+          "baseline_blob_sha256": "22f2e6739abb95b89872d910b9f32e1669cd21a639d0ab35899a782b473e1388"
+        },
+        "tests/test_scully.py": {
+          "baseline_blob_sha256": "ac2c4c67570c04359aeb028b267dbe15b69859c5e7e17d8fcf16c98525572a16"
+        },
+        "tests/test_smoke_training.py": {
+          "baseline_blob_sha256": "8c3c7c8e1b6e30dcefdfd901473bfcaf79f5e7cef800f3849d14964d96296e25"
+        },
+        "tests/test_tokenizer.py": {
+          "baseline_blob_sha256": "c44c34f5104229d3ba2ce31955cdace305598cf4910c6aea16f11a28475d735c"
+        },
+        "tests/test_training_benchmark.py": {
+          "baseline_blob_sha256": "34a12141baf21cee51e1a0b5a53bb8f5350dc4a7f14b6239d35563ed7e0f641f"
+        },
+        "tests/test_vocabulary.py": {
+          "baseline_blob_sha256": "9afe05fa9a4e267219e48908aebf6bed18ab0e69b924e516f8ff871d821d02ef"
+        }
+      }
+    },
+    {
+      "id": "config",
+      "phase": "02\u201306",
+      "purpose": "Tokenizer, representation, network and training settings",
+      "depends_on": [
+        "software"
+      ],
+      "required_for": "1",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        "configs/cnn.yaml": {
+          "baseline_blob_sha256": "956c380d841ae74ff4846a6b7e721f1042f3edb9cca56cf8d771d26c460517f2"
+        },
+        "configs/data_split.yaml": {
+          "baseline_blob_sha256": "f0c5c893337d8d8ad484bf2035bae7979035307ed8ed6487aa6c12f5facd1d1d"
+        },
+        "configs/experiment_a_200.yaml": {
+          "baseline_blob_sha256": "a618823e6c1d2b23e8d4391409b844f3f409d650152345c5d192b5428f27df58"
+        },
+        "configs/experiment_a_400.yaml": {
+          "baseline_blob_sha256": "e0fab529baa901e9a8822c0d919ce1621e3fb6038cbee8991517ecdbb2a0c3dd"
+        },
+        "configs/experiment_d_200.yaml": {
+          "baseline_blob_sha256": "4f761e3b34b020761b98c23b1eaafbe119d37128d015d610d4a3f30a02416309"
+        },
+        "configs/experiment_d_400.yaml": {
+          "baseline_blob_sha256": "5c5215b37e54d4bf64c303a281dfc3205a2b49897687643550578cfc54674981"
+        },
+        "configs/features.yaml": {
+          "baseline_blob_sha256": "b360932fbfdca85aa28b74e6c44d867e3cc6e4d6e44900e21d663236f56ed91d"
+        },
+        "configs/oov_experiments.yaml": {
+          "baseline_blob_sha256": "ba4e21d940945b709c850597331c57e35e6d6b6c63c3e7a7d61307a253f38689"
+        },
+        "configs/preprocessing.yaml": {
+          "baseline_blob_sha256": "53dc913cde3e557c3ec6944f18b404fb08fb28f6662dd5fcd35614b8c4e744d0"
+        },
+        "configs/reproduction.yaml": {
+          "baseline_blob_sha256": "d266a182dc3c9ba67e0af9899d12e6d587a0b4c6cf41a1967186e83f7483d131"
+        },
+        "configs/training_benchmark.yaml": {
+          "baseline_blob_sha256": "c4f47b6092957897e6cacabdfd89abd92f0daae90dbb346c84e683dc4df3efc7"
+        }
+      }
+    },
+    {
+      "id": "data",
+      "phase": "01\u201302",
+      "purpose": "Provenance, duplicate isolation, quarantine and frozen membership",
+      "depends_on": [
+        "protocol"
+      ],
+      "required_for": "3",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        "artifacts/data/dataset_manifest.json": {
+          "baseline_blob_sha256": "e1d2bc6d5c3bd2248f59710af373799a16c9cbcd4228d12142323e9bfec3f256"
+        },
+        "artifacts/data/split_integrity_report.json": {
+          "baseline_blob_sha256": "033911f926c09b63c116705aaa6b1d2dcebca83e7da278d264dc9dd3c4ed7148"
+        },
+        "artifacts/data/split_manifest.json": {
+          "baseline_blob_sha256": "cf6edb402766b0265f0dab820e004f17340cb21410dcd5c30c5b40f16c7e65f1"
+        },
+        "artifacts/data/validation_report.json": {
+          "baseline_blob_sha256": "edefd1e9565cd271636203fb5f9a2967ddc98862fc0fa77469fd357e330375fe"
+        },
+        "artifacts/eda/dataset_statistics.json": {
+          "baseline_blob_sha256": "8eb18dcbf7cbfb2b8b9ababd372fad3c68c068a74ac2be6327e5c6bfd56b8ae9"
+        },
+        "artifacts/eda/equivalence_report.json": {
+          "baseline_blob_sha256": "91a13b769131b262089f02f6e85a1bac3242d16afaf022c68a0aca91445c1339"
+        },
+        "artifacts/eda/figures/01_classes.pdf": {
+          "baseline_blob_sha256": "9430388453c415a9d45d46787cd0caa0c857439407e77b4a013de8e1230272f4"
+        },
+        "artifacts/eda/figures/01_classes.png": {
+          "baseline_blob_sha256": "30597631f146e7d765afcaa48ea1051755b591ec347f7edd87e91b3ecaf28665"
+        },
+        "artifacts/eda/figures/02_methods.pdf": {
+          "baseline_blob_sha256": "b68961147630908428c98884c5771d29341c481fb9bc1fd68e379f39f176e70e"
+        },
+        "artifacts/eda/figures/02_methods.png": {
+          "baseline_blob_sha256": "e5123a424cbd72b4631e793d4db6df9337ef7a9b3e659a7e7d1d378aa21ac2c4"
+        },
+        "artifacts/eda/figures/03_methods_by_class.pdf": {
+          "baseline_blob_sha256": "660c580675176d0ad7f74c123a9e93b3f8c2eeb326b0481f96a9364997c0aec4"
+        },
+        "artifacts/eda/figures/03_methods_by_class.png": {
+          "baseline_blob_sha256": "1c0e441458093feced77a480ba211c4af8e8c44673f273676c11a452be9b4d7b"
+        },
+        "artifacts/eda/figures/04_request_length.pdf": {
+          "baseline_blob_sha256": "0bbd5e2b7eb55d3f09ee2c2b580f07eb2c9f5e92a63938bb2ec40097bdf44cbf"
+        },
+        "artifacts/eda/figures/04_request_length.png": {
+          "baseline_blob_sha256": "75609af50b63ca0bacc89a24c7505fcba5053edd9fe5cbc0ce22dc2e4de1215f"
+        },
+        "artifacts/eda/figures/05_url_length.pdf": {
+          "baseline_blob_sha256": "d7acb08ab26d7668df1bfecdf1b059df6906e9afba53df0a1836d06644305140"
+        },
+        "artifacts/eda/figures/05_url_length.png": {
+          "baseline_blob_sha256": "214d8f7b9e3eb0414cebc6fd2810aa86661a64c13068ea659640b8c551dccf89"
+        },
+        "artifacts/eda/figures/06_payload_length.pdf": {
+          "baseline_blob_sha256": "f2aec51a2a673ef9ce2fdfb786b434e725e8357eb72ddcaa71a049374e4a2ee8"
+        },
+        "artifacts/eda/figures/06_payload_length.png": {
+          "baseline_blob_sha256": "d4509c7a7e2462534f6da2ce3a8404876f0714e31708a6037601576469ac7ecf"
+        },
+        "artifacts/eda/figures/07_parameter_count.pdf": {
+          "baseline_blob_sha256": "9e03e7a23a2808ec61f6921dea9f078a22044d9473fe3fb0a6e4e21f7e0a0841"
+        },
+        "artifacts/eda/figures/07_parameter_count.png": {
+          "baseline_blob_sha256": "ea184498ecee51d55ef310fd6bbd5e56a6834ce0360299abee38a755f2486905"
+        },
+        "artifacts/eda/figures/08_components.pdf": {
+          "baseline_blob_sha256": "7c4f1acf7a7b41701435b0b917f9fc1d354bd9aab7040431e41d850e918887cd"
+        },
+        "artifacts/eda/figures/08_components.png": {
+          "baseline_blob_sha256": "ada3bd3d3b293ec2a979396e438ae83b6abd46cc50bde139ec31e0b00008e6b0"
+        },
+        "artifacts/eda/figures/09_equivalence.pdf": {
+          "baseline_blob_sha256": "8734df8177889772a73f28ca80cd0a7aca28c2c572d3c4bebeda8b43882cf6ac"
+        },
+        "artifacts/eda/figures/09_equivalence.png": {
+          "baseline_blob_sha256": "f15778583396d8c78fa3eac76e3864575ceb76318858233d998e8167de25caa1"
+        },
+        "artifacts/eda/figures/10_split_sizes.pdf": {
+          "baseline_blob_sha256": "88ccd2650c0684043fb592462005cd751c73ceaca6cac991403016be935f4ba8"
+        },
+        "artifacts/eda/figures/10_split_sizes.png": {
+          "baseline_blob_sha256": "bd01c6f8200821e7ab3bff8428fc3bcb19dd435169e742fea168a24d176ba1f3"
+        },
+        "artifacts/eda/figures/11_split_classes.pdf": {
+          "baseline_blob_sha256": "44a4e1abf0025f2c31bb1dad204ef5c51a506e9e6fa1ac74e1c72b76b4bf2882"
+        },
+        "artifacts/eda/figures/11_split_classes.png": {
+          "baseline_blob_sha256": "3c86eb404d856d9c19153b237d689b5a1e4e51e3573ca93da05197564ecf2f54"
+        }
+      }
+    },
+    {
+      "id": "encoding",
+      "phase": "03\u201304B",
+      "purpose": "Preprocessing, overlap, OOV, dictionary and hashing decision",
+      "depends_on": [
+        "data",
+        "config"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        "artifacts/features/checksums.sha256": {
+          "baseline_blob_sha256": "2ebf84de512bc0fb1e5968abeaf7985ea329c9151e0ce94bee4356e84f62116c"
+        },
+        "artifacts/features/coverage_report.json": {
+          "baseline_blob_sha256": "d5876e3c9b628c54ea4f881ae0fa9e95bc8ff0d719b6f256139bc417ba180f11"
+        },
+        "artifacts/features/encoding_manifest.json": {
+          "baseline_blob_sha256": "73201fc69aab8de8a76f914c12fbb002dcc6a90a7639c207e39f0c869e02c152"
+        },
+        "artifacts/features/equivalence_report.json": {
+          "baseline_blob_sha256": "322c39bf08ca83f9aa57a2f113fddf946417afac0f51c13b392260be995a0d1a"
+        },
+        "artifacts/features/feature_metadata.json": {
+          "baseline_blob_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c"
+        },
+        "artifacts/features/figures/01_vocabulary_frequency.pdf": {
+          "baseline_blob_sha256": "d49f7a39d7b61907080af41ba8e6b67063774810770ff880abf7352bb303e7e7"
+        },
+        "artifacts/features/figures/01_vocabulary_frequency.png": {
+          "baseline_blob_sha256": "b4a82c062c93fe3e81fe97c051c61f6d38e5ac73a1b333288f25246300ce5bc7"
+        },
+        "artifacts/features/figures/02_coverage.pdf": {
+          "baseline_blob_sha256": "f92fd250b8f7e37a004ef792e5514a2de5fcf01ec33253de8a0f024e89cbac7c"
+        },
+        "artifacts/features/figures/02_coverage.png": {
+          "baseline_blob_sha256": "448dad920aa6565224b08f2f135babfbc0fa4ff997a9a9123de94c23e4326516"
+        },
+        "artifacts/features/figures/03_oov.pdf": {
+          "baseline_blob_sha256": "82a65be429918b3ed12497c89065ecc6ac6aa0cdef2f2b2ab9f94823ca98602f"
+        },
+        "artifacts/features/figures/03_oov.png": {
+          "baseline_blob_sha256": "843b124393ba62c328b431feafe8b38897d0d0b912c1bfdccecfc46a6e51dbe8"
+        },
+        "artifacts/features/figures/04_active_features.pdf": {
+          "baseline_blob_sha256": "4ce58d5ee25761ab5ae514995a5790b5fcd60d708f21192840f25dc27333ecbf"
+        },
+        "artifacts/features/figures/04_active_features.png": {
+          "baseline_blob_sha256": "695871ed9bd6b8bcfa96c695f0463bf91e394dbbe80f53cbd61e5871e3d55bce"
+        },
+        "artifacts/features/figures/05_sparsity.pdf": {
+          "baseline_blob_sha256": "9ccec4bcb50164ff3a48ce7879ca7cea313d6657e443f07ab59b8cb5db381a75"
+        },
+        "artifacts/features/figures/05_sparsity.png": {
+          "baseline_blob_sha256": "6aaeb347dc60b8a36bb4ed68926b6b5db34d3207f7e2f8b064b5b779297c8cef"
+        },
+        "artifacts/features/figures/06_normal_matrix.pdf": {
+          "baseline_blob_sha256": "946197f1fcad3af31df82ba49481ca002ee4f5236133534b1cd3b5e0b5e671b2"
+        },
+        "artifacts/features/figures/06_normal_matrix.png": {
+          "baseline_blob_sha256": "4be5407971e93a10d91f53e18f2ea4ef20e15759f14bea81d666aada7bc8e3d6"
+        },
+        "artifacts/features/figures/07_anomalous_matrix.pdf": {
+          "baseline_blob_sha256": "963b82df5f941c5f7b4e868a0b0e7859e2afb308a813c156dce2c7c2cd854dd1"
+        },
+        "artifacts/features/figures/07_anomalous_matrix.png": {
+          "baseline_blob_sha256": "b809425ed4dd29021ebeb2beafb88141c19829e353674939f06a8896ba49e396"
+        },
+        "artifacts/features/figures/08_capacity.pdf": {
+          "baseline_blob_sha256": "7a54a7520658c2f604dc09248527f95889ac5ebb2d232239fb058c451c4e829e"
+        },
+        "artifacts/features/figures/08_capacity.png": {
+          "baseline_blob_sha256": "996fa7e653be8c0a9a82a3ce43a092fd2147493299375ab413df3bc601c034b7"
+        },
+        "artifacts/features/figures/09_collisions.pdf": {
+          "baseline_blob_sha256": "5911b0183e432fdb33946706cda494bb937d0d905699f7f99910a1ae397d14f8"
+        },
+        "artifacts/features/figures/09_collisions.png": {
+          "baseline_blob_sha256": "6fd3911dca476efb41eb73a4a504fe8aada18912c3d6689bb5569a8a5f66265c"
+        },
+        "artifacts/features/original_baseline/reference.json": {
+          "baseline_blob_sha256": "37191923b4df67ef8e064aa71302dea2a7a22b149ac8d73948391d71e7834d1f"
+        },
+        "artifacts/features/remediation/candidate_comparison.csv": {
+          "baseline_blob_sha256": "3e4174b21e7e629bbf56ed97b2944e7b45f91aad6241f90cf3c7382d330b4aa8"
+        },
+        "artifacts/features/remediation/checksums.sha256": {
+          "baseline_blob_sha256": "2b70390fca6c84213b80ae6cc66099512884e2ab0ee48c47a9e0ffb9853b5610"
+        },
+        "artifacts/features/remediation/development_results.json": {
+          "baseline_blob_sha256": "500e4e80eb923580cc1d40b3d505f6ae68bf35398343d3c264efef4d31aa313c"
+        },
+        "artifacts/features/remediation/figures/01_development_collisions.pdf": {
+          "baseline_blob_sha256": "359980ea281b252cbb9e68f93b05e3e21b6a715086719dbafb8be955ca16dbdd"
+        },
+        "artifacts/features/remediation/figures/01_development_collisions.png": {
+          "baseline_blob_sha256": "3298f90b90d096647539cfd69e3748641df9b2381bcb0634d3e0341f0af4e03e"
+        },
+        "artifacts/features/remediation/figures/02_ambiguity.pdf": {
+          "baseline_blob_sha256": "d8179e7c6e42099f683c25bd58f872143328f60c0bbb6b5ce8b062047d19bb52"
+        },
+        "artifacts/features/remediation/figures/02_ambiguity.png": {
+          "baseline_blob_sha256": "4796e0a85313228304847b5604408c82d820b8a35347615d9312c83c0e9d7805"
+        },
+        "artifacts/features/remediation/figures/03_capacity.pdf": {
+          "baseline_blob_sha256": "9e45bc958158e3d9b21cbe09d6c0b6cc1eb820664ec6aa3332ab6724c07a4fe0"
+        },
+        "artifacts/features/remediation/figures/03_capacity.png": {
+          "baseline_blob_sha256": "fef1764b44ec153c6b852bb359ca13bc6a8a7e588f9f8fea8103da7cee01c826"
+        },
+        "artifacts/features/remediation/figures/04_coverage.pdf": {
+          "baseline_blob_sha256": "ca696785ddbd9e6b9196c7fb3c4c7c65233ece06a292b9b366754fe9e2634e38"
+        },
+        "artifacts/features/remediation/figures/04_coverage.png": {
+          "baseline_blob_sha256": "22236df29f1b34f9195f39d815dc91f6c94927d1f0ad8bd80d016ea508409ce7"
+        },
+        "artifacts/features/remediation/figures/05_utilization.pdf": {
+          "baseline_blob_sha256": "7b9833649e9f0142911074617d803a279621d840ea5092448d10c7a120095c2b"
+        },
+        "artifacts/features/remediation/figures/05_utilization.png": {
+          "baseline_blob_sha256": "cca7d398d7217941e13811c34926c54c2d2b777cb2cccc09f3307b4255c25800"
+        },
+        "artifacts/features/remediation/figures/06_memory_runtime.pdf": {
+          "baseline_blob_sha256": "13aed7a7c74e1e0196505c692ecba0ac4c8563904464a7dc6c084fdfc5ee3705"
+        },
+        "artifacts/features/remediation/figures/06_memory_runtime.png": {
+          "baseline_blob_sha256": "7e202a1d499640f973334561039f2eb75e23194e992b2f4dcebecd6f64ea658e"
+        },
+        "artifacts/features/remediation/figures/07_independent.pdf": {
+          "baseline_blob_sha256": "b5308e538bafdc19ed9f42d83456a346aefd970e98823c55711bdd3e99dca83a"
+        },
+        "artifacts/features/remediation/figures/07_independent.png": {
+          "baseline_blob_sha256": "8ddc71946c03c63e7fbe87f4a1957bb5586abf9e84767936addd03f890c4edb5"
+        },
+        "artifacts/features/remediation/implementation_seal.json": {
+          "baseline_blob_sha256": "7a37408fe544d7f5d03642cac337e4cf04a7b7c19d87017948e5fdbd3d970aa5"
+        },
+        "artifacts/features/remediation/independent_audit.json": {
+          "baseline_blob_sha256": "903a0d7d45c6ccc59d1b274989a66a0bb51048287fa5f07acd960accec59c4c4"
+        },
+        "artifacts/features/remediation/selected_encoder.json": {
+          "baseline_blob_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c"
+        },
+        "artifacts/features/remediation/selection_decision.json": {
+          "baseline_blob_sha256": "cdfd77579540b9ed2334dc9d2d2e8832c9cb23badd7ae043560660efb16c49d0"
+        },
+        "artifacts/features/vocabulary_statistics.json": {
+          "baseline_blob_sha256": "9e1aedd75134962d24e0fe71cd6859abd3209c53c7ffca9fd3b3fed64ed12656"
+        },
+        "artifacts/preprocessing/checksums.sha256": {
+          "baseline_blob_sha256": "fea43d1651590d47a40a7f4fc10c3e9091eab3c885a7e2145d6d20ff0276b237"
+        },
+        "artifacts/preprocessing/equivalence_report.json": {
+          "baseline_blob_sha256": "ca99829a1ef43788c5acbded5592249bd40ff6fc692bd91346401219c783c8d8"
+        },
+        "artifacts/preprocessing/preprocessing_manifest.json": {
+          "baseline_blob_sha256": "1857c9b52ebb9ee69636d8bb68c4dffcfa3401f2d1e125be4a45ed004db79abe"
+        },
+        "artifacts/preprocessing/statistics.json": {
+          "baseline_blob_sha256": "60e3d567531bf4f23bc7f1d73e3b628b660da658ffb87152db2ef1d197441cfe"
+        }
+      }
+    },
+    {
+      "id": "pilot",
+      "phase": "05\u201306B",
+      "purpose": "Architecture, feasibility and pilot evidence",
+      "depends_on": [
+        "encoding"
+      ],
+      "required_for": "4",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        "artifacts/benchmarks/batch_benchmark.csv": {
+          "baseline_blob_sha256": "cd81df8c929db86cf647ce289a040b49253b8eff51f4d310b4ef8e175a0abf55"
+        },
+        "artifacts/benchmarks/checksums.sha256": {
+          "baseline_blob_sha256": "5469e654ae77b989db507aad06ba033f7e174ab05ce863e70ce5ad71cc2e9aac"
+        },
+        "artifacts/benchmarks/figures/01_throughput.pdf": {
+          "baseline_blob_sha256": "a1083f9b6e63568a3a7bd3e4a892652147ee0b1ea25a80ce379afddf6764cf00"
+        },
+        "artifacts/benchmarks/figures/01_throughput.png": {
+          "baseline_blob_sha256": "381c501aef4c2ab53f64d023a74c18102e4817bc7fbc68293f2a82120badfeef"
+        },
+        "artifacts/benchmarks/figures/02_memory.pdf": {
+          "baseline_blob_sha256": "602aed7a43789619e71a9ea9b8fd15c9676db2e0a5a6394be25c5d3890ffff87"
+        },
+        "artifacts/benchmarks/figures/02_memory.png": {
+          "baseline_blob_sha256": "72ab8a0c00aeea24a23b41497e496ea2680c22b8db9ffac640b9130e2ff2fa3a"
+        },
+        "artifacts/benchmarks/figures/03_track_time.pdf": {
+          "baseline_blob_sha256": "3253747b1b4840b40fc7b07628f3417caf3c17e5ea6ab0efec4c0d7cc75b6f15"
+        },
+        "artifacts/benchmarks/figures/03_track_time.png": {
+          "baseline_blob_sha256": "742a1efd19110e3ccc2618e5e36a126f3700aa9864767ea8ce4d2769d023e763"
+        },
+        "artifacts/benchmarks/figures/04_pipeline.pdf": {
+          "baseline_blob_sha256": "aebfff2d7c6a858c8b0f2d97aeb3f10e0fb316f2fa3f653090e353d7659e5fd2"
+        },
+        "artifacts/benchmarks/figures/04_pipeline.png": {
+          "baseline_blob_sha256": "dbec18b61c928618fe389de87fa37065bbec7afb033bcb9afd5a5f3f7295208d"
+        },
+        "artifacts/benchmarks/figures/05_duration.pdf": {
+          "baseline_blob_sha256": "982a710f16466c0631bd86e0656813ad04843dbf2c1ade170fe232b614e2a3f0"
+        },
+        "artifacts/benchmarks/figures/05_duration.png": {
+          "baseline_blob_sha256": "66b6844d877b786e0171bf9c967a85cbc91770f863c8250fae6a69e49b862ff5"
+        },
+        "artifacts/benchmarks/figures/06_hardware.pdf": {
+          "baseline_blob_sha256": "5035a07f5e0e9a1f55d738b5d3eb3c14559f3e435fd952344bba57090140fb5d"
+        },
+        "artifacts/benchmarks/figures/06_hardware.png": {
+          "baseline_blob_sha256": "a15fd25a0f89cb063c31bb47a30e19856b467badec51152e17268adac0abc8f1"
+        },
+        "artifacts/benchmarks/hardware_report.json": {
+          "baseline_blob_sha256": "d876bab0c80de740ef55d79286a8ce0a8c0dd135c80fdde80b040b07ef237841"
+        },
+        "artifacts/benchmarks/resource_report.json": {
+          "baseline_blob_sha256": "6aa4d7e70c13f433b697759e33802ace265b42dee772ea6c44e98d5cca9bf987"
+        },
+        "artifacts/benchmarks/training_cost_estimates.json": {
+          "baseline_blob_sha256": "8ecd0836027ab13c03f13365ecd6bdcd81ab37f15ca6a1d79757f898db4f14b6"
+        },
+        "artifacts/models/architecture.pdf": {
+          "baseline_blob_sha256": "e3d6daef5eb4d7c053a1260ad7f8cbb79c11aa80ae708f916961e06fd0867899"
+        },
+        "artifacts/models/architecture.png": {
+          "baseline_blob_sha256": "9f6f4991e656ac1d953f35a7228044c3481d0bb8c28825ea64d20b25a4bc0187"
+        },
+        "artifacts/models/gpu_pilot_curves.pdf": {
+          "baseline_blob_sha256": "60c9304bf479f4a049207a0fa34ce8eeb60d2072477ffe9fd692564d08ef4f15"
+        },
+        "artifacts/models/gpu_pilot_curves.png": {
+          "baseline_blob_sha256": "6eaa24c9af44c43d6cfcd01eb315e4a3132e4bc3a48ddf39be24bb6e5cd4e828"
+        },
+        "artifacts/models/gpu_pilot_report.json": {
+          "baseline_blob_sha256": "716ac8183bffbd94b26a322e83ffa4a691e1e3245466e1a6ae32a84e5c682721"
+        },
+        "artifacts/models/model_metadata.json": {
+          "baseline_blob_sha256": "cd98d25b6a93cf48309933dd6d7cc5607c2640b872630e444c35d9ad19d2e63d"
+        },
+        "artifacts/models/model_summary.txt": {
+          "baseline_blob_sha256": "b1023f4b503d8e010816a4df82274149fc01674703cb1c49f78f959a20334cae"
+        },
+        "artifacts/models/resource_report.json": {
+          "baseline_blob_sha256": "236504d630bee0822003c7405e99b34051d0628b25fff6eb54982dac8956a80a"
+        },
+        "artifacts/models/smoke_training_report.json": {
+          "baseline_blob_sha256": "5cc8a325e1f91cec13fb42320af1c571a6d8c40b4e82aeecd72f678ac63937b0"
+        }
+      }
+    },
+    {
+      "id": "selection",
+      "phase": "06C",
+      "purpose": "Training histories, optimizer observations and eight roles",
+      "depends_on": [
+        "pilot"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        "artifacts/models/phase06c/final_checkpoint_selection.json": {
+          "baseline_blob_sha256": "f158ba79bdb5b48de1d157fa0e930a6dca2340f14caf81ad6f0e7fce1213923a"
+        },
+        "artifacts/models/phase06c/segment_100_audit.json": {
+          "baseline_blob_sha256": "1062277e263f867f21eaa45b10265e41667c13cdcc87eacd6ce561013d1b3693"
+        },
+        "artifacts/models/phase06c/segment_100_curves.pdf": {
+          "baseline_blob_sha256": "fedc7b105b412f6424e16ac6f624b37cb01a6d039c343ea425622bcc4f25b7bf"
+        },
+        "artifacts/models/phase06c/segment_100_curves.png": {
+          "baseline_blob_sha256": "2f727030492160b6d7c1a1b3a50e00a2c201eb954d1ddeda338e4a8037b4e03c"
+        },
+        "artifacts/models/phase06c/segment_200_audit.json": {
+          "baseline_blob_sha256": "0a7531ae388e249810685e47ecdeaa2ec520734bfb6cb4db3cec7076704ae529"
+        },
+        "artifacts/models/phase06c/segment_200_curves.pdf": {
+          "baseline_blob_sha256": "0d86af5da68460103903d2611dad5d1402194a6c87390c026cd928f95a4d84b3"
+        },
+        "artifacts/models/phase06c/segment_200_curves.png": {
+          "baseline_blob_sha256": "34edc8bc6b93fc3e437f581766dba564f0cb79d99dedc1b9deac0cdf566921e3"
+        },
+        "artifacts/models/phase06c/segment_300_audit.json": {
+          "baseline_blob_sha256": "aeee1af6d97fbea199caf28fd79360bd77eae2555408adbfca6866046f5d886b"
+        },
+        "artifacts/models/phase06c/segment_300_curves.pdf": {
+          "baseline_blob_sha256": "20de029c3508f6cef181e78caedc558e54b608de54630cfc94b26b807b5bc2f3"
+        },
+        "artifacts/models/phase06c/segment_300_curves.png": {
+          "baseline_blob_sha256": "bd696f00213598f95da8f126a34f515feab1afa27726c64a298bfb5a81699af3"
+        },
+        "artifacts/models/phase06c/segment_400_audit.json": {
+          "baseline_blob_sha256": "a077117a173973955dddfd5c5cc3b6809d6e796b03ebab5233183e4d83d4fbaf"
+        },
+        "artifacts/models/phase06c/segment_400_curves.pdf": {
+          "baseline_blob_sha256": "b0845a6d6ba38f4fcb10817db1dde84a73e0e71b5884cb9495b9032c601c4788"
+        },
+        "artifacts/models/phase06c/segment_400_curves.png": {
+          "baseline_blob_sha256": "4c6ac3db4a5e77c892ae7b3e3055e4d6df63190342c4420eee0fdd2ef79ffff6"
+        }
+      }
+    },
+    {
+      "id": "07",
+      "phase": "07",
+      "purpose": "Published results, provenance and checksums",
+      "depends_on": [
+        "selection"
+      ],
+      "required_for": "2\u20133",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        "artifacts/evaluation/phase07/error_analysis.json": {
+          "baseline_blob_sha256": "f79d04133c04103caa8e1ea4f2e2dca7d6b3019e7144f72aeb0dd4d038dbabcd"
+        },
+        "artifacts/evaluation/phase07/evaluation_figures.pdf": {
+          "baseline_blob_sha256": "b39c051b6213da720318f8d573fbbffc5cfc85263aab52981a3e3a90ec765598"
+        },
+        "artifacts/evaluation/phase07/evaluation_manifest.json": {
+          "baseline_blob_sha256": "98bef1c08c70e1188c0d198a1b52b5f483b17784a573404b0237371a85e9d67e"
+        },
+        "artifacts/evaluation/phase07/evaluation_metrics.csv": {
+          "baseline_blob_sha256": "a652b925a9203b78426323de40b1dd73935bb6eb92666694b0fad7126efd8f10"
+        },
+        "artifacts/evaluation/phase07/evaluation_metrics.json": {
+          "baseline_blob_sha256": "c33f49550e2c72f42b78b6611873c971cae08ff235c7c5c0436df497e94af4a7"
+        }
+      }
+    },
+    {
+      "id": "08",
+      "phase": "08",
+      "purpose": "Published results, provenance and checksums",
+      "depends_on": [
+        "07"
+      ],
+      "required_for": "2\u20133",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        "artifacts/evaluation/phase08/baseline_metrics.csv": {
+          "baseline_blob_sha256": "18465e9171ae680398a4c3167e7cf67361da6a8db9762a05255fdf23163427f0"
+        },
+        "artifacts/evaluation/phase08/baseline_metrics.json": {
+          "baseline_blob_sha256": "87d5844fba5bcc7f10bd4017bfcc71e8620006e395260b20c17f5de7550dcda6"
+        },
+        "artifacts/evaluation/phase08/collision_analysis.json": {
+          "baseline_blob_sha256": "7b6ec81484a2a04cf623b50f1f06b224e243e9c634842593990d3b7e1a7d9d46"
+        },
+        "artifacts/evaluation/phase08/distribution_shift.json": {
+          "baseline_blob_sha256": "c150be89525e26ef5e710d23fb00dc5138e28e235fa8c1e5f81defe0319f0809"
+        },
+        "artifacts/evaluation/phase08/evaluation_figures.pdf": {
+          "baseline_blob_sha256": "e86f324e3ce7b4d5466dc319480907754717a34a2c86bc8f30e017e1f6179003"
+        },
+        "artifacts/evaluation/phase08/evaluation_manifest.json": {
+          "baseline_blob_sha256": "8a3a1f176b99c7742825fcbfe22f81ed622f1debfa46fda2e64e45cee853553d"
+        },
+        "artifacts/evaluation/phase08/experimental_protocol.json": {
+          "baseline_blob_sha256": "f2cf8a60d7e8de1013f6e087eca473ad56ce918e325a5d683b1b5186db1cbcca"
+        },
+        "artifacts/evaluation/phase08/feature_sensitivity.json": {
+          "baseline_blob_sha256": "29ed5cf0ad0908fc691d23f0cd33aa1d633bf32934926552ff652436091faf6a"
+        },
+        "artifacts/evaluation/phase08/quarantine_analysis.json": {
+          "baseline_blob_sha256": "313b36c4cfb87b43d6f71055c1a6ba8a5176b4582b2d491eaec88fd7e600acf4"
+        }
+      }
+    },
+    {
+      "id": "09",
+      "phase": "09",
+      "purpose": "Published results, provenance and checksums",
+      "depends_on": [
+        "07",
+        "08"
+      ],
+      "required_for": "2\u20133",
+      "available": true,
+      "distribution": "tracked baseline",
+      "verification": "approved Git blob SHA-256, before Phase 10 edits",
+      "files": {
+        "artifacts/evaluation/phase09/checksums.sha256": {
+          "baseline_blob_sha256": "d7f840aa6fb125b4651cc436c4e6458924f2b73bd2653bce9e9d15d20456e5f2"
+        },
+        "artifacts/evaluation/phase09/demo_manifest.json": {
+          "baseline_blob_sha256": "eecbeb3cbf82c0ea8915de6fdcb1b35f277a1d8e31e813561ae5da73d13b3905"
+        }
+      }
+    },
+    {
+      "id": "source",
+      "phase": "01",
+      "purpose": "Original RAW export",
+      "depends_on": [
+        "data"
+      ],
+      "required_for": "4",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "data/raw/scully-raw-v02/scully-full-raw-v02.zip": {
+          "actual_sha256": "46f207d266909bfd46cb255d8a357828cba9ee49a93d8ea7becf0354c7446a0e",
+          "expected_sha256": "46f207d266909bfd46cb255d8a357828cba9ee49a93d8ea7becf0354c7446a0e"
+        }
+      }
+    },
+    {
+      "id": "dictionary",
+      "phase": "04",
+      "purpose": "Frozen training vocabulary",
+      "depends_on": [
+        "encoding"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/features/local/run-a/vocabulary.json": {
+          "actual_sha256": "ed26930f9e49dd6f8f036d88ebe0b229c411664ae6fde2f741209556963f336c",
+          "expected_sha256": "ed26930f9e49dd6f8f036d88ebe0b229c411664ae6fde2f741209556963f336c"
+        }
+      }
+    },
+    {
+      "id": "recovery100",
+      "phase": "06C",
+      "purpose": "Recovery snapshots, history and optimizer state",
+      "depends_on": [
+        "selection"
+      ],
+      "required_for": "4",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-100/archives/CNN-A-400.zip": {
+          "actual_sha256": "de5e7269e8f6105424d17e32489f0e1b1a61489b034b7922a45dffab654077a2",
+          "expected_sha256": "de5e7269e8f6105424d17e32489f0e1b1a61489b034b7922a45dffab654077a2"
+        },
+        "artifacts/models/local/phase06c/segment-100/archives/CNN-D-400.zip": {
+          "actual_sha256": "1d4d4d65cf441d4dd9235d7c0330c0c1677fdc153fd833e3245fb3e05a3a5400",
+          "expected_sha256": "1d4d4d65cf441d4dd9235d7c0330c0c1677fdc153fd833e3245fb3e05a3a5400"
+        }
+      }
+    },
+    {
+      "id": "recovery200",
+      "phase": "06C",
+      "purpose": "Recovery snapshots, history and optimizer state",
+      "depends_on": [
+        "selection"
+      ],
+      "required_for": "4",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-200/archives/CNN-A-400.zip": {
+          "actual_sha256": "f40f6ddc131899f41473cb87f6f365cabd3cee71bcee954a4e1b4594a60ddd37",
+          "expected_sha256": "f40f6ddc131899f41473cb87f6f365cabd3cee71bcee954a4e1b4594a60ddd37"
+        },
+        "artifacts/models/local/phase06c/segment-200/archives/CNN-D-400.zip": {
+          "actual_sha256": "040ea05821006d894d067d188f46144398f2354e366e1f438ac0734d953a2298",
+          "expected_sha256": "040ea05821006d894d067d188f46144398f2354e366e1f438ac0734d953a2298"
+        }
+      }
+    },
+    {
+      "id": "recovery300",
+      "phase": "06C",
+      "purpose": "Recovery snapshots, history and optimizer state",
+      "depends_on": [
+        "selection"
+      ],
+      "required_for": "4",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-300/archives/CNN-A-400.zip": {
+          "actual_sha256": "daa6a50099526c081a8e402c6b10ee95a75e9a103de8f14a45e77735521573cf",
+          "expected_sha256": "daa6a50099526c081a8e402c6b10ee95a75e9a103de8f14a45e77735521573cf"
+        },
+        "artifacts/models/local/phase06c/segment-300/archives/CNN-D-400.zip": {
+          "actual_sha256": "eb419b25b66aa1f683198a5c671856d4cc0e6ab8b8be233fe976a61c121b3660",
+          "expected_sha256": "eb419b25b66aa1f683198a5c671856d4cc0e6ab8b8be233fe976a61c121b3660"
+        }
+      }
+    },
+    {
+      "id": "recovery400",
+      "phase": "06C",
+      "purpose": "Recovery snapshots, history and optimizer state",
+      "depends_on": [
+        "selection"
+      ],
+      "required_for": "4",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-400/archives/CNN-A-400.zip": {
+          "actual_sha256": "e8c305fe113ab0c9e6ca474012b8f8cd1f9c462350243b741d32d478b8612755",
+          "expected_sha256": "e8c305fe113ab0c9e6ca474012b8f8cd1f9c462350243b741d32d478b8612755"
+        },
+        "artifacts/models/local/phase06c/segment-400/archives/CNN-D-400.zip": {
+          "actual_sha256": "0eefb354e9fb78145cdb0bc8c217e19197967471af3fb1cd2bab788eae22ca7f",
+          "expected_sha256": "0eefb354e9fb78145cdb0bc8c217e19197967471af3fb1cd2bab788eae22ca7f"
+        }
+      }
+    },
+    {
+      "id": "A-200",
+      "phase": "06C",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding",
+        "dictionary"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-200.keras": {
+          "actual_sha256": "22431988b081e84170a6f67ecaecdccca0b2db8fe513b95af3b49a9605de9bd7",
+          "expected_sha256": "22431988b081e84170a6f67ecaecdccca0b2db8fe513b95af3b49a9605de9bd7"
+        }
+      },
+      "lineage": {
+        "family": "cnn",
+        "encoder": "A",
+        "epoch": 200,
+        "artifact": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-200.keras",
+        "sha256": "22431988b081e84170a6f67ecaecdccca0b2db8fe513b95af3b49a9605de9bd7",
+        "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+        "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+        "parameters": null,
+        "roles": [
+          "A_200_fixed_epoch"
+        ]
+      }
+    },
+    {
+      "id": "A-102",
+      "phase": "06C",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding",
+        "dictionary"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-102.keras": {
+          "actual_sha256": "1f64a2304ee8fcdc3ed73aeeedafc2e6189023c7c73e9a92e601ad000049e794",
+          "expected_sha256": "1f64a2304ee8fcdc3ed73aeeedafc2e6189023c7c73e9a92e601ad000049e794"
+        }
+      },
+      "lineage": {
+        "family": "cnn",
+        "encoder": "A",
+        "epoch": 102,
+        "artifact": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-102.keras",
+        "sha256": "1f64a2304ee8fcdc3ed73aeeedafc2e6189023c7c73e9a92e601ad000049e794",
+        "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+        "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+        "parameters": null,
+        "roles": [
+          "A_200_best_validation",
+          "A_400_best_validation"
+        ]
+      }
+    },
+    {
+      "id": "A-400",
+      "phase": "06C",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding",
+        "dictionary"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-400.keras": {
+          "actual_sha256": "15244d89583577949ef4e1e636b1358bc07cb2ef8e95b8087a88d4c58d53d7f3",
+          "expected_sha256": "15244d89583577949ef4e1e636b1358bc07cb2ef8e95b8087a88d4c58d53d7f3"
+        }
+      },
+      "lineage": {
+        "family": "cnn",
+        "encoder": "A",
+        "epoch": 400,
+        "artifact": "artifacts/models/local/phase06c/segment-400/CNN-A-400/epoch-400.keras",
+        "sha256": "15244d89583577949ef4e1e636b1358bc07cb2ef8e95b8087a88d4c58d53d7f3",
+        "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+        "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+        "parameters": null,
+        "roles": [
+          "A_400_fixed_epoch"
+        ]
+      }
+    },
+    {
+      "id": "A_logistic",
+      "phase": "08",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding",
+        "dictionary"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/evaluation/local/phase08/A_logistic.joblib": {
+          "actual_sha256": "19617fe1e3f2df665b28d6a03cc5acd4551a381c3b9f2ccfad6c62ea4bd74a2c",
+          "expected_sha256": "19617fe1e3f2df665b28d6a03cc5acd4551a381c3b9f2ccfad6c62ea4bd74a2c"
+        }
+      },
+      "lineage": {
+        "family": "logistic",
+        "encoder": "A",
+        "epoch": null,
+        "artifact": "artifacts/evaluation/local/phase08/A_logistic.joblib",
+        "sha256": "19617fe1e3f2df665b28d6a03cc5acd4551a381c3b9f2ccfad6c62ea4bd74a2c",
+        "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+        "metrics": "artifacts/evaluation/phase08/baseline_metrics.json",
+        "parameters": {
+          "C": 10.0
+        },
+        "roles": []
+      }
+    },
+    {
+      "id": "A_forest",
+      "phase": "08",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding",
+        "dictionary"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/evaluation/local/phase08/A_forest.joblib": {
+          "actual_sha256": "b84d443ea5cee1b9c2755bd0ab643e527a0c7a1b631d81556e939adf5a42e09e",
+          "expected_sha256": "b84d443ea5cee1b9c2755bd0ab643e527a0c7a1b631d81556e939adf5a42e09e"
+        }
+      },
+      "lineage": {
+        "family": "forest",
+        "encoder": "A",
+        "epoch": null,
+        "artifact": "artifacts/evaluation/local/phase08/A_forest.joblib",
+        "sha256": "b84d443ea5cee1b9c2755bd0ab643e527a0c7a1b631d81556e939adf5a42e09e",
+        "encoder_sha256": "3bd21249edf69d8d9bb4ddb28354b4bc167fa0824f7a18b81665394f6c42870c",
+        "metrics": "artifacts/evaluation/phase08/baseline_metrics.json",
+        "parameters": {
+          "n_estimators": 40,
+          "max_depth": 8,
+          "min_samples_leaf": 8
+        },
+        "roles": []
+      }
+    },
+    {
+      "id": "D-200",
+      "phase": "06C",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-200.keras": {
+          "actual_sha256": "16d209ab93d6f65ecd98eb964498f336c6e14d1b916a5ab6a9c2cd1e6abddb42",
+          "expected_sha256": "16d209ab93d6f65ecd98eb964498f336c6e14d1b916a5ab6a9c2cd1e6abddb42"
+        }
+      },
+      "lineage": {
+        "family": "cnn",
+        "encoder": "D",
+        "epoch": 200,
+        "artifact": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-200.keras",
+        "sha256": "16d209ab93d6f65ecd98eb964498f336c6e14d1b916a5ab6a9c2cd1e6abddb42",
+        "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+        "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+        "parameters": null,
+        "roles": [
+          "D_200_fixed_epoch"
+        ]
+      }
+    },
+    {
+      "id": "D-17",
+      "phase": "06C",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-017.keras": {
+          "actual_sha256": "f3c7daaeb584838a46c96e925cd7a22467e174dd11007509854238ecc7ed8f45",
+          "expected_sha256": "f3c7daaeb584838a46c96e925cd7a22467e174dd11007509854238ecc7ed8f45"
+        }
+      },
+      "lineage": {
+        "family": "cnn",
+        "encoder": "D",
+        "epoch": 17,
+        "artifact": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-017.keras",
+        "sha256": "f3c7daaeb584838a46c96e925cd7a22467e174dd11007509854238ecc7ed8f45",
+        "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+        "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+        "parameters": null,
+        "roles": [
+          "D_200_best_validation",
+          "D_400_best_validation"
+        ]
+      }
+    },
+    {
+      "id": "D-400",
+      "phase": "06C",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-400.keras": {
+          "actual_sha256": "18e924bfdc03a64fe750881ce03dba76a4878cd841cfd9fb3575c47bbd509548",
+          "expected_sha256": "18e924bfdc03a64fe750881ce03dba76a4878cd841cfd9fb3575c47bbd509548"
+        }
+      },
+      "lineage": {
+        "family": "cnn",
+        "encoder": "D",
+        "epoch": 400,
+        "artifact": "artifacts/models/local/phase06c/segment-400/CNN-D-400/epoch-400.keras",
+        "sha256": "18e924bfdc03a64fe750881ce03dba76a4878cd841cfd9fb3575c47bbd509548",
+        "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+        "metrics": "artifacts/evaluation/phase07/evaluation_metrics.json",
+        "parameters": null,
+        "roles": [
+          "D_400_fixed_epoch"
+        ]
+      }
+    },
+    {
+      "id": "D_logistic",
+      "phase": "08",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/evaluation/local/phase08/D_logistic.joblib": {
+          "actual_sha256": "ff7026874fffa22c6ea045394a9c6e047358e5e3905a96540e4d43be2aa01171",
+          "expected_sha256": "ff7026874fffa22c6ea045394a9c6e047358e5e3905a96540e4d43be2aa01171"
+        }
+      },
+      "lineage": {
+        "family": "logistic",
+        "encoder": "D",
+        "epoch": null,
+        "artifact": "artifacts/evaluation/local/phase08/D_logistic.joblib",
+        "sha256": "ff7026874fffa22c6ea045394a9c6e047358e5e3905a96540e4d43be2aa01171",
+        "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+        "metrics": "artifacts/evaluation/phase08/baseline_metrics.json",
+        "parameters": {
+          "C": 10.0
+        },
+        "roles": []
+      }
+    },
+    {
+      "id": "D_forest",
+      "phase": "08",
+      "purpose": "Synthetic inference",
+      "depends_on": [
+        "09",
+        "encoding"
+      ],
+      "required_for": "2",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/evaluation/local/phase08/D_forest.joblib": {
+          "actual_sha256": "cb2d373d58b835598a683f8022cad4a338bfd001c7e1c00a3d986b650110bce5",
+          "expected_sha256": "cb2d373d58b835598a683f8022cad4a338bfd001c7e1c00a3d986b650110bce5"
+        }
+      },
+      "lineage": {
+        "family": "forest",
+        "encoder": "D",
+        "epoch": null,
+        "artifact": "artifacts/evaluation/local/phase08/D_forest.joblib",
+        "sha256": "cb2d373d58b835598a683f8022cad4a338bfd001c7e1c00a3d986b650110bce5",
+        "encoder_sha256": "4308ef9b984378cdfaaa1422e9fabd0e8900d8840898ba06a1f9005bdbe5074c",
+        "metrics": "artifacts/evaluation/phase08/baseline_metrics.json",
+        "parameters": {
+          "n_estimators": 40,
+          "max_depth": 8,
+          "min_samples_leaf": 8
+        },
+        "roles": []
+      }
+    },
+    {
+      "id": "scores-CNN",
+      "phase": "07",
+      "purpose": "CNN frozen labels, identifiers and scores",
+      "depends_on": [
+        "07",
+        "data"
+      ],
+      "required_for": "3",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/evaluation/local/phase07/A-102.npz": {
+          "actual_sha256": "cd802f71ae5367275d126faf434a6191f5996cb8bf314bd1b1ef0d7f5711b766",
+          "expected_sha256": "cd802f71ae5367275d126faf434a6191f5996cb8bf314bd1b1ef0d7f5711b766"
+        },
+        "artifacts/evaluation/local/phase07/A-200.npz": {
+          "actual_sha256": "bba4a2a153b33e18bb6efb2f49fdf406caa0acc8e90773f448439111e0c8e577",
+          "expected_sha256": "bba4a2a153b33e18bb6efb2f49fdf406caa0acc8e90773f448439111e0c8e577"
+        },
+        "artifacts/evaluation/local/phase07/A-400.npz": {
+          "actual_sha256": "a2b2f4d7e99b2e7260c9d4beb9ccd060c701205c1f517506c7a5f4573ed5c10c",
+          "expected_sha256": "a2b2f4d7e99b2e7260c9d4beb9ccd060c701205c1f517506c7a5f4573ed5c10c"
+        },
+        "artifacts/evaluation/local/phase07/D-17.npz": {
+          "actual_sha256": "6df63b8f37caefa2220169f14ceffb9a6b77a4fc7bcae296437e6d402f01d967",
+          "expected_sha256": "6df63b8f37caefa2220169f14ceffb9a6b77a4fc7bcae296437e6d402f01d967"
+        },
+        "artifacts/evaluation/local/phase07/D-200.npz": {
+          "actual_sha256": "5eccf0a8f3b3d6ecd66a6cab1e1148b0a79cfed858da9633a718932ca4f86caa",
+          "expected_sha256": "5eccf0a8f3b3d6ecd66a6cab1e1148b0a79cfed858da9633a718932ca4f86caa"
+        },
+        "artifacts/evaluation/local/phase07/D-400.npz": {
+          "actual_sha256": "94cb41d7e4440798fd014f139458a2f1520296b4f11abe25d82d713c856f0e28",
+          "expected_sha256": "94cb41d7e4440798fd014f139458a2f1520296b4f11abe25d82d713c856f0e28"
+        }
+      }
+    },
+    {
+      "id": "scores-classical and controls",
+      "phase": "08",
+      "purpose": "classical and controls frozen labels, identifiers and scores",
+      "depends_on": [
+        "08",
+        "data"
+      ],
+      "required_for": "3",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/evaluation/local/phase08/A_forest_test.npz": {
+          "actual_sha256": "621a80f5f52c79267ce3dea3ff53a9ddbc6788fcbe77070486472559b18c5239",
+          "expected_sha256": "621a80f5f52c79267ce3dea3ff53a9ddbc6788fcbe77070486472559b18c5239"
+        },
+        "artifacts/evaluation/local/phase08/A_logistic_test.npz": {
+          "actual_sha256": "1fd44db5be8cabb17c7ce21b2ab22a72004065925337d6d7c28af849cf97464c",
+          "expected_sha256": "1fd44db5be8cabb17c7ce21b2ab22a72004065925337d6d7c28af849cf97464c"
+        },
+        "artifacts/evaluation/local/phase08/D_forest_test.npz": {
+          "actual_sha256": "f557bda3dc97b188658f11078639d1eddf507d52b8eb44ef7e4b83abe6d5d344",
+          "expected_sha256": "f557bda3dc97b188658f11078639d1eddf507d52b8eb44ef7e4b83abe6d5d344"
+        },
+        "artifacts/evaluation/local/phase08/D_logistic_test.npz": {
+          "actual_sha256": "93e1dd05364bf4d3cc8c5d8321f633d1a97c4667f1e7fc29b145193055529427",
+          "expected_sha256": "93e1dd05364bf4d3cc8c5d8321f633d1a97c4667f1e7fc29b145193055529427"
+        },
+        "artifacts/evaluation/local/phase08/class_prior_test.npz": {
+          "actual_sha256": "5eaa42d26a29212db050b1efb5243cd40fb011968b9064e251b2608a6d52595a",
+          "expected_sha256": "5eaa42d26a29212db050b1efb5243cd40fb011968b9064e251b2608a6d52595a"
+        },
+        "artifacts/evaluation/local/phase08/majority_test.npz": {
+          "actual_sha256": "68ca4b558b992e1799be2883abea97481ceda550b82ae7c2456bd6f29b7e1917",
+          "expected_sha256": "68ca4b558b992e1799be2883abea97481ceda550b82ae7c2456bd6f29b7e1917"
+        }
+      }
+    },
+    {
+      "id": "scores-separate quarantine",
+      "phase": "08",
+      "purpose": "separate quarantine frozen labels, identifiers and scores",
+      "depends_on": [
+        "08",
+        "data"
+      ],
+      "required_for": "3",
+      "available": true,
+      "distribution": "ignored restore separately",
+      "verification": "raw SHA-256",
+      "files": {
+        "artifacts/evaluation/local/phase08/quarantine_A-102.npz": {
+          "actual_sha256": "50461fd84836fa1cd659d51f2365e57e5ab0385304c23d1b1ce639e515bd7ffe",
+          "expected_sha256": "50461fd84836fa1cd659d51f2365e57e5ab0385304c23d1b1ce639e515bd7ffe"
+        },
+        "artifacts/evaluation/local/phase08/quarantine_A-200.npz": {
+          "actual_sha256": "b6435a6258bbd6d9aa1394a6c251809d98673fbf2514f2ff8f50e7b956ab6596",
+          "expected_sha256": "b6435a6258bbd6d9aa1394a6c251809d98673fbf2514f2ff8f50e7b956ab6596"
+        },
+        "artifacts/evaluation/local/phase08/quarantine_A-400.npz": {
+          "actual_sha256": "b939e86eca9b6dfdef5d9649e6c6f19ab9f74e3e9983ad4d7ca1cb909941b7b2",
+          "expected_sha256": "b939e86eca9b6dfdef5d9649e6c6f19ab9f74e3e9983ad4d7ca1cb909941b7b2"
+        },
+        "artifacts/evaluation/local/phase08/quarantine_D-17.npz": {
+          "actual_sha256": "012569b3a4c849b782c7659b723a81d5d2b653b5e8ecfb6e7fbc2e6c6afaa202",
+          "expected_sha256": "012569b3a4c849b782c7659b723a81d5d2b653b5e8ecfb6e7fbc2e6c6afaa202"
+        },
+        "artifacts/evaluation/local/phase08/quarantine_D-200.npz": {
+          "actual_sha256": "da42e5a71693927b223598455b9124cab10faf6c5b75608fe47ab37fb24a5005",
+          "expected_sha256": "da42e5a71693927b223598455b9124cab10faf6c5b75608fe47ab37fb24a5005"
+        },
+        "artifacts/evaluation/local/phase08/quarantine_D-400.npz": {
+          "actual_sha256": "814de9b3a13ab9bea3fa0a59b571baa78e557f4e1296fdc08c70421ef8ffc6fb",
+          "expected_sha256": "814de9b3a13ab9bea3fa0a59b571baa78e557f4e1296fdc08c70421ef8ffc6fb"
+        }
+      }
+    }
+  ],
+  "canonical_and_historical_sha256": {
+    "segment_100_audit.json": [
+      "1062277e263f867f21eaa45b10265e41667c13cdcc87eacd6ce561013d1b3693",
+      "25d2002dd6e22ec06e226b7a9b54f8c7d68b5ebb63c02fe861f6c99ed0e9499d"
+    ],
+    "segment_200_audit.json": [
+      "0a7531ae388e249810685e47ecdeaa2ec520734bfb6cb4db3cec7076704ae529",
+      "c66fc86146acf599d2ba229e75b64a109ed05ed6e17305e0274b267185fa5bc3"
+    ],
+    "segment_300_audit.json": [
+      "aeee1af6d97fbea199caf28fd79360bd77eae2555408adbfca6866046f5d886b",
+      "99cf9d538310640d59eebcbd627327cf93b0b6751fe59372367bd57e92deda13"
+    ],
+    "segment_400_audit.json": [
+      "a077117a173973955dddfd5c5cc3b6809d6e796b03ebab5233183e4d83d4fbaf",
+      "72cafebe22af025d2571fd34ada4b3136126a5ca0712a941356754a117c0e7f5"
+    ],
+    "final_checkpoint_selection.json": [
+      "f158ba79bdb5b48de1d157fa0e930a6dca2340f14caf81ad6f0e7fce1213923a",
+      "56f44eb4c87f32d8dc920f6f7f089f22e456b72bc208e5eafd9cf4ad6fce682e"
+    ]
+  },
+  "role_aliases": {
+    "A_200_fixed_epoch": "A-200",
+    "A_200_best_validation": "A-102",
+    "A_400_fixed_epoch": "A-400",
+    "A_400_best_validation": "A-102",
+    "D_200_fixed_epoch": "D-200",
+    "D_200_best_validation": "D-17",
+    "D_400_fixed_epoch": "D-400",
+    "D_400_best_validation": "D-17"
+  }
+}

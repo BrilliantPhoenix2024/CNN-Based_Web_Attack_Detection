@@ -110,3 +110,7 @@ Use the repository-root commands in the [demo user guide](DEMO_USER_GUIDE.md). T
 The CLI and Streamlit app accept bounded synthetic UTF-8 captures and use the original parser, tokenizer and encoder. Positive class 1 is Anomalous when its score is strictly above 0.5. Input records stay out of artifacts. Displayed evaluation metrics are read from frozen aggregates. Phase 09 does not regenerate independent predictions.
 
 Verify the published synthetic manifest with python -m scripts.verify_inference_demo --verify. To measure a new run without replacing the evidence, use python -m scripts.verify_inference_demo --measure artifacts/evaluation/local/phase09-repeat/demo_manifest.json. Runtime and resource measurements vary by process and host. The record per model identifies the example by ID and preserves full-precision predictions.
+
+## Phase 10 verification
+
+See the [four reproduction levels](REPRODUCIBILITY_GUIDE.md) and [measured evidence](PHASE_10_REPRODUCIBILITY_REPORT.md). Phase 10 uses frozen scores and synthetic inference. The closure audit checks saved evidence, locked installation and software tests without repeating scientific inference. Full reconstruction and Phase 11 require separate authorization.
