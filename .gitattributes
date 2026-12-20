@@ -38,3 +38,11 @@
 /artifacts/phase10/*.json text eol=lf
 /artifacts/phase10/*.sha256 text eol=lf
 /locks/*.txt text eol=lf
+
+/deliverables/phase11/*.md text eol=lf
+/deliverables/phase11/*.html text eol=lf
+/deliverables/phase11/*.json text eol=lf
+/deliverables/phase11/*.svg text eol=lf
+/deliverables/phase11/*.txt text eol=lf
+/deliverables/phase11/*.pdf binary
+/deliverables/phase11/*.pptx binary

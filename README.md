@@ -26,7 +26,7 @@ python3.12 -m venv .venv
 .venv/bin/python -m pip check
 ~~~
 
-Use requirements.txt for the full regression suite, including Streamlit. For the Windows replay follow the [locked installation](locks/README.md). Linux resolves separately. The revised workflow awaits hosted verification.
+Use requirements.txt for the full regression suite, including Streamlit. For the Windows replay follow the [locked installation](locks/README.md). Linux resolves separately. The isolated hosted Windows and Ubuntu jobs passed at corrective commit `0a36c8f687306f20d1c7c36627d2b29cb60356ef`. [Hosted workflow](https://github.com/BrilliantPhoenix2024/CNN-Based_Web_Attack_Detection/actions/runs/50509913194)
 
 ## Research documentation
 
@@ -51,3 +51,9 @@ Research prototype for academic demonstration. Not validated for operational sec
 ## Phase 10 verification
 
 See the [four reproduction levels](docs/REPRODUCIBILITY_GUIDE.md) and [measured evidence](docs/PHASE_10_REPRODUCIBILITY_REPORT.md). Phase 10 uses frozen scores and synthetic inference. Full reconstruction and Phase 11 require separate authorization.
+
+## Academic deliverables
+
+The Phase 11 review package includes the final academic report, presentation and speaker notes, study and examination materials, and a source walkthrough. [Academic package](deliverables/phase11/README.md)
+
+Use the [CLI and Streamlit demonstration guide](deliverables/phase11/DEMONSTRATION_GUIDE.md), [evaluation evidence](deliverables/phase11/EVIDENCE_TRACEABILITY.md), and [reproducibility guide](docs/REPRODUCIBILITY_GUIDE.md) to review the implementation and results.

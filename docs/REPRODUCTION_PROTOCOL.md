@@ -114,3 +114,9 @@ Verify the published synthetic manifest with python -m scripts.verify_inference_
 ## Phase 10 verification
 
 See the [four reproduction levels](REPRODUCIBILITY_GUIDE.md) and [measured evidence](PHASE_10_REPRODUCIBILITY_REPORT.md). Phase 10 uses frozen scores and synthetic inference. The closure audit checks saved evidence, locked installation and software tests without repeating scientific inference. Full reconstruction and Phase 11 require separate authorization.
+
+### Hosted environment verification
+
+Both hosted jobs passed with isolated Python 3.12 environments at corrective commit `0a36c8f687306f20d1c7c36627d2b29cb60356ef`. Windows reproduced 82 lock entries. Ubuntu installed independently resolved requirements. Independent Linux lock replay remains unverified. [Hosted workflow](https://github.com/BrilliantPhoenix2024/CNN-Based_Web_Attack_Detection/actions/runs/50509913194)
+
+The [Phase 11 academic package](../deliverables/phase11/README.md) cites the frozen evaluation and records the examination demonstration separately.

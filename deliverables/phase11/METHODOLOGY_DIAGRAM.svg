@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="840" height="205" preserveAspectRatio="xMinYMin meet" viewBox="0 0 840 205" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="840" height="205"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-205)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="5" y="88" width="142" height="78" rx="5" ry="5" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="46.2841796875" y="134.0" style="font-family: Calibri; font-size: 18px;fill: rgb(8%,18%,29%); stroke:none;" transform="translate(0,268) scale(1,-1)">Capture</text>
+			<text x="37.36328125" y="114.0" style="font-family: Calibri; font-size: 14px;fill: rgb(26%,40%,46%); stroke:none;" transform="translate(0,228) scale(1,-1)">HTTP/1.x text</text>
+			<polygon points="153 125.4, 161 125.4, 161 122, 170 127, 161 132, 161 128.6, 153 128.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<rect x="177" y="88" width="142" height="78" rx="5" ry="5" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="179.22998046875" y="134.0" style="font-family: Calibri; font-size: 18px;fill: rgb(8%,18%,29%); stroke:none;" transform="translate(0,268) scale(1,-1)">Parse and validate</text>
+			<text x="201.583984375" y="114.0" style="font-family: Calibri; font-size: 14px;fill: rgb(26%,40%,46%); stroke:none;" transform="translate(0,228) scale(1,-1)">Target and body</text>
+			<polygon points="325 125.4, 333 125.4, 333 122, 342 127, 333 132, 333 128.6, 325 128.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<rect x="349" y="88" width="142" height="78" rx="5" ry="5" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="386.70703125" y="134.0" style="font-family: Calibri; font-size: 18px;fill: rgb(8%,18%,29%); stroke:none;" transform="translate(0,268) scale(1,-1)">Tokenize</text>
+			<text x="363.0908203125" y="114.0" style="font-family: Calibri; font-size: 14px;fill: rgb(26%,40%,46%); stroke:none;" transform="translate(0,228) scale(1,-1)">Scoped literal terms</text>
+			<polygon points="497 125.4, 505 125.4, 505 122, 514 127, 505 132, 505 128.6, 497 128.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<rect x="521" y="88" width="142" height="78" rx="5" ry="5" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="528.9736328125" y="134.0" style="font-family: Calibri; font-size: 18px;fill: rgb(8%,18%,29%); stroke:none;" transform="translate(0,268) scale(1,-1)">Encode presence</text>
+			<text x="532.63671875" y="114.0" style="font-family: Calibri; font-size: 14px;fill: rgb(26%,40%,46%); stroke:none;" transform="translate(0,228) scale(1,-1)">A dictionary / D hash</text>
+			<polygon points="669 125.4, 677 125.4, 677 122, 686 127, 677 132, 677 128.6, 669 128.6" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,43%,43%); fill-rule: evenodd;"/>
+			<rect x="693" y="88" width="142" height="78" rx="5" ry="5" style="stroke: rgb(0%,43%,43%); stroke-linecap: butt; stroke-width: 1.2; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="700.54296875" y="134.0" style="font-family: Calibri; font-size: 18px;fill: rgb(8%,18%,29%); stroke:none;" transform="translate(0,268) scale(1,-1)">Score and decide</text>
+			<text x="712.66552734375" y="114.0" style="font-family: Calibri; font-size: 14px;fill: rgb(26%,40%,46%); stroke:none;" transform="translate(0,228) scale(1,-1)">Anomalous if &gt;0.5</text>
+			<text x="159.758056640625" y="50" style="font-family: Calibri; font-size: 17px;fill: rgb(26%,40%,46%); stroke:none;" transform="translate(0,100) scale(1,-1)">34,000 binary positions  |  CNN matrix 200 × 170 × 1  |  Classical sparse row</text>
+		</g>
+	</g>
+</svg>

@@ -28,3 +28,9 @@ Phase 09 uses the frozen checkpoints and previously published metrics in the [lo
 ## Phase 10 verification
 
 See the [four reproduction levels](REPRODUCIBILITY_GUIDE.md) and [measured evidence](PHASE_10_REPRODUCIBILITY_REPORT.md). Phase 10 uses frozen scores and synthetic inference. Full reconstruction and Phase 11 require separate authorization.
+
+Phase 10 hosted acceptance was verified on Ubuntu 24.04 and Windows 2022 at corrective commit `0a36c8f687306f20d1c7c36627d2b29cb60356ef`. Independent Linux lock replay remains unverified. [Hosted workflow](https://github.com/BrilliantPhoenix2024/CNN-Based_Web_Attack_Detection/actions/runs/50509913194)
+
+## Phase 11 academic review
+
+The [academic package](../deliverables/phase11/README.md) is prepared for examination and explicit release review.
